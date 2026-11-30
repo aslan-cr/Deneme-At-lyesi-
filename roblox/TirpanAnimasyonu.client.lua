@@ -123,6 +123,52 @@ local function onundekiniKes()
 	if enYakin then cutHay:FireServer(enYakin) end
 end
 
+--[[
+	YÖN SABİTLEME — dururken sallayınca karakter kendi etrafında dönüyordu (ölçüm:
+	0,25 sn'de 85–240°): kol ve tırpan bir yöne savrulunca gövde ters yöne dönüyor.
+	Yürürken Humanoid yönü kendisi düzelttiği için görünmüyordu.
+	Sallama süresince bir AlignOrientation karakteri sallamaya başladığı yönde tutar
+	(yalnızca dönmeyi engeller, konuma dokunmaz). Oyuncu yürürken kapalıdır ki
+	karakter yürüdüğü yöne dönebilsin.
+]]
+local function yonSabitle(sure)
+	local karakter = oyuncu.Character
+	local kok = karakter and karakter:FindFirstChild("HumanoidRootPart")
+	local humanoid = karakter and karakter:FindFirstChildOfClass("Humanoid")
+	if not kok or not humanoid then return end
+	local eski = kok:FindFirstChild("TirpanYonTutucu")
+	if eski then eski:Destroy() end
+	local eskiEk = kok:FindFirstChild("TirpanYonEki")
+	if eskiEk then eskiEk:Destroy() end
+	local ek = Instance.new("Attachment")
+	ek.Name = "TirpanYonEki"
+	ek.Parent = kok
+	local hiza = Instance.new("AlignOrientation")
+	hiza.Name = "TirpanYonTutucu"
+	hiza.Mode = Enum.OrientationAlignmentMode.OneAttachment
+	hiza.Attachment0 = ek
+	hiza.RigidityEnabled = true
+	local function yonuAl()
+		local b = kok.CFrame.LookVector
+		hiza.CFrame = CFrame.lookAt(Vector3.zero, Vector3.new(b.X, 0, b.Z))
+	end
+	yonuAl()
+	hiza.Parent = kok
+	local bitis = os.clock() + sure
+	local baglanti
+	baglanti = RunService.Heartbeat:Connect(function()
+		if os.clock() > bitis or not kok.Parent then
+			baglanti:Disconnect()
+			hiza:Destroy()
+			ek:Destroy()
+			return
+		end
+		local yuruyor = humanoid.MoveDirection.Magnitude > 0.1
+		hiza.Enabled = not yuruyor
+		if yuruyor then yonuAl() end -- yürürken yeni yönü hatırla
+	end)
+end
+
 local mesgul = false
 local function salla(alet)
 	if mesgul then return end
@@ -147,6 +193,7 @@ local function salla(alet)
 	-- dururken duruşuna geri çek (kol tırpanı eski hâline çeker, uç yine aşağı döner)
 	local sure2 = uzunluk / hiz
 	kesmeTara(alet, sure2) -- animasyon boyunca bıçak hangi samana değerse o kesilir
+	yonSabitle(sure2 + 0.2) -- dururken karakter dönmesin, sadece tırpan ve kol hareket etsin
 	local benimTrack = track
 	task.delay(math.max(0, sure2 - BITIS_GECIS), function()
 		if benimTrack.IsPlaying then benimTrack:Stop(BITIS_GECIS) end
