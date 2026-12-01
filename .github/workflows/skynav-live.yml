@@ -1,0 +1,44 @@
+# SkyNav canlı veri kontrolü: aslan-cr/kilit'in verilen dalındaki uygulama koduyla GERÇEK sunuculara
+# (Open-Meteo, NOAA METAR, MET Norway) istek atar; sonuçları skynav_live/sonuc.txt olarak bu dala yazar.
+# Tetikleme: .github/skynav-live-trigger dosyasına kilit dal adını yazıp itmek.
+name: SkyNav canlı veri kontrolü
+on:
+  push:
+    branches: [ccr-75415aef-qqitct]
+    paths: ['.github/skynav-live-trigger']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: kilit kodunu al
+        run: |
+          REF=$(head -n1 .github/skynav-live-trigger | tr -d '[:space:]')
+          git clone --depth 1 -b "${REF:-main}" https://github.com/aslan-cr/kilit.git kilit
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+          cache: true
+      - name: Canlı test
+        working-directory: kilit/skynav
+        run: |
+          flutter pub get > /dev/null
+          set +e
+          LIVE_OUT="$GITHUB_WORKSPACE/skynav_live/sonuc.txt" TZ=Europe/Istanbul flutter test test/live/live_api_test.dart --dart-define=LIVE=true -r expanded > "$RUNNER_TEMP/log.txt" 2>&1
+          code=$?
+          set -e
+          mkdir -p "$GITHUB_WORKSPACE/skynav_live"
+          { echo "cikis kodu: $code"; echo; tail -n 60 "$RUNNER_TEMP/log.txt"; } > "$GITHUB_WORKSPACE/skynav_live/test_log.txt"
+          date -u > "$GITHUB_WORKSPACE/skynav_live/zaman.txt"
+      - name: Sonuçları kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skynav_live
+          git commit -m "SkyNav canlı veri kontrolü sonucu" || exit 0
+          git push
