@@ -26,10 +26,12 @@ jobs:
           cache: true
       - name: Canlı test
         working-directory: kilit/skynav
+        env:
+          GOOGLE_WEATHER_KEY: ${{ secrets.GOOGLE_WEATHER_KEY }}
         run: |
           flutter pub get > /dev/null
           set +e
-          LIVE_OUT="$GITHUB_WORKSPACE/skynav_live/sonuc.txt" TZ=Europe/Istanbul flutter test test/live/live_api_test.dart --dart-define=LIVE=true -r expanded > "$RUNNER_TEMP/log.txt" 2>&1
+          LIVE_OUT="$GITHUB_WORKSPACE/skynav_live/sonuc.txt" TZ=Europe/Istanbul flutter test test/live/live_api_test.dart --dart-define=LIVE=true --dart-define=GOOGLE_WEATHER_KEY="$GOOGLE_WEATHER_KEY" -r expanded > "$RUNNER_TEMP/log.txt" 2>&1
           code=$?
           set -e
           mkdir -p "$GITHUB_WORKSPACE/skynav_live"

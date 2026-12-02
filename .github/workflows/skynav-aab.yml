@@ -69,9 +69,10 @@ jobs:
         env:
           SKYNAV_UPLOAD_JKS_PATH: ${{ runner.temp }}/upload.jks
           SKYNAV_UPLOAD_PASS: ${{ secrets.SKYNAV_UPLOAD_PASS }}
+          GOOGLE_WEATHER_KEY: ${{ secrets.GOOGLE_WEATHER_KEY }}
         run: |
           flutter pub get
-          flutter build appbundle --release
+          flutter build appbundle --release --dart-define=GOOGLE_WEATHER_KEY="$GOOGLE_WEATHER_KEY"
           ver=$(grep -m1 '^version:' pubspec.yaml | awk '{print $2}' | tr '+' '-')
           mkdir -p out
           cp build/app/outputs/bundle/release/app-release.aab "out/SkyNav-$ver.aab"
