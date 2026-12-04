@@ -424,7 +424,65 @@ def extra2():
             log('wiki Pazarcık', e)
 
 
-PARTS = {'ski': (ski,), 'km': (km,), 'extra': (geonames, wiki, wikidata), 'extra2': (extra2,), 'all': (ski, km, geonames, wiki, wikidata)}
+def dem2(points):
+    """Yavaş ve yedekli yükseklik: önce Open-Meteo (Copernicus DEM), olmazsa OpenTopoData (SRTM 30 m)."""
+    out = []
+    for i in range(0, len(points), 50):
+        part = points[i:i + 50]
+        vals = None
+        u = 'https://api.open-meteo.com/v1/elevation?' + urllib.parse.urlencode({
+            'latitude': ','.join(f'{p[0]:.5f}' for p in part), 'longitude': ','.join(f'{p[1]:.5f}' for p in part)})
+        try:
+            vals = [(v, 'cop90') for v in json.loads(http(u, timeout=60, tries=2))['elevation']]
+        except Exception as e:  # noqa
+            log('open-meteo dem hata', e)
+        if vals is None:
+            u = 'https://api.opentopodata.org/v1/srtm30m?locations=' + urllib.parse.quote('|'.join(f'{p[0]:.5f},{p[1]:.5f}' for p in part))
+            try:
+                vals = [(r['elevation'], 'srtm30') for r in json.loads(http(u, timeout=60, tries=3))['results']]
+            except Exception as e:  # noqa
+                log('opentopodata hata', e); vals = [(None, None)] * len(part)
+        out += vals
+        time.sleep(8)
+    return out
+
+
+def ski2():
+    """Adı belirsiz kayak kümelerinin çevresindeki adlar, Türkiye'de adı kayak merkezi geçen her şey, eksik yükseklikler."""
+    inp = json.load(open('skynav_places/ski2_input.json', encoding='utf-8'))
+    pts = inp['dem']
+    vals = dem2([(p[0], p[1]) for p in pts])
+    save('ski2_dem.json', [[p[2], v[0], v[1]] for p, v in zip(pts, vals)])
+    log('dem', sum(1 for v in vals if v[0] is not None), '/', len(vals))
+    q = '[out:json][timeout:600];\n' + '\n'.join(
+        f'make m ref="{lab}"; out; nwr(around:3500,{lat},{lon})["name"][!"highway"][!"building"]; out center tags;'
+        for lat, lon, lab in inp['around'])
+    try:
+        j = overpass(q, 'küme çevresi')
+    except Exception as e:  # noqa
+        log('küme çevresi hata', e); j = {'elements': []}
+    near, cur = {}, None
+    for e in j['elements']:
+        if e['type'] == 'm':
+            cur = e['tags']['ref']; near[cur] = []
+        elif cur is not None:
+            near[cur].append(slim(e))
+    save('ski2_cevre.json', near)
+    for k, v in near.items():
+        log('ÇEVRE', k, ' | '.join(sorted({(x['tags'].get('name') or '') + '(' + ','.join(f'{a}={b}' for a, b in x['tags'].items() if a in ('place', 'natural', 'landuse', 'leisure', 'tourism', 'sport', 'aerialway')) + ')' for x in v}))[:1500])
+    rx = ('[Kk]ayak [Mm]erkez|[Kk]ayak [Tt]esis|[Kk]ış [Ss]por|[Ss]ki [Cc]ent|[Ss]ki [Rr]esort|[Kk]ayak [Pp]ist|[Kk]ayak [Aa]lan|'
+          'Hazarbaba|Hazar Baba|Çambaşı|Keltepe|Hesarek|Haserek|Sakaltutan|Kop Dağı|Bayburt Kop')
+    try:
+        j = overpass(f'[out:json][timeout:900][bbox:35.8,25.6,42.2,44.9];(nwr["name"~"{rx}"]; nwr["name:en"~"[Ss]ki ([Cc]ent|[Rr]esort)"];); out center tags;', 'ad araması')
+    except Exception as e:  # noqa
+        log('ad araması hata', e); j = {'elements': []}
+    found = [slim(e) for e in j['elements']]
+    save('ski2_adlar.json', found)
+    for x in found:
+        log('AD', x['tags'].get('name'), {k: v for k, v in x['tags'].items() if k in ('place', 'natural', 'landuse', 'leisure', 'tourism', 'sport', 'amenity', 'highway', 'ele')}, x.get('lat'), x.get('lon'))
+
+
+PARTS = {'ski': (ski,), 'km': (km,), 'extra': (geonames, wiki, wikidata), 'extra2': (extra2,), 'ski2': (ski2,), 'all': (ski, km, geonames, wiki, wikidata)}
 for step in PARTS[sys.argv[2] if len(sys.argv) > 2 else 'all']:
     try:
         step()
