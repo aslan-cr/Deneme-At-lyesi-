@@ -7,7 +7,7 @@ import io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
 OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 UA = {'User-Agent': 'SkyNav-data-collector/1.0 (weather app; github actions)'}
-LOG = open(os.path.join(OUT, 'ozet.txt'), 'w', encoding='utf-8')
+LOG = open(os.path.join(OUT, 'ozet_' + (sys.argv[2] if len(sys.argv) > 2 else 'all') + '.txt'), 'w', encoding='utf-8')
 
 
 def log(*a):
@@ -38,7 +38,7 @@ def overpass(q, name):
     for m in MIRRORS:
         try:
             t0 = time.time()
-            raw = http(m, data=urllib.parse.urlencode({'data': q}).encode(), timeout=1200, tries=2)
+            raw = http(m, data=urllib.parse.urlencode({'data': q}).encode(), timeout=700, tries=1)
             j = json.loads(raw)
             rem = j.get('remark') or ''
             if 'error' in rem.lower() or 'timed out' in rem.lower():
@@ -120,29 +120,24 @@ out geom tags;'''
     for e in j['elements']:
         geom = 'aerialway' in e.get('tags', {}) or 'piste:type' in e.get('tags', {})
         feats.append(slim(e, geom=geom))
-    # il ataması: her ilin alanında hangi öğeler var
-    q2 = f'''[out:json][timeout:900];
-area["ISO3166-1"="TR"]["admin_level"="2"]->.T;
-rel(area.T)["boundary"="administrative"]["admin_level"="4"]["ISO3166-2"~"^TR-"]->.ils;
-foreach.ils->.r(
-  .r out tags;
-  .r map_to_area->.A;
-  ({SKI_SEL}
-  {LIFT_SEL}
-  {PISTE_SEL});
-  out ids;
-);'''
+    # il ataması: adlı alanlar ve liftler için is_in (merkez noktası hangi ilde)
     il_of = {}
-    try:
-        j2 = overpass(q2, 'kayak il ataması')
-        cur = None
-        for e in j2['elements']:
-            t = e.get('tags', {})
-            if e['type'] == 'relation' and t.get('admin_level') == '4' and t.get('ISO3166-2', '').startswith('TR-'):
-                cur = t.get('name'); continue
-            il_of.setdefault(f"{e['type'][0]}{e['id']}", cur)
-    except Exception as ex:  # noqa
-        log('il ataması yapılamadı', ex)
+    need = [f for f in feats if 'lat' in f and ('piste:type' not in f['tags'] or 'aerialway' in f['tags'])]
+    for i in range(0, len(need), 150):
+        part = need[i:i + 150]
+        q2 = '[out:json][timeout:600];\n' + '\n'.join(
+            f'make m ref="{f["t"]}{f["id"]}"; out; is_in({f["lat"]:.6f},{f["lon"]:.6f})->.a; area.a["boundary"="administrative"]["admin_level"="4"]; out tags;'
+            for f in part)
+        try:
+            j2 = overpass(q2, f'kayak il ataması {i}')
+            ref = None
+            for e in j2['elements']:
+                if e['type'] == 'm':
+                    ref = e['tags']['ref']
+                elif e['type'] == 'area' and str(e.get('tags', {}).get('ISO3166-2', '')).startswith('TR-'):
+                    il_of[ref] = e['tags'].get('name')
+        except Exception as ex:  # noqa
+            log('il ataması yapılamadı', ex)
     for f in feats:
         f['il'] = il_of.get(f"{f['t']}{f['id']}")
     # yükseklik: merkez + uç noktalar
@@ -351,7 +346,8 @@ def wikidata():
             log(name, 'hata', e)
 
 
-for step in (ski, km, geonames, wiki, wikidata):
+PARTS = {'ski': (ski,), 'km': (km,), 'extra': (geonames, wiki, wikidata), 'all': (ski, km, geonames, wiki, wikidata)}
+for step in PARTS[sys.argv[2] if len(sys.argv) > 2 else 'all']:
     try:
         step()
     except Exception as e:  # noqa

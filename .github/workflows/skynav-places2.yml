@@ -1,0 +1,34 @@
+# SkyNav yer verisi (parçalı, paralel): ski = Türkiye kayak merkezleri, km = Kahramanmaraş'ın her yeri,
+# extra = GeoNames + Wikipedia + Wikidata (karşılaştırma için). Her parça skynav_places/<parça>/ altına yazar.
+# Tetikleme: .github/skynav-places2-trigger dosyasını değiştirip itmek.
+name: SkyNav yer verisi (parçalı)
+on:
+  push:
+    branches: [ccr-75415aef-qqitct]
+    paths: ['.github/skynav-places2-trigger']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  part:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [ski, km, extra]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Topla
+        run: |
+          rm -rf skynav_places/${{ matrix.part }}
+          timeout 40m python3 .github/scripts/skynav_places.py skynav_places/${{ matrix.part }} ${{ matrix.part }} || true
+          ls -la skynav_places/${{ matrix.part }} || true
+      - name: Dala yaz
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skynav_places/${{ matrix.part }} || exit 0
+          git commit -m "SkyNav yer verisi: ${{ matrix.part }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done
