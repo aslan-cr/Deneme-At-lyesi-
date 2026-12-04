@@ -1,0 +1,14 @@
+yazıldı wd_km_hepsi.json 190 KB
+wikidata KM öğe 1137
+  tekrar 1 https://postakodu.ptt.gov.tr/Dosyalar/pk_list.zip <urlopen error timed out>
+  tekrar 2 https://postakodu.ptt.gov.tr/Dosyalar/pk_list.zip <urlopen error timed out>
+PTT hata https://postakodu.ptt.gov.tr/Dosyalar/pk_list.zip <urlopen error timed out>
+  tekrar 1 https://postakodu.ptt.gov.tr/Dosyalar/pk_list.xlsx <urlopen error timed out>
+  tekrar 2 https://postakodu.ptt.gov.tr/Dosyalar/pk_list.xlsx <urlopen error timed out>
+PTT hata https://postakodu.ptt.gov.tr/Dosyalar/pk_list.xlsx <urlopen error timed out>
+  tekrar 1 https://tr.wikipedia.org/w/api.php?action=query&format=json&list=allcategories&acprefix=Pa HTTP Error 429: Too Many Requests
+  tekrar 2 https://tr.wikipedia.org/w/api.php?action=query&format=json&list=allcategories&acprefix=Pa HTTP Error 429: Too Many Requests
+wiki kategori Pazarcık HTTP Error 429: Too Many Requests
+yazıldı wiki_km_kategoriler.json 31 KB
+wiki kategoriler {'Afşin': (6, {"Afşin'in mahalleleri": 68}), 'Andırın': (3, {"Andırın'ın mahalleleri": 59}), 'Çağlayancerit': (2, {"Çağlayancerit'in mahalleleri": 17}), 'Dulkadiroğlu': (4, {"Dulkadiroğlu'nun mahalleleri": 104}), 'Ekinözü': (2, {"Ekinözü'nün mahalleleri": 22}), 'Elbistan': (5, {"Elbistan'ın mahalleleri": 93}), 'Göksun': (4, {"Göksun'un mahalleleri": 72}), 'Nurhak': (3, {"Nurhak'ın mahalleleri": 17}), 'Onikişubat': (5, {"Onikişubat'ın mahalleleri": 139}), 'Türkoğlu': (5, {"Türkoğlu'nun mahalleleri": 46})}
+yazıldı wiki_pazarcik.json 0 KB
