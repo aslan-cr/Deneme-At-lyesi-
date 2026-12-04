@@ -1,4 +1,4 @@
-utc: 2026-12-04 06:47:24  bugun=2026-12-04 dun=2026-12-03
+utc: 2026-12-04 06:51:06  bugun=2026-12-04 dun=2026-12-03
 MODIS_Terra_default_z5.jpg http=200 tip=image/jpeg boyut=1665
 MODIS_Terra_2026-12-04_z5.jpg http=404 tip=text/html; charset=iso-8859-1 boyut=196
 MODIS_Terra_2026-12-03_z5.jpg http=404 tip=text/html; charset=iso-8859-1 boyut=196
@@ -44,7 +44,7 @@ Himawari_AHI_Band3_Red_Visible_1km
 # RainViewer anahtarlar: ['version', 'generated', 'host', 'radar', 'satellite']
 radar past: 13 satellite: {"infrared": []}
 
-# EUMETSAT katman sayisi: 116
+# EUMETSAT katman sayisi: 114
 msg_fes:clm | Cloud Mask - MSG - 0 degree
 msg_iodc:clm | Cloud Mask - MSG - Indian Ocean
 msg_fes:cth | Cloud Top Height - MSG - 0 degree
@@ -64,7 +64,6 @@ msg_iodc:ir039 | High Rate SEVIRI IR3.9 μm Image - MSG - Indian Ocean
 mtg_fd:ir105_hrfi | FCI HRFI IR10.5 μm Image - MTG-I - 0 degree
 msg_fes:ir108 | High Rate SEVIRI IR10.8 μm Image - MSG - 0 degree
 msg_iodc:ir108 | High Rate SEVIRI IR10.8 μm Image - MSG - Indian Ocean
-mtg_fd:li_afa | LI Accumulated Flash Area - MTG-I - 0 degree
 mumi:osi_sic_cdr_v3_nh | OSI SAF Blended Global Sea Ice Concentration Climate and Interim Climate Data Records for Northern Hemisphere - DMSP
 mumi:osi_sic_cdr_v3_sh | OSI SAF Blended Global Sea Ice Concentration Climate and Interim Climate Data Records for Southern Hemisphere - DMSP
 msg_fes:rdt | Rapidly Developing Thunderstorms - MSG - 0 degree
@@ -113,7 +112,7 @@ AccessConstraints: none
 Fees: none
 eum_mtg_fd_rgb_truecolour.png http=200 tip=image/png boyut=332221
 eum_mtg_fd_ir105_hrfi.png http=200 tip=image/png boyut=80841
-eum_msg_fes_rgb_naturalenhncd.png http=200 tip=image/png boyut=294917
+eum_msg_fes_rgb_naturalenhncd.png http=200 tip=image/png boyut=292524
 eum_msg_fes_ir108.png http=200 tip=image/png boyut=133536
 eum_msg_iodc_ir108.png http=200 tip=image/png boyut=141832
 eum_mumi_worldcloudmap_ir108.png http=200 tip=image/png boyut=133459
