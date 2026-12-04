@@ -1,0 +1,28 @@
+  tekrar 1 https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+Kahramanmaraş: https://overpass-api.de/api/interpreter hata HTTP Error 502: Bad Gateway
+Kahramanmaraş: https://overpass.private.coffee/api/interpreter hata Expecting value: line 1 column 1 (char 0)
+Kahramanmaraş: https://maps.mail.ru/osm/tools/overpass/api/interpreter 1979 öğe, 594 sn
+  ilçe Andırın
+  ilçe Afşin
+  ilçe Dulkadiroğlu
+  ilçe Türkoğlu
+  ilçe Göksun
+  ilçe Ekinözü
+  ilçe Onikişubat
+  ilçe Pazarcık
+  ilçe Çağlayancerit
+  ilçe Nurhak
+  ilçe Elbistan
+belirsiz ilçe 13
+ilçe netleştirme: https://overpass-api.de/api/interpreter 26 öğe, 48 sn
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=37.59329%2C37.57866%2C37.57647%2C37.56900 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=37.59329%2C37.57866%2C37.57647%2C37.56900 HTTP Error 429: Too Many Requests
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=37.92354%2C37.83337%2C37.84211%2C37.83584 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=37.92354%2C37.83337%2C37.84211%2C37.83584 HTTP Error 429: Too Many Requests
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=38.10621%2C38.13196%2C38.17968%2C38.20370 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=38.10621%2C38.13196%2C38.17968%2C38.20370 HTTP Error 429: Too Many Requests
+  tekrar 3 https://api.open-meteo.com/v1/elevation?latitude=38.10621%2C38.13196%2C38.17968%2C38.20370 HTTP Error 429: Too Many Requests
+dem hata HTTP Error 429: Too Many Requests
+yazıldı km_osm.json 339 KB
+KM sayılar {"place=village": 543, "place=neighbourhood": 509, "place=suburb": 172, "natural=peak": 149, "place=hamlet": 122, "place=locality": 117, "admin=8": 79, "leisure=park": 48, "diğer": 35, "natural=water": 35, "historic=archaeological_site": 26, "place=isolated_dwelling": 15, "place=town": 11, "historic=castle": 11, "tourism=attraction": 8, "leisure=sports_centre": 7, "leisure=garden": 7, "place=quarter": 7, "tourism=museum": 6, "natural=mountain_range": 4, "historic=ruins": 4, "place=square": 4, "tourism=picnic_site": 3, "leisure=nature_reserve": 3, "leisure=stadium": 3, "historic=memorial": 3, "natural=spring": 3, "natural=hill": 2, "historic=monument": 2, "tourism=viewpoint": 2, "natural=cave_entrance": 2, "natural=scree": 1, "historic=tomb": 1, "place=city": 1, "natural=Anit": 1, "historic=locomotive": 1, "place=province": 1, "tourism=camp_site": 1, "tourism=alpine_hut": 1, "tourism=caravan_site": 1, "tourism=theme_park": 1}
+KM ilçe başına {'Andırın': 187, 'Onikişubat': 456, 'Afşin': 218, 'Elbistan': 189, 'Göksun': 220, 'Dulkadiroğlu': 256, 'Çağlayancerit': 35, 'Türkoğlu': 88, 'Ekinözü': 91, 'Pazarcık': 178, 'Nurhak': 34}
