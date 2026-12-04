@@ -10,11 +10,26 @@ on:
 permissions:
   contents: write
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        # tetik dosyasının ilk satırı: çalışacak parçalar (ör. "ski km extra")
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json
+          w = [x for x in open('.github/skynav-places2-trigger').readline().split() if x in ('ski', 'km', 'extra')]
+          print('parts=' + json.dumps(w or ['ski', 'km', 'extra']))
+          PY
   part:
+    needs: plan
     strategy:
       fail-fast: false
       matrix:
-        part: [ski, km, extra]
+        part: ${{ fromJson(needs.plan.outputs.parts) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:

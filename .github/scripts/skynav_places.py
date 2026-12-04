@@ -2,7 +2,10 @@
 # Kaynaklar: OpenStreetMap (Overpass, ODbL), GeoNames (CC BY 4.0), Wikipedia/Wikidata (CC BY-SA / CC0),
 # yükseklikler: Open-Meteo Elevation API (Copernicus DEM 90 m).
 # Çıktı: skynav_places/ altında ham ama sıkıştırılmış JSON + ozet.txt (seçim ve temizlik depoda yapılır).
-import io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
+import io, json, os, re, socket, sys, time, urllib.parse, urllib.request, zipfile
+
+_gai = socket.getaddrinfo
+socket.getaddrinfo = lambda host, port, family=0, type=0, proto=0, flags=0: _gai(host, port, socket.AF_INET, type, proto, flags)
 
 OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
@@ -39,7 +42,10 @@ def overpass(q, name):
         try:
             t0 = time.time()
             raw = http(m, data=urllib.parse.urlencode({'data': q}).encode(), timeout=700, tries=1)
-            j = json.loads(raw)
+            try:
+                j = json.loads(raw)
+            except ValueError:
+                log(f'{name}: {m} JSON değil: {raw[:300]!r}'); continue
             rem = j.get('remark') or ''
             if 'error' in rem.lower() or 'timed out' in rem.lower():
                 log(f'{name}: {m} uyarı: {rem[:200]}'); continue
@@ -107,15 +113,23 @@ PISTE_SEL = 'way(area.A)["piste:type"];'
 
 
 def ski():
-    q = f'''[out:json][timeout:900];
-area["ISO3166-1"="TR"]["admin_level"="2"]->.A;
-({SKI_SEL});
-out center tags;
-{LIFT_SEL}
-out geom tags;
-{PISTE_SEL}
-out geom tags;'''
-    j = overpass(q, 'kayak (Türkiye)')
+    bb = '[bbox:35.7,25.5,42.3,45.0]'
+    parts = [
+        ('kayak alanları', f'''[out:json][timeout:600]{bb};
+(nwr["landuse"="winter_sports"]; nwr["sport"~"ski|snowboard"]; rel["site"="piste"];
+ nwr["tourism"]["name"~"[Kk]ayak|[Ss]ki "]; nwr["leisure"]["name"~"[Kk]ayak|[Ss]ki "]; nwr["landuse"]["name"~"[Kk]ayak [Mm]erkez"];);
+out center tags;'''),
+        ('liftler', f'''[out:json][timeout:600]{bb};
+way["aerialway"]["aerialway"!~"^(goods|pylon|station|zip_line|explosive|canopy)$"];
+out geom tags;'''),
+        ('pistler', f'''[out:json][timeout:600]{bb};
+way["piste:type"];
+out geom tags;'''),
+    ]
+    elements = []
+    for name, q in parts:
+        elements += overpass(q, name)['elements']
+    j = {'elements': elements}
     feats = []
     for e in j['elements']:
         geom = 'aerialway' in e.get('tags', {}) or 'piste:type' in e.get('tags', {})
