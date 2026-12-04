@@ -1,0 +1,18 @@
+geonames TR satır 102417 KM kodu ['TR.46']
+yazıldı km_geonames.json 182 KB
+yazıldı tr_geonames_kayak.json 51 KB
+geonames KM kodlar {"P.PPL": 606, "T.HLL": 70, "H.STM": 70, "T.MT": 64, "A.ADM3": 18, "L.AREA": 17, "A.ADM2": 11, "P.PPLA3": 9, "S.DAM": 9, "T.RDGE": 9, "P.PPLA2": 8, "T.PASS": 7, "T.PLN": 5, "S.RSTN": 5, "T.MTS": 5, "H.SPNG": 5, "T.UPLD": 5, "T.MND": 4, "P.PPLX": 3, "S.HTL": 3, "H.MRSH": 1, "P.PPLW": 1, "A.ADM1": 1, "P.PPLA": 1, "S.AIRP": 1, "L.INDS": 1, "H.RSV": 1, "S.CMP": 1, "H.LK": 1, "T.PT": 1, "S.ML": 1, "S.FT": 1, "S.CMPRF": 1, "S.ANS": 1}
+yazıldı wiki_tr_kis_sporlari.json 63 KB
+  tekrar 1 https://tr.wikipedia.org/w/api.php?action=parse&format=json&page=Pazarc%C4%B1k&prop=wikite HTTP Error 429: Too Many Requests
+wiki ilçe Pazarcık HTTP Error 429: Too Many Requests
+  tekrar 1 https://tr.wikipedia.org/w/api.php?action=parse&format=json&page=Pazarc%C4%B1k%2C+Kahraman HTTP Error 429: Too Many Requests
+wiki ilçe Pazarcık, Kahramanmaraş HTTP Error 429: Too Many Requests
+yazıldı wiki_tr_ilceler.json 130 KB
+wiki ilçe maddeleri {'Afşin': ('Afşin', 11433), 'Andırın': ('Andırın', 6170), 'Çağlayancerit': ('Çağlayancerit', 7441), 'Dulkadiroğlu': ('Dulkadiroğlu', 3086), 'Ekinözü': ('Ekinözü', 3964), 'Elbistan': ('Elbistan', 59259), 'Göksun': ('Göksun', 7286), 'Nurhak': ('Nurhak', 3673), 'Onikişubat': ('Onikişubat', 12480), 'Türkoğlu': ('Türkoğlu', 8756)}
+en liste 215
+yazıldı wd_tr_kayak.json 1 KB
+wd_tr_kayak.json 7
+  tekrar 1 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Ftyp HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 2 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Ftyp HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 3 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Ftyp HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+wd_km_dogal.json hata HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
