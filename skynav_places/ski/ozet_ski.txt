@@ -1,7 +1,139 @@
-  tekrar 1 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
-kayak (Türkiye): https://overpass-api.de/api/interpreter hata <urlopen error [Errno 101] Network is unreachable>
-kayak (Türkiye): https://overpass.private.coffee/api/interpreter hata Expecting value: line 1 column 1 (char 0)
-  tekrar 1 https://maps.mail.ru/osm/tools/overpass/api/interpreter HTTP Error 504: Gateway Timeout
-kayak (Türkiye): https://maps.mail.ru/osm/tools/overpass/api/interpreter hata HTTP Error 504: Gateway Timeout
-kayak (Türkiye): https://overpass.kumi.systems/api/interpreter hata Expecting value: line 1 column 1 (char 0)
-ADIM HATASI ski RuntimeError('kayak (Türkiye) başarısız')
+  tekrar 1 https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+kayak alanları: https://overpass-api.de/api/interpreter hata HTTP Error 502: Bad Gateway
+kayak alanları: https://overpass.private.coffee/api/interpreter 118 öğe, 313 sn
+  tekrar 1 https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+liftler: https://overpass-api.de/api/interpreter hata HTTP Error 502: Bad Gateway
+liftler: https://overpass.private.coffee/api/interpreter 233 öğe, 10 sn
+pistler: https://overpass-api.de/api/interpreter 385 öğe, 47 sn
+kayak il ataması 0: https://overpass-api.de/api/interpreter 300 öğe, 78 sn
+kayak il ataması 150: https://overpass-api.de/api/interpreter 300 öğe, 65 sn
+  tekrar 1 https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+kayak il ataması 300: https://overpass-api.de/api/interpreter hata HTTP Error 502: Bad Gateway
+kayak il ataması 300: https://overpass.private.coffee/api/interpreter JSON değil: b'<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\n    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">\n<head>\n  <meta http-equiv="content-type" content="text/html; charset=utf-8" lan'
+kayak il ataması 300: https://maps.mail.ru/osm/tools/overpass/api/interpreter 100 öğe, 20 sn
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=38.78615%2C37.99829%2C37.78360%2C41.70062 <urlopen error _ssl.c:1063: The handshake operation timed out>
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=38.78615%2C37.99829%2C37.78360%2C41.70062 <urlopen error _ssl.c:1063: The handshake operation timed out>
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=40.12616%2C40.12235%2C40.13645%2C40.12952 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=40.12616%2C40.12235%2C40.13645%2C40.12952 HTTP Error 429: Too Many Requests
+  tekrar 3 https://api.open-meteo.com/v1/elevation?latitude=40.12616%2C40.12235%2C40.13645%2C40.12952 HTTP Error 429: Too Many Requests
+dem hata HTTP Error 429: Too Many Requests
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=40.53479%2C40.53479%2C40.53601%2C40.53236 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=40.53479%2C40.53479%2C40.53601%2C40.53236 HTTP Error 429: Too Many Requests
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=41.06680%2C41.06855%2C41.06749%2C41.06716 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=41.06680%2C41.06855%2C41.06749%2C41.06716 HTTP Error 429: Too Many Requests
+yazıldı ski_osm.json 168 KB
+kayak öğeleri {'alan': 114, 'lift': 236, 'piste': 386}
+  ALAN Kayseri | Eski Küllü | {'historic': 'ruins', 'tourism': 'attraction'} 38.7861457 35.0822273
+  ALAN Niğde | Eski Gümüşler | {'name:en': 'Gümüşler Monastery', 'tourism': 'attraction'} 37.9982923 34.7720248
+  ALAN Isparta | None | {'leisure': 'sports_centre', 'name:en': 'Davraz Ski Resort;Davraz Ski Center', 'place': 'locality', 'sport': 'skiing'} 37.7835988 30.7602258
+  ALAN Muğla | None | {'sport': 'water_ski'} 36.816457 28.2885392
+  ALAN Bolu | Kartalkaya Kayak Merkezi | {'addr:city': 'Bolu', 'leisure': 'sports_centre', 'sport': 'skiing'} 40.5884632 31.8068233
+  ALAN Düzce | ICETOWN Buz Pisti | {'leisure': 'pitch', 'sport': 'skiing'} 40.8409406 31.152552
+  ALAN Sivas | Yıldızdağı Kayak Merkezi | {'ele': '2552', 'leisure': 'sports_centre', 'operator': 'Buruciye AŞ.', 'sport': 'fitness;skiing'} 40.1365367 36.9386999
+  ALAN Kastamonu | None | {'leisure': 'sports_centre', 'name:en': 'Ilgaz Ski Centre', 'sport': 'skiing'} 41.0742573 33.7298549
+  ALAN Antalya | None | {'leisure': 'sports_centre', 'name:en': 'Saklıkent Ski Resort', 'sport': 'skiing'} 36.8381974 30.3332204
+  ALAN Kocaeli | Kartepe Kayak Merkezi | {'leisure': 'sports_centre', 'name:en': 'Kartepe Ski Center', 'sport': 'skiing'} 40.6509201 30.0958648
+  ALAN Bursa | Uludağ Kayak Merkezi | {'leisure': 'sports_centre', 'name:en': 'Uludağ Ski Center', 'operator': 'Uludağ A.Ş.', 'sport': 'skiing;snowboard'} 40.1040161 29.1328614
+  ALAN Erzurum | Palandöken Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing', 'wikidata': 'Q29830879', 'wikipedia': 'tr:Palandöken Kayak Merkezi'} 39.8597575 41.2753321
+  ALAN Erzurum | Konaklı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 39.7832284 41.1991527
+  ALAN Kars | Sarıkamış Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 40.3191769 42.6159041
+  ALAN İzmir | Bozdağ Kayak Merkezi | {'leisure': 'sports_centre', 'name:en': 'Bozdağ Ski Center', 'name:tr': 'Bozdağ Kayak', 'sport': 'skiing'} 38.3323028 28.113738
+  ALAN Mersin | Eski Tarsus Evleri | {'name:en': 'Tarsus Old Houses', 'tourism': 'attraction'} 36.9189777 34.8940602
+  ALAN Antalya | Eski Masal Hotel | {'operator': 'Puding Hotels', 'tourism': 'hotel'} 36.885262 30.7065524
+  ALAN Diyarbakır | Karacadağ Kayak Merkezi | {'tourism': 'attraction'} 37.717186 39.8346461
+  ALAN Batman | Zeynel Bey Türbesi Eski Yeri | {'addr:city': 'Hasankey/Batman', 'historic': 'tomb', 'tourism': 'attraction'} 37.7156629 41.4054991
+  ALAN Burdur | Salda Kayak Merkezi | {'name:en': 'Salda Ski Center', 'tourism': 'alpine_hut'} 37.489164 29.681731
+  ALAN Denizli | Denizli Kayak Merkezi | {'addr:city': 'Denizli', 'addr:district': 'Tavas', 'leisure': 'ski_resort', 'operator': 'Denizli Büyük Şehir Belediysi'} 37.3130913 29.1904652
+  ALAN Antalya | Jeanne and Axel's eski taş ev | {'tourism': 'apartment'} 36.2293582 29.6733714
+  ALAN Bursa | Sporant | {'operator': 'Sporant.com Global Online Spor Eğitimi Platformu. Spor eğitimi, antrenmanı e geliştirme konusunda en büyük yardımcınız.', 'sport': 'fitness;table_tennis;climbing;swimming;soccer;basketball;multi;free_flying;scuba_diving;gymnastics;equestrian;yoga;baseball;shooting;skateboard;tennis;chess;boules;exercise;disc_golf;10pin;canoe;billiards;volleyball;skiing'} 40.1820641 29.0654571
+  ALAN Muğla | Kayaköy Han Camping & Pension | {'tourism': 'camp_pitch'} 36.5832437 29.0866758
+  ALAN Ankara | Elmadağ Kayak Merkezi | {'addr:city': 'Ankara', 'addr:district': 'Çankaya', 'leisure': 'sports_centre'} 39.8062934 32.9643616
+  ALAN Kocaeli | Penguen Tepe | {'sport': 'skiing'} 40.7026685 30.1392946
+  ALAN Antalya | Adrasan Kayaköy Villaları | {'tourism': 'hotel'} 36.309033 30.454065
+  ALAN Muğla | Luvinn Kayaköy | {'name:en': 'Luvinn Kayaköy', 'tourism': 'camp_site'} 36.5793508 29.0842669
+  ALAN Hakkâri | Mergebütan Kayak Merkezi | {'alt_name': 'Hakkari Kayak Merkezi', 'ele': '2700', 'leisure': 'sports_centre', 'sport': 'skiing'} 37.5704161 43.6805892
+  ALAN Tekirdağ | Eski Motor Heykeli | {'tourism': 'artwork'} 40.6098995 27.1127813
+  ALAN Zonguldak | Eski Ereğli Otobüsü | {'tourism': 'artwork'} 41.267933 31.4842092
+  ALAN Kayseri | Ottoman Kayak Pisti | {'addr:city': 'Kayseri', 'ele': '3330 3', 'leisure': 'sports_centre'} 38.537931 35.4638841
+  ALAN Kayseri | Library Hotel Erciyes | Ski & Mountain Luxury Hotel | {'addr:city': 'Kayseri', 'tourism': 'hotel'} 38.5296131 35.5287374
+  ALAN Balıkesir | Eski Askeri Tesis Piknik ve Seyir Alanı | {'tourism': 'picnic_site'} 40.3514235 27.9486313
+  ALAN Zonguldak | Eski Bağlık Kantini | {'tourism': 'information'} 41.2723382 31.4467198
+  ALAN İzmir | Eski Mahzen | {'tourism': 'checkpoint'} 37.9421671 27.4333948
+  ALAN Bursa | The Champions Team Ski & Snowboard | {'sport': 'skiing;snowboard'} 40.1044207 29.1332409
+  ALAN Kütahya | Murat Dağı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 38.9445019 29.6307655
+  ALAN Ardahan | Yalnızçam Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 41.0474032 42.5214624
+  ALAN Van | None | {'alt_name': 'Abalı Kayak Merkezi', 'leisure': 'sports_centre', 'sport': 'skiing'} 38.2731015 43.2106609
+  ALAN Artvin | Atabarı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 41.1405549 41.7681388
+  ALAN Gümüşhane | Zigana Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 40.6421015 39.4035104
+  ALAN Bitlis | None | {'leisure': 'sports_centre', 'sport': 'skiing'} 38.4071902 42.099325
+  ALAN Bitlis | El-Aman Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 38.4888549 42.1938077
+  ALAN Ankara | Eski Başbakanlık Parkı | {'leisure': 'park'} 39.891025 32.8601257
+  ALAN Antalya | None | {'building': 'yes', 'sport': 'water_ski'} 36.7547378 31.4347378
+  ALAN Erzincan | Yıldırım Akbulut Kayak Evi | {'building': 'yes', 'tourism': 'hotel'} 39.8731921 39.0341281
+  ALAN İstanbul | Eski Şark Eserleri Müzesi | {'building': 'yes', 'name:en': 'Museum Of Ancient Orient', 'name:tr': 'Eski Şark Eserleri Müzesi', 'tourism': 'museum', 'wikidata': 'Q99397898', 'wikipedia': 'en:Museum of the Ancient Orient'} 41.011393 28.9804023
+  ALAN Denizli | Nikfer Eski Okul Parkı | {'leisure': 'park'} 37.4058779 29.1341241
+  ALAN Erzurum | Konaklı Kayak Merkezi | {'building': 'yes', 'tourism': 'hotel'} 39.7824071 41.1997981
+  ALAN Manisa | Eski Kilise | {'amenity': 'place_of_worship', 'building': 'yes', 'historic': 'ruins', 'tourism': 'attraction'} 38.5492111 28.6490612
+  ALAN Çankırı | eski tahtaköprü | {'tourism': 'attraction'} 40.9507158 33.1994955
+  ALAN None | None | {'landuse': 'meadow', 'sport': 'skiing'} 41.6696291 44.6449786
+  ALAN Kayseri | Eski Kayseri Arkeoloji Müzesi | {'addr:city': 'Kayseri', 'building': 'yes', 'name:en': 'Kayseri Archaeological Museum', 'tourism': 'museum'} 38.7166742 35.4994027
+  ALAN Kocaeli | Eski İzmit Tren Garı | {'building': 'yes', 'tourism': 'museum'} 40.7619714 29.9162868
+  ALAN Kırklareli | Babaeski Festival Alanı | {'addr:city': 'Kırklareli', 'addr:district': 'Babaeski', 'leisure': 'park'} 41.4286225 27.1005744
+  ALAN None | None | {'building': 'yes', 'sport': 'water_ski'} 36.1096482 28.066541
+  ALAN Gümüşhane | Zigana GümüşKayak YaylaKent | {'building': 'yes', 'tourism': 'hotel'} 40.6408918 39.4032532
+  ALAN Gaziantep | Kırkayak Parkı | {'addr:city': 'Gaziantep', 'leisure': 'park', 'wikidata': 'Q49511237'} 37.0627018 37.370048
+  ALAN İstanbul | Eski Spor Salonu | {'building': 'yes', 'leisure': 'sports_centre'} 40.8953217 29.3740995
+  ALAN Nevşehir | Kayakapi Premium Caves | {'tourism': 'hotel'} 38.6362259 34.905875
+  ALAN Erzurum | Kandilli Biathlon Merkezi | {'landuse': 'winter_sports', 'leisure': 'sports_centre', 'name:en': 'Kandilli Biathlon Facility', 'sport': 'biathlon', 'wikidata': 'Q29831291', 'wikipedia': 'en:Kandilli Ski Resort'} 39.9058856 40.8478464
+  ALAN Antalya | Kempinski The Dome | {'building': 'yes', 'operator': 'Kempinski', 'tourism': 'hotel'} 36.8600127 30.9971614
+  ALAN Erzurum | Kayakyolu Şehitler Parkı | {'leisure': 'park'} 39.882707 41.2748289
+  ALAN Ankara | Eski Ankara Bağ Evi | {'building': 'yes', 'tourism': 'museum'} 39.9996854 32.8595071
+  ALAN Mardin | Tarihi Eski Çarşı | {'addr:city': 'Mardin', 'addr:district': 'Dargeçit', 'building': 'yes', 'tourism': 'attraction'} 37.545281 41.7236758
+  ALAN None | Didveli | {'landuse': 'winter_sports', 'operator': 'M.T.A.'} 41.7072504 43.5308729
+  ALAN Adana | Eski Stad (Yıkıldı) | {'leisure': 'pitch', 'name:en': 'Adana 5 Ocak Stadium', 'wikidata': 'Q1467574', 'wikipedia': 'tr:5 Ocak Fatih Terim Stadyumu'} 36.9990668 35.3297283
+  ALAN Hatay | Eski İngiliz Okulu | {'historic': 'yes', 'tourism': 'attraction'} 36.0858844 35.9894103
+  ALAN Bilecik | Eski Bilecik | {'leisure': 'park'} 40.1408274 29.9873769
+  ALAN None | Snow Park | {'leisure': 'pitch', 'sport': 'skiing'} 41.7462618 43.5252017
+  ALAN İstanbul | Eski Açık Tribün | {'building': 'yes', 'tourism': 'museum'} 41.0385496 28.9953909
+  ALAN None | پیست اسکی خوشاکو | {'landuse': 'winter_sports', 'name:en': 'Khoshakoo Ski Resort'} 37.4606372 44.7848439
+  ALAN Bitlis | Nemrut Kayak Merkezi | {'alt_name': 'Nemrut Ski Resort', 'landuse': 'winter_sports'} 38.5823914 42.2668666
+  ALAN Erzincan | Ergan Dağı Kış Sporları Turizm Merkezi | {'alt_name': 'Ergan Kayak Merkezi', 'landuse': 'winter_sports', 'name:en': 'Ergan Mountain Winter Sports and Eco-Tourism Center'} 39.609549 39.4954027
+  ALAN None | Goderdzi Mountain Resort | {'landuse': 'winter_sports', 'operator': 'M.T.A.'} 41.62061 42.5054253
+  ALAN None | Ծաղկաձոր լեռնադահուկային առողջարան | {'landuse': 'winter_sports', 'name:en': 'Tsaghkadzor Ski resort'} 40.5313113 44.6738712
+  ALAN İzmir | Eski Buca Stadyumu | {'leisure': 'stadium', 'wikidata': 'Q6078592', 'wikipedia': 'tr:Buca Stadyumu'} 38.3841094 27.1696976
+  ALAN Muğla | Kempinski Hotel Barbaros Bay Bodrum | {'landuse': 'commercial', 'tourism': 'hotel', 'wikidata': 'Q111415896'} 36.9910631 27.5072426
+  ALAN İstanbul | Bakırköy Belediyesi Eski Dostlar Parkı | {'leisure': 'park'} 40.9881957 28.8381326
+  ALAN Kastamonu | Ilgaz-2 Yurduntepe Kayak Merkezi | {'landuse': 'winter_sports'} 41.0633169 33.6878471
+  ALAN Çankırı | Eski Basketbol Sahası | {'leisure': 'pitch', 'sport': 'basketball'} 40.8090075 33.1278101
+  ALAN Kayseri | Erciyes Kayak Merkezi | {'landuse': 'winter_sports', 'name:en': 'Erciyes Ski Resort', 'sport': 'skiing', 'wikidata': 'Q5385213', 'wikipedia': 'tr:Erciyes Kayak Merkezi'} 38.5587465 35.4929131
+  ALAN Kayseri | Eski Şehir Surları | {'alt_name': 'Dış Kale Surları', 'building': 'yes', 'historic': 'building', 'tourism': 'attraction'} 38.7059104 35.4700907
+  ALAN İzmir | Viski Müzesi | {'building': 'yes', 'tourism': 'museum'} 38.3604062 26.7791517
+  ALAN Adana | Eski Baraj Parkı | {'leisure': 'park', 'operator': 'Adana Büyükşehir Belediyesi'} 37.027968 35.3343014
+  ALAN Erzurum | Eski Yayla (Korkans) | {'leisure': 'garden'} 40.3796653 41.5653999
+  ALAN Adana | Eski Kilise | {'addr:city': 'Adana', 'addr:district': 'Karaisalı', 'building': 'yes', 'operator': 'Turizm Bakanlığı', 'tourism': 'museum'} 37.3217843 35.2195561
+  ALAN Manisa | Eski Gördes Harabeleri | {'historic': 'ruins', 'tourism': 'attraction'} 38.9160912 28.2960379
+  ALAN None | Crystal | {'landuse': 'winter_sports', 'operator': 'Crystal'} 41.7260722 43.5438154
+  ALAN None | Kokhta - Mitarbi | {'landuse': 'winter_sports', 'operator': 'M.T.A.'} 41.7395147 43.5592811
+  ALAN Bartın | Eski Bartın Limanı | {'leisure': 'park'} 41.6380492 32.3340564
+  ALAN Kırklareli | Babaeski Köprüsü | {'tourism': 'attraction', 'wikidata': 'Q6051682', 'wikipedia': 'tr:Babaeski Köprüsü'} 41.4281742 27.0988536
+  ALAN Yalova | Eski Kaplıca Oteli (Yıkıldı) | {'building': 'yes', 'tourism': 'hotel'} 40.5434501 28.8378438
+  ALAN Bartın | Eski İnkumu Durağı Parkı | {'leisure': 'park'} 41.6316593 32.3341829
+  ALAN Bursa | Kervansaray Uludağ Ski Center | {'building': 'yes', 'tourism': 'hotel'} 40.1044657 29.1317532
+  ALAN Bursa | Eğitim Pisti | {'landuse': 'winter_sports'} 40.1086363 29.146018
+  ALAN Bursa | Uludag Kayak Egitim ve Kamp Merkezi | {'building': 'yes', 'tourism': 'guest_house'} 40.1017869 29.1319761
+  ALAN Kastamonu | Ilgaz Kayak Merkezi | {'landuse': 'winter_sports', 'name:en': 'Ilgaz Ski Resort'} 41.0681772 33.732925
+  ALAN Bitlis | Bitlis Kayak Merkezi | {'landuse': 'winter_sports'} 38.4048696 42.0969348
+  ALAN Isparta | Davraz Kayak Merkezi | {'landuse': 'winter_sports'} 37.7723178 30.7516867
+  ALAN Tunceli | Ovacık Kayak Merkezi | {'landuse': 'winter_sports'} 39.3440929 39.2142574
+  ALAN Van | Abalı Kayak Merkezi | {'landuse': 'winter_sports'} 38.2637642 43.2077531
+  ALAN Erzurum | Palandöken Kayak Merkezi | {'landuse': 'winter_sports'} 39.8457668 41.2876088
+  ALAN Erzurum | Konaklı Kayak Merkezi | {'site': 'piste'} 39.7803505 41.2076079
+  ALAN Erzurum | Palandöken Kayak Merkezi | {'site': 'piste'} 39.8472311 41.28959
+  ALAN Kars | Sarıkamış Cıbıltepe | {'site': 'piste'} 40.3039869 42.598767
+  ALAN Kocaeli | Kartepe | {'site': 'piste'} 40.6473981 30.0984914
+  ALAN Isparta | Davraz Dağı | {'site': 'piste'} 37.7700253 30.7512573
+  ALAN Antalya | Saklıkent | {'site': 'piste'} 36.8297859 30.3296998
+  ALAN Kayseri | Kayseri-Erciyes | {'site': 'piste'} 38.557778 35.4925786
+  ALAN Muğla | Kayaköy Harabeleri | {'name:en': 'Ruins of Kayaköy', 'name:tr': 'Kayaköy Harabeleri', 'tourism': 'attraction', 'wikidata': 'Q1168408', 'wikipedia': 'tr:Kayaköy, Fethiye'} 36.5743203 29.0900961
+  ALAN Kastamonu | Ilgaz Kayak Merkezi | {'name:en': 'Ilgaz Ski Resort', 'site': 'piste'} 41.068175 33.7342232
+  ALAN None | Bakuriani | {'landuse': 'winter_sports'} 41.7216009 43.5445362
