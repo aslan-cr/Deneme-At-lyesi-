@@ -1,0 +1,187 @@
+yazıldı ski2_dem.json 5 KB
+dem 166 / 166
+  tekrar 1 https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+küme çevresi: https://overpass-api.de/api/interpreter hata HTTP Error 502: Bad Gateway
+küme çevresi: https://overpass.private.coffee/api/interpreter JSON değil: b'<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\n    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">\n<head>\n  <meta http-equiv="content-type" content="text/html; charset=utf-8" lan'
+  tekrar 1 https://maps.mail.ru/osm/tools/overpass/api/interpreter HTTP Error 504: Gateway Time-out
+küme çevresi: https://maps.mail.ru/osm/tools/overpass/api/interpreter hata HTTP Error 504: Gateway Time-out
+  tekrar 1 https://overpass.kumi.systems/api/interpreter HTTP Error 504: Gateway Timeout
+küme çevresi: https://overpass.kumi.systems/api/interpreter hata HTTP Error 504: Gateway Timeout
+küme çevresi hata küme çevresi başarısız
+yazıldı ski2_cevre.json 0 KB
+  tekrar 1 https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+ad araması: https://overpass-api.de/api/interpreter hata HTTP Error 502: Bad Gateway
+ad araması: https://overpass.private.coffee/api/interpreter 172 öğe, 75 sn
+yazıldı ski2_adlar.json 23 KB
+AD Çambaşı {'place': 'village'} 41.4730123 34.3556263
+AD None {'leisure': 'sports_centre', 'place': 'locality', 'sport': 'skiing'} 37.7835988 30.7602258
+AD Denizli Kayak Merkezi {} 37.3846971 29.1967682
+AD Sakaltutan {'place': 'village'} 38.600258 35.7480111
+AD Çambaşı Tepe {'ele': '1929', 'natural': 'peak'} 36.8128159 32.5863653
+AD Sakaltutan Tepesi {'ele': '1040', 'natural': 'peak'} 39.9044807 31.9659373
+AD Keltepe Res {} 39.9557763 28.0545945
+AD Keltepe Res {} 39.9564391 28.0537193
+AD Keltepe Res {} 39.9567274 28.0526449
+AD Keltepe Res {} 39.956989 28.0516694
+AD Keltepe Res {} 39.9572625 28.0507041
+AD Keltepe Res {} 39.9595882 28.050569
+AD Keltepe Res {} 39.9600862 28.0497531
+AD Keltepe Res {} 39.9607223 28.0485469
+AD Keltepe Res {} 39.9610873 28.0474765
+AD Keltepe Res {} 39.9614952 28.0464218
+AD Keltepe Res {} 39.9619187 28.0455177
+AD Keltepe Res {} 39.9624479 28.0447523
+AD Keltepe Res {} 39.9632402 28.0439786
+AD Keltepe Res {} 39.9637671 28.0432061
+AD Keltepe Res {} 39.9641748 28.042211
+AD Keltepe Res {} 39.9646203 28.0412804
+AD Keltepe Res {} 39.9649485 28.0402771
+AD Keltepe Res {} 39.9655372 28.0394213
+AD Keltepe Res {} 39.9660253 28.0384658
+AD Keltepe Res {} 39.9664934 28.0376468
+AD Keltepe Res {} 39.9669496 28.036801
+AD Keltepe Res {} 39.9674517 28.0359954
+AD Keltepe Res {} 39.9679767 28.035149
+AD Sakaltutan 1 {} 38.6009217 35.7487545
+AD Çambaşı {'place': 'village'} 37.762661 29.5183517
+AD Kop Dağı {'ele': '2918', 'natural': 'peak'} 40.0538597 40.5069743
+AD Çambaşı {'place': 'village'} 40.2261777 39.3032002
+AD Keltepe {'ele': '905', 'natural': 'peak'} 40.8722442 35.2663388
+AD Kartalkaya Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 40.5884632 31.8068233
+AD Çambaşı {'place': 'village'} 40.6956737 40.2468704
+AD Sakaltutan {'place': 'hamlet'} 39.0007353 37.2626406
+AD Sakaltutan {'place': 'isolated_dwelling'} 38.923795 38.3999732
+AD Yıldızdağı Kayak Merkezi {'ele': '2552', 'leisure': 'sports_centre', 'sport': 'fitness;skiing'} 40.1365367 36.9386999
+AD None {'leisure': 'sports_centre', 'sport': 'skiing'} 41.0742573 33.7298549
+AD None {'leisure': 'sports_centre', 'sport': 'skiing'} 36.8381974 30.3332204
+AD Kartepe Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 40.6509201 30.0958648
+AD Uludağ Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing;snowboard'} 40.1040161 29.1328614
+AD Palandöken Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 39.8597575 41.2753321
+AD Konaklı Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 39.7832284 41.1991527
+AD Sarıkamış Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 40.3191769 42.6159041
+AD Bozdağ Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 38.3323028 28.113738
+AD Karacadağ Kayak Merkezi {'tourism': 'attraction'} 37.717186 39.8346461
+AD Keltepe {'ele': '150', 'natural': 'peak'} 40.1985918 25.7786759
+AD Kartalkaya Kayak Merkezi {'place': 'locality'} 40.5902528 31.8080349
+AD Karacadağ Kayak Merkezi {} 37.7171099 39.8343528
+AD Keltepe Res {} 39.9517729 28.0540725
+AD Keltepe Res {} 39.9549805 28.059516
+AD Keltepe Res {} 39.953056 28.0483054
+AD Yedikuyular Kayak Merkezi {'place': 'locality'} 37.646554 37.0405849
+AD Salda Kayak Merkezi {'tourism': 'alpine_hut'} 37.489164 29.681731
+AD Denizli Kayak Merkezi {'leisure': 'ski_resort'} 37.3130913 29.1904652
+AD Karadeniz Kop Dağı Dinlenme Tesisleri {} 40.0320897 40.5163336
+AD Keltepe Mevkii {'place': 'locality'} 41.3928436 27.7836513
+AD Sakaltutan 3 {} 38.599371 35.7513238
+AD Sakaltutan 1 {} 38.600978 35.7487872
+AD Sakaltutan 3 {} 38.5994509 35.7513712
+AD Sakaltutan Çıkış 4 {} 38.600897 35.7486296
+AD Sakaltutan Çıkış 4 {} 38.6009606 35.7486611
+AD Sakaltutan 6 {} 38.5993372 35.7512163
+AD Sakaltutan 6 {} 38.5994031 35.7512552
+AD Sakaltutan Giriş 2 {} 38.6046528 35.7414175
+AD Sakaltutan Giriş 2 {} 38.6046988 35.7414414
+AD Sakaltutan Kavşağı {'place': 'locality'} 38.6300138 35.7248227
+AD Sakaltutan {'place': 'locality'} 38.6353104 35.3815555
+AD Keltepe Yaylası {'ele': '1816', 'place': 'locality'} 38.4689373 36.3030419
+AD Keltepe {'ele': '2279', 'natural': 'peak'} 38.4575207 36.296618
+AD Sakaltutan {'ele': '1768', 'natural': 'peak'} 38.2151205 36.4287329
+AD Keltepe Sırtı {'place': 'locality'} 38.3139154 35.5437541
+AD Keltepe {'natural': 'peak'} 40.2560798 31.8000982
+AD Keltepe Sırtı {'place': 'locality'} 41.6167417 27.8103608
+AD Elmadağ Kayak Merkezi {'leisure': 'sports_centre'} 39.8062934 32.9643616
+AD Keltepe Sırtı {'place': 'locality'} 41.4708852 27.2196901
+AD Güzel Ordu Çambaşı Meydan Fırını {} 40.6257389 37.9657452
+AD Keltepe {'ele': '1793', 'natural': 'peak'} 40.6047236 31.3344497
+AD Keltepe Sırtı {'place': 'locality'} 41.5743934 27.684946
+AD Mergebütan Kayak Merkezi {'ele': '2700', 'leisure': 'sports_centre', 'sport': 'skiing'} 37.5704161 43.6805892
+AD Çambaşı Zabıta Amirliği {'amenity': 'police'} 40.6270628 37.9630117
+AD Çambaşı Merkez Camii {'amenity': 'place_of_worship'} 40.6273187 37.9635882
+AD İbiloğlu Çambaşı Market {} 40.6262947 37.9636995
+AD Kabadüz Belediyesi Çambaşı Parkı {'leisure': 'park'} 40.6273233 37.9641871
+AD Çambaşı Yaylası {'tourism': 'attraction'} 40.6269312 37.9629706
+AD Ottoman Kayak Pisti {'ele': '3330 3', 'leisure': 'sports_centre'} 38.537931 35.4638841
+AD Murat Dağı Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 38.9445019 29.6307655
+AD Yalnızçam Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 41.0474032 42.5214624
+AD Atabarı Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 41.1405549 41.7681388
+AD Zigana Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 40.6421015 39.4035104
+AD El-Aman Kayak Merkezi {'leisure': 'sports_centre', 'sport': 'skiing'} 38.4888549 42.1938077
+AD Nikfer Kayak Merkezi {} 37.3162422 29.1898164
+AD Çambaşı 1. Durak {} 40.0064095 32.8374151
+AD Çambaşı 1. Durak {} 40.0058733 32.8369162
+AD Keltepe Barajı {} 40.8766463 35.2648226
+AD Denizli Kayak Merkezi Yolu {} 37.4035139 29.1363519
+AD Denizli Kayak Merkezi Yolu {} 37.3896199 29.165089
+AD Denizli Kayak Merkezi Yolu {} 37.377419 29.193777
+AD Denizli Kayak Merkezi Yolu {} 37.3827148 29.1922564
+AD Çambaşı Sokağı {} 40.9418369 29.2962082
+AD Çambaşı Sokak {} 38.9355477 26.9345332
+AD Çambaşı Caddesi {} 41.0052698 28.6239829
+AD Çambaşı Caddesi {} 41.0052359 28.6237942
+AD Bozdağ Kayak Tesisleri Yolu {} 38.3510907 28.0851499
+AD Bozdağ Kayak Tesisleri Yolu {} 38.341998 28.0786107
+AD Konaklı Kayak Merkezi {'tourism': 'hotel'} 39.7824071 41.1997981
+AD Çambaşı Sokak {} 37.8747401 32.4594377
+AD Sakaltutan {'landuse': 'residential', 'place': 'hamlet'} 36.9347706 38.1778458
+AD Çambaşı Caddesi Üzeri Parkı {'leisure': 'park'} 41.005901 28.6244183
+AD Çambaşı Caddesi {} 39.9971744 32.8379911
+AD Çambaşı Caddesi {} 39.9966247 32.8379685
+AD Çambaşı Caddesi {} 39.9944092 32.8389745
+AD Çambaşı Caddesi {} 40.0011593 32.8373945
+AD Bozdağ Kayak Tesisleri Yolu {} 38.3543784 28.1010313
+AD Bozdağ Kayak Tesisleri Yolu {} 38.3398316 28.1115386
+AD Hazar Baba Sitesi {'landuse': 'residential'} 37.9410556 40.1888036
+AD Bitlis Kayak Tesisi {'landuse': 'residential'} 38.3965291 42.1360978
+AD Akdağ Kayak Tesisleri {} 40.8764197 35.9062425
+AD Keltepe Sokak {} 38.7272284 35.527084
+AD Keltepe Çıkmazı {} 38.7274112 35.5261734
+AD Kop Dağı Tüneli {} 40.0316698 40.4913018
+AD Akıncılar Keltepe Tümülüsü {} 41.4474824 27.6517993
+AD Yedikuyular Kayak Merkezi {} 37.6414992 37.0397272
+AD پیست اسکی خوشاکو {'landuse': 'winter_sports'} 37.4606372 44.7848439
+AD هتل پیست اسکی خوشاکو {'tourism': 'hotel'} 37.4639255 44.7882557
+AD Nemrut Kayak Merkezi {'landuse': 'winter_sports'} 38.5823914 42.2668666
+AD Ergan Dağı Kış Sporları Turizm Merkezi {'landuse': 'winter_sports'} 39.609549 39.4954027
+AD Denizli Kayak Merkezi {} 37.3087716 29.1903519
+AD Salda Kayak Merkezi {} 37.4681951 29.670139
+AD Salda Kayak Merkezi {} 37.4669922 29.670198
+AD Ծաղկաձոր լեռնադահուկային առողջարան {'landuse': 'winter_sports'} 40.5313113 44.6738712
+AD Çambaşı Sokak {} 40.8186136 29.2911488
+AD Yıldızdağı Kayak Merkezi Yolu {} 40.1257264 36.9504116
+AD Keltepe Sırtı {'natural': 'ridge'} 41.4260279 27.6704621
+AD Çambaşı Sokak {} 40.2162456 29.1494802
+AD Ilgaz-2 Yurduntepe Kayak Merkezi {} 41.0703896 33.6921029
+AD Ilgaz-2 Yurduntepe Kayak Merkezi {} 41.0565357 33.679682
+AD Ilgaz-2 Yurduntepe Kayak Merkezi {'landuse': 'winter_sports'} 41.0633169 33.6878471
+AD Keltepe Çıkmazı {} 38.7267575 35.526923
+AD Keltepe Çıkmazı {} 38.7274546 35.5273466
+AD Kop Dağı Tüneli {} 40.031388 40.491212
+AD Kop Dağı Müdafaası Tarihî Millî Parkı {'leisure': 'nature_reserve'} 40.0297793 40.4526043
+AD Erciyes Kayak Merkezi {'landuse': 'winter_sports', 'sport': 'skiing'} 38.5587465 35.4929131
+AD Akdağ Kayak Merkezi {'landuse': 'winter_sports'} 40.8728006 35.9146497
+AD Zigana Kayak Merkezi Yolu {} 40.640606 39.4041917
+AD Hesarek Kayak Merkezi {} 38.8888906 40.2889416
+AD Akdağ Ski Center {} 40.877578 35.9071414
+AD Eski Kayak Merkezi {} 40.3239356 42.5432927
+AD Kervansaray Uludağ Ski Center {'tourism': 'hotel'} 40.1044657 29.1317532
+AD Ilgaz Kayak Merkezi {} 41.0700176 33.7278288
+AD Ilgaz Kayak Merkezi {} 41.0701449 33.7300817
+AD Ilgaz Kayak Merkezi {'landuse': 'winter_sports'} 41.0681772 33.732925
+AD Bitlis Kayak Merkezi {'landuse': 'winter_sports'} 38.4048696 42.0969348
+AD Davraz Kayak Merkezi {'landuse': 'winter_sports'} 37.7723178 30.7516867
+AD Ovacık Kayak Merkezi {'landuse': 'winter_sports'} 39.3440929 39.2142574
+AD Abalı Kayak Merkezi {'landuse': 'winter_sports'} 38.2637642 43.2077531
+AD Palandöken Kayak Merkezi {'landuse': 'winter_sports'} 39.8457668 41.2876088
+AD Çambaşı Caddesi {} 40.0085349 32.837476
+AD Çambaşı Caddesi {} 40.0065153 32.8373414
+AD Çambaşı Caddesi {} 40.0052589 32.836961
+AD Keltepeler A Tümülüsü {} 41.5374147 27.8373343
+AD Keltepeler B Tümülüsü {} 41.5387086 27.8366569
+AD Çambaşı Caddesi {} 39.9971751 32.8378646
+AD Çambaşı Caddesi {} 39.996624 32.8380949
+AD Konaklı Kayak Merkezi {} 39.7803505 41.2076079
+AD Palandöken Kayak Merkezi {} 39.8472311 41.2891714
+AD Sakaltutan Mahallesi {} 38.6091411 35.7605099
+AD Keltepe Rüzgar Enerji Santrali {} 39.9598748 28.0473325
+AD Kop Dağı Tünelli Geçişi {} 40.0239043 40.4933539
+AD Ilgaz Kayak Merkezi {} 41.068175 33.7342232
