@@ -21,7 +21,7 @@ jobs:
         run: |
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json
-          w = [x for x in open('.github/skynav-places2-trigger').readline().split() if x in ('ski', 'km', 'extra')]
+          w = [x for x in open('.github/skynav-places2-trigger').readline().split() if x in ('ski', 'km', 'extra', 'extra2')]
           print('parts=' + json.dumps(w or ['ski', 'km', 'extra']))
           PY
   part:

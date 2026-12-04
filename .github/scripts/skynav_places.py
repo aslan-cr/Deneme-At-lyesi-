@@ -360,7 +360,71 @@ def wikidata():
             log(name, 'hata', e)
 
 
-PARTS = {'ski': (ski,), 'km': (km,), 'extra': (geonames, wiki, wikidata), 'all': (ski, km, geonames, wiki, wikidata)}
+def extra2():
+    """Mahalle listesini tamamlamak için: Wikidata (Kahramanmaraş'taki koordinatlı her öğe), PTT posta kodu listesi
+    (resmi mahalle adları), Vikipedi ilçe maddeleri ve kategorileri."""
+    q = '''SELECT ?item ?itemLabel ?coord ?ele ?pop ?admLabel (GROUP_CONCAT(DISTINCT ?tl; separator="|") AS ?types) WHERE {
+  ?prov wdt:P300 "TR-46" .
+  ?item wdt:P131+ ?prov ; wdt:P625 ?coord .
+  OPTIONAL { ?item wdt:P2044 ?ele }
+  OPTIONAL { ?item wdt:P1082 ?pop }
+  OPTIONAL { ?item wdt:P131 ?adm }
+  OPTIONAL { ?item wdt:P31 ?t . ?t rdfs:label ?tl . FILTER(LANG(?tl) = "en") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "tr,en". ?item rdfs:label ?itemLabel . ?adm rdfs:label ?admLabel . }
+} GROUP BY ?item ?itemLabel ?coord ?ele ?pop ?admLabel'''
+    for attempt in range(4):
+        time.sleep(65)
+        try:
+            raw = http('https://query.wikidata.org/sparql?' + urllib.parse.urlencode({'query': q, 'format': 'json'}),
+                       headers={'Accept': 'application/sparql-results+json'}, timeout=300, tries=1)
+            b = json.loads(raw)['results']['bindings']
+            save('wd_km_hepsi.json', [{k: v['value'] for k, v in r.items()} for r in b])
+            log('wikidata KM öğe', len(b))
+            break
+        except Exception as e:  # noqa
+            log('wikidata KM hata', e)
+    # PTT posta kodu listesi (resmi il/ilçe/mahalle adları)
+    for u in ('https://postakodu.ptt.gov.tr/Dosyalar/pk_list.zip', 'https://postakodu.ptt.gov.tr/Dosyalar/pk_list.xlsx'):
+        try:
+            raw = http(u, timeout=120, tries=2)
+            name = 'ptt_' + u.rsplit('/', 1)[1]
+            open(os.path.join(OUT, name), 'wb').write(raw)
+            log('PTT indirildi', u, len(raw))
+            break
+        except Exception as e:  # noqa
+            log('PTT hata', u, e)
+    api = 'https://tr.wikipedia.org/w/api.php?'
+    out = {}
+    for d in KM_DISTRICTS.split('|'):
+        time.sleep(3)
+        try:
+            j = json.loads(http(api + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'list': 'allcategories',
+                                                               'acprefix': d, 'aclimit': '100'}), tries=2))
+            cats = [c['*'] for c in j['query']['allcategories']]
+            out[d] = {'cats': cats, 'members': {}}
+            for c in cats:
+                if not re.search(r'mahalle|köy|yerleşim', c, re.I):
+                    continue
+                time.sleep(3)
+                jj = json.loads(http(api + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'generator': 'categorymembers',
+                    'gcmtitle': 'Kategori:' + c, 'gcmlimit': '500', 'prop': 'coordinates', 'colimit': '500'}), tries=2))
+                out[d]['members'][c] = [{'title': p['title'], 'coords': p.get('coordinates')} for p in jj.get('query', {}).get('pages', {}).values()]
+        except Exception as e:  # noqa
+            log('wiki kategori', d, e)
+    save('wiki_km_kategoriler.json', out)
+    log('wiki kategoriler', {d: (len(v['cats']), {c: len(m) for c, m in v['members'].items()}) for d, v in out.items()})
+    for title in ('Pazarcık', 'Pazarcık, Kahramanmaraş'):
+        time.sleep(5)
+        try:
+            jj = json.loads(http(api + urllib.parse.urlencode({'action': 'parse', 'format': 'json', 'page': title, 'prop': 'wikitext', 'redirects': '1'}), tries=2))
+            if 'parse' in jj:
+                save('wiki_pazarcik.json', {'title': jj['parse']['title'], 'text': jj['parse']['wikitext']['*']})
+                break
+        except Exception as e:  # noqa
+            log('wiki Pazarcık', e)
+
+
+PARTS = {'ski': (ski,), 'km': (km,), 'extra': (geonames, wiki, wikidata), 'extra2': (extra2,), 'all': (ski, km, geonames, wiki, wikidata)}
 for step in PARTS[sys.argv[2] if len(sys.argv) > 2 else 'all']:
     try:
         step()
