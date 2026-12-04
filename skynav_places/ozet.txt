@@ -1,0 +1,140 @@
+kayak (Türkiye): https://overpass-api.de/api/interpreter 525 öğe, 85 sn
+kayak il ataması: https://overpass-api.de/api/interpreter uyarı: runtime error: Query timed out in "query" at line 11 after 903 seconds.
+kayak il ataması: https://overpass.private.coffee/api/interpreter uyarı: runtime error: Query timed out in "query" at line 11 after 924 seconds.
+  tekrar 1 https://maps.mail.ru/osm/tools/overpass/api/interpreter HTTP Error 504: Gateway Time-out
+  tekrar 2 https://maps.mail.ru/osm/tools/overpass/api/interpreter HTTP Error 504: Gateway Time-out
+kayak il ataması: https://maps.mail.ru/osm/tools/overpass/api/interpreter hata HTTP Error 504: Gateway Time-out
+kayak il ataması: https://overpass.kumi.systems/api/interpreter hata Expecting value: line 1 column 1 (char 0)
+il ataması yapılamadı kayak il ataması başarısız
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=37.76811%2C37.76601%2C37.77095%2C37.76866 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=37.76811%2C37.76601%2C37.77095%2C37.76866 HTTP Error 429: Too Many Requests
+  tekrar 3 https://api.open-meteo.com/v1/elevation?latitude=37.76811%2C37.76601%2C37.77095%2C37.76866 HTTP Error 429: Too Many Requests
+dem hata HTTP Error 429: Too Many Requests
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=40.10327%2C40.10408%2C40.10370%2C40.09928 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=40.10327%2C40.10408%2C40.10370%2C40.09928 HTTP Error 429: Too Many Requests
+yazıldı ski_osm.json 116 KB
+kayak öğeleri {'alan': 79, 'piste': 280, 'lift': 166}
+  ALAN None | None | {'leisure': 'sports_centre', 'name:en': 'Davraz Ski Resort;Davraz Ski Center', 'place': 'locality', 'sport': 'skiing'} 37.7835988 30.7602258
+  ALAN None | Denizli Kayak Merkezi | {} 37.3846971 29.1967682
+  ALAN None | None | {'sport': 'water_ski'} 36.816457 28.2885392
+  ALAN None | Kartalkaya Kayak Merkezi | {'addr:city': 'Bolu', 'leisure': 'sports_centre', 'sport': 'skiing'} 40.5884632 31.8068233
+  ALAN None | ICETOWN Buz Pisti | {'leisure': 'pitch', 'sport': 'skiing'} 40.8409406 31.152552
+  ALAN None | Yıldızdağı Kayak Merkezi | {'ele': '2552', 'leisure': 'sports_centre', 'operator': 'Buruciye AŞ.', 'sport': 'fitness;skiing'} 40.1365367 36.9386999
+  ALAN None | None | {'leisure': 'sports_centre', 'name:en': 'Ilgaz Ski Centre', 'sport': 'skiing'} 41.0742573 33.7298549
+  ALAN None | None | {'leisure': 'sports_centre', 'name:en': 'Saklıkent Ski Resort', 'sport': 'skiing'} 36.8381974 30.3332204
+  ALAN None | Kartepe Kayak Merkezi | {'leisure': 'sports_centre', 'name:en': 'Kartepe Ski Center', 'sport': 'skiing'} 40.6509201 30.0958648
+  ALAN None | Uludağ Kayak Merkezi | {'leisure': 'sports_centre', 'name:en': 'Uludağ Ski Center', 'operator': 'Uludağ A.Ş.', 'sport': 'skiing;snowboard'} 40.1040161 29.1328614
+  ALAN None | Palandöken Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing', 'wikidata': 'Q29830879', 'wikipedia': 'tr:Palandöken Kayak Merkezi'} 39.8597575 41.2753321
+  ALAN None | Konaklı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 39.7832284 41.1991527
+  ALAN None | Sarıkamış Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 40.3191769 42.6159041
+  ALAN None | Bozdağ Kayak Merkezi | {'leisure': 'sports_centre', 'name:en': 'Bozdağ Ski Center', 'name:tr': 'Bozdağ Kayak', 'sport': 'skiing'} 38.3323028 28.113738
+  ALAN None | Karacadağ Kayak Merkezi | {'tourism': 'attraction'} 37.717186 39.8346461
+  ALAN None | Kartalkaya Kayak Merkezi | {'place': 'locality'} 40.5902528 31.8080349
+  ALAN None | Salda Kayak Merkezi | {'name:en': 'Salda Ski Center', 'tourism': 'alpine_hut'} 37.489164 29.681731
+  ALAN None | Denizli Kayak Merkezi | {'addr:city': 'Denizli', 'addr:district': 'Tavas', 'leisure': 'ski_resort', 'operator': 'Denizli Büyük Şehir Belediysi'} 37.3130913 29.1904652
+  ALAN None | Sporant | {'operator': 'Sporant.com Global Online Spor Eğitimi Platformu. Spor eğitimi, antrenmanı e geliştirme konusunda en büyük yardımcınız.', 'sport': 'fitness;table_tennis;climbing;swimming;soccer;basketball;multi;free_flying;scuba_diving;gymnastics;equestrian;yoga;baseball;shooting;skateboard;tennis;chess;boules;exercise;disc_golf;10pin;canoe;billiards;volleyball;skiing'} 40.1820641 29.0654571
+  ALAN None | Elmadağ Kayak Merkezi | {'addr:city': 'Ankara', 'addr:district': 'Çankaya', 'leisure': 'sports_centre'} 39.8062934 32.9643616
+  ALAN None | Penguen Tepe | {'sport': 'skiing'} 40.7026685 30.1392946
+  ALAN None | Mergebütan Kayak Merkezi | {'alt_name': 'Hakkari Kayak Merkezi', 'ele': '2700', 'leisure': 'sports_centre', 'sport': 'skiing'} 37.5704161 43.6805892
+  ALAN None | Kayak Evi | {'place': 'locality'} 39.6557292 42.9829574
+  ALAN None | Ottoman Kayak Pisti | {'addr:city': 'Kayseri', 'ele': '3330 3', 'leisure': 'sports_centre'} 38.537931 35.4638841
+  ALAN None | The Champions Team Ski & Snowboard | {'sport': 'skiing;snowboard'} 40.1044207 29.1332409
+  ALAN None | Murat Dağı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 38.9445019 29.6307655
+  ALAN None | Yalnızçam Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 41.0474032 42.5214624
+  ALAN None | None | {'alt_name': 'Abalı Kayak Merkezi', 'leisure': 'sports_centre', 'sport': 'skiing'} 38.2731015 43.2106609
+  ALAN None | Atabarı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 41.1405549 41.7681388
+  ALAN None | Zigana Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 40.6421015 39.4035104
+  ALAN None | None | {'leisure': 'sports_centre', 'sport': 'skiing'} 38.4071902 42.099325
+  ALAN None | El-Aman Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 38.4888549 42.1938077
+  ALAN None | Nikfer Kayak Merkezi | {'addr:city': 'DENİZLİ', 'addr:district': 'TAVAS', 'name:en': 'Nikfer Ski Resort'} 37.3162422 29.1898164
+  ALAN None | Elmadağ Kayak Merkezi Yolu | {} 39.8308241 32.9575523
+  ALAN None | Elmadağ Kayak Merkezi Yolu | {} 39.8306761 32.9574885
+  ALAN None | Elmadağ Kayak Merkezi Girişi | {} 39.8150985 32.9585237
+  ALAN None | Elmadağ Kayak Merkezi Girişi | {} 39.8150938 32.958621
+  ALAN None | Elmadağ Kayak Merkezi | {} 39.8086364 32.9595365
+  ALAN None | None | {'building': 'yes', 'sport': 'water_ski'} 36.7547378 31.4347378
+  ALAN None | Yıldırım Akbulut Kayak Evi | {'building': 'yes', 'tourism': 'hotel'} 39.8731921 39.0341281
+  ALAN None | Denizli Kayak Merkezi Yolu | {} 37.4035139 29.1363519
+  ALAN None | Denizli Kayak Merkezi Yolu | {} 37.3896199 29.165089
+  ALAN None | Denizli Kayak Merkezi Yolu | {} 37.377419 29.193777
+  ALAN None | Denizli Kayak Merkezi Yolu | {} 37.3827148 29.1922564
+  ALAN None | Bozdağ Kayak Tesisleri Yolu | {} 38.3510907 28.0851499
+  ALAN None | Bozdağ Kayak Tesisleri Yolu | {} 38.341998 28.0786107
+  ALAN None | Konaklı Kayak Merkezi | {'building': 'yes', 'tourism': 'hotel'} 39.7824071 41.1997981
+  ALAN None | Bozdağ Kayak Tesisleri Yolu | {} 38.3543784 28.1010313
+  ALAN None | Bozdağ Kayak Tesisleri Yolu | {} 38.3398316 28.1115386
+  ALAN None | Bitlis Kayak Tesisi | {'landuse': 'residential'} 38.3965291 42.1360978
+  ALAN None | Kandilli Biathlon Merkezi | {'landuse': 'winter_sports', 'leisure': 'sports_centre', 'name:en': 'Kandilli Biathlon Facility', 'sport': 'biathlon', 'wikidata': 'Q29831291', 'wikipedia': 'en:Kandilli Ski Resort'} 39.9058856 40.8478464
+  ALAN None | Akdağ Kayak Tesisleri | {'building': 'yes'} 40.8764197 35.9062425
+  ALAN None | Nemrut Kayak Merkezi | {'alt_name': 'Nemrut Ski Resort', 'landuse': 'winter_sports'} 38.5823914 42.2668666
+  ALAN None | Ergan Dağı Kış Sporları Turizm Merkezi | {'alt_name': 'Ergan Kayak Merkezi', 'landuse': 'winter_sports', 'name:en': 'Ergan Mountain Winter Sports and Eco-Tourism Center'} 39.609549 39.4954027
+  ALAN None | Yıldızdağı Kayak Merkezi Yolu | {} 40.1257264 36.9504116
+  ALAN None | Ilgaz-2 Yurduntepe Kayak Merkezi | {'landuse': 'winter_sports'} 41.0633169 33.6878471
+  ALAN None | Erciyes Kayak Merkezi | {'landuse': 'winter_sports', 'name:en': 'Erciyes Ski Resort', 'sport': 'skiing', 'wikidata': 'Q5385213', 'wikipedia': 'tr:Erciyes Kayak Merkezi'} 38.5587465 35.4929131
+  ALAN None | Zigana Kayak Merkezi Yolu | {} 40.640606 39.4041917
+  ALAN None | Hesarek Kayak Merkezi | {'building': 'yes', 'site': 'piste'} 38.8888906 40.2889416
+  ALAN None | Akdağ Ski Center | {'building': 'yes'} 40.877578 35.9071414
+  ALAN None | Kervansaray Uludağ Ski Center | {'building': 'yes', 'tourism': 'hotel'} 40.1044657 29.1317532
+  ALAN None | Eğitim Pisti | {'landuse': 'winter_sports'} 40.1086363 29.146018
+  ALAN None | Ilgaz Kayak Merkezi | {'landuse': 'winter_sports', 'name:en': 'Ilgaz Ski Resort'} 41.0681772 33.732925
+  ALAN None | Bitlis Kayak Merkezi | {'landuse': 'winter_sports'} 38.4048696 42.0969348
+  ALAN None | Davraz Kayak Merkezi | {'landuse': 'winter_sports'} 37.7723178 30.7516867
+  ALAN None | Ovacık Kayak Merkezi | {'landuse': 'winter_sports'} 39.3440929 39.2142574
+  ALAN None | Abalı Kayak Merkezi | {'landuse': 'winter_sports'} 38.2637642 43.2077531
+  ALAN None | Palandöken Kayak Merkezi | {'landuse': 'winter_sports'} 39.8457668 41.2876088
+  ALAN None | Güneykaya Kayak Tesisi | {'leisure': 'sports_centre', 'sport': 'skiing'} 39.792408 42.5920031
+  ALAN None | Çambaşı Kayak Merkezi | {'leisure': 'sports_centre', 'sport': 'skiing'} 40.6294478 37.9378335
+  ALAN None | Konaklı Kayak Merkezi | {'site': 'piste'} 39.7803505 41.2076079
+  ALAN None | Palandöken Kayak Merkezi | {'site': 'piste'} 39.8472311 41.28959
+  ALAN None | Sarıkamış Cıbıltepe | {'site': 'piste'} 40.3040738 42.598767
+  ALAN None | Kartepe | {'site': 'piste'} 40.6473981 30.0984914
+  ALAN None | Davraz Dağı | {'site': 'piste'} 37.7700253 30.7512573
+  ALAN None | Saklıkent | {'site': 'piste'} 36.8297859 30.3296998
+  ALAN None | Kayseri-Erciyes | {'site': 'piste'} 38.557778 35.4925786
+  ALAN None | Ilgaz Kayak Merkezi | {'name:en': 'Ilgaz Ski Resort', 'site': 'piste'} 41.068175 33.7342232
+  ALAN None | 336-1: Yakupabdal-Opera-Elmadağ Kayak Merkezi-Karkent Sitesi | {'operator': 'EGO Genel Müdürlüğü'} 39.8734441 32.9028973
+Kahramanmaraş: https://overpass-api.de/api/interpreter 1979 öğe, 654 sn
+  ilçe Andırın
+  ilçe Afşin
+  ilçe Dulkadiroğlu
+  ilçe Türkoğlu
+  ilçe Göksun
+  ilçe Ekinözü
+  ilçe Onikişubat
+  ilçe Pazarcık
+  ilçe Çağlayancerit
+  ilçe Nurhak
+  ilçe Elbistan
+belirsiz ilçe 13
+ilçe netleştirme: https://overpass-api.de/api/interpreter 26 öğe, 36 sn
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=38.11192%2C38.05233%2C38.20319%2C38.01511 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=38.11192%2C38.05233%2C38.20319%2C38.01511 HTTP Error 429: Too Many Requests
+  tekrar 3 https://api.open-meteo.com/v1/elevation?latitude=38.11192%2C38.05233%2C38.20319%2C38.01511 HTTP Error 429: Too Many Requests
+dem hata HTTP Error 429: Too Many Requests
+  tekrar 1 https://api.open-meteo.com/v1/elevation?latitude=37.55461%2C37.59313%2C37.59748%2C37.60021 HTTP Error 429: Too Many Requests
+  tekrar 2 https://api.open-meteo.com/v1/elevation?latitude=37.55461%2C37.59313%2C37.59748%2C37.60021 HTTP Error 429: Too Many Requests
+yazıldı km_osm.json 339 KB
+KM sayılar {"place=village": 543, "place=neighbourhood": 509, "place=suburb": 172, "natural=peak": 149, "place=hamlet": 122, "place=locality": 117, "admin=8": 79, "leisure=park": 48, "diğer": 35, "natural=water": 35, "historic=archaeological_site": 26, "place=isolated_dwelling": 15, "place=town": 11, "historic=castle": 11, "tourism=attraction": 8, "leisure=sports_centre": 7, "leisure=garden": 7, "place=quarter": 7, "tourism=museum": 6, "natural=mountain_range": 4, "historic=ruins": 4, "place=square": 4, "tourism=picnic_site": 3, "leisure=nature_reserve": 3, "leisure=stadium": 3, "historic=memorial": 3, "natural=spring": 3, "natural=hill": 2, "historic=monument": 2, "tourism=viewpoint": 2, "natural=cave_entrance": 2, "natural=scree": 1, "historic=tomb": 1, "place=city": 1, "natural=Anit": 1, "historic=locomotive": 1, "place=province": 1, "tourism=camp_site": 1, "tourism=alpine_hut": 1, "tourism=caravan_site": 1, "tourism=theme_park": 1}
+KM ilçe başına {'Andırın': 187, 'Onikişubat': 456, 'Afşin': 218, 'Elbistan': 189, 'Göksun': 220, 'Dulkadiroğlu': 256, 'Çağlayancerit': 35, 'Türkoğlu': 88, 'Ekinözü': 91, 'Pazarcık': 178, 'Nurhak': 34}
+geonames TR satır 102417 KM kodu ['TR.46']
+yazıldı km_geonames.json 182 KB
+yazıldı tr_geonames_kayak.json 51 KB
+geonames KM kodlar {"P.PPL": 606, "T.HLL": 70, "H.STM": 70, "T.MT": 64, "A.ADM3": 18, "L.AREA": 17, "A.ADM2": 11, "P.PPLA3": 9, "S.DAM": 9, "T.RDGE": 9, "P.PPLA2": 8, "T.PASS": 7, "T.PLN": 5, "S.RSTN": 5, "T.MTS": 5, "H.SPNG": 5, "T.UPLD": 5, "T.MND": 4, "P.PPLX": 3, "S.HTL": 3, "H.MRSH": 1, "P.PPLW": 1, "A.ADM1": 1, "P.PPLA": 1, "S.AIRP": 1, "L.INDS": 1, "H.RSV": 1, "S.CMP": 1, "H.LK": 1, "T.PT": 1, "S.ML": 1, "S.FT": 1, "S.CMPRF": 1, "S.ANS": 1}
+yazıldı wiki_tr_kis_sporlari.json 63 KB
+  tekrar 1 https://tr.wikipedia.org/w/api.php?action=parse&format=json&page=Pazarc%C4%B1k&prop=wikite HTTP Error 429: Too Many Requests
+wiki ilçe Pazarcık HTTP Error 429: Too Many Requests
+  tekrar 1 https://tr.wikipedia.org/w/api.php?action=parse&format=json&page=Pazarc%C4%B1k%2C+Kahraman HTTP Error 429: Too Many Requests
+wiki ilçe Pazarcık, Kahramanmaraş HTTP Error 429: Too Many Requests
+  tekrar 1 https://tr.wikipedia.org/w/api.php?action=parse&format=json&page=T%C3%BCrko%C4%9Flu&prop=w HTTP Error 429: Too Many Requests
+wiki ilçe Türkoğlu HTTP Error 429: Too Many Requests
+yazıldı wiki_tr_ilceler.json 130 KB
+wiki ilçe maddeleri {'Afşin': ('Afşin', 11433), 'Andırın': ('Andırın', 6170), 'Çağlayancerit': ('Çağlayancerit', 7441), 'Dulkadiroğlu': ('Dulkadiroğlu', 3086), 'Ekinözü': ('Ekinözü', 3964), 'Elbistan': ('Elbistan', 59259), 'Göksun': ('Göksun', 7286), 'Nurhak': ('Nurhak', 3673), 'Onikişubat': ('Onikişubat', 12480), 'Türkoğlu': ('Türkoğlu', 8756)}
+en liste 215
+  tekrar 1 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Fadm HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 2 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Fadm HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 3 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Fadm HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+wd_tr_kayak.json hata HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 1 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Ftyp HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 2 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Ftyp HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+  tekrar 3 https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fele+%3Ftyp HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+wd_km_dogal.json hata HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
