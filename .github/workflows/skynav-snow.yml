@@ -1,0 +1,29 @@
+# SkyNav kar doğruluğu: Cuma kar olayının gerçek model verisi (ham yanıtlar + özet) ve geçmiş METAR gözlemleriyle
+# kar/yağmur ayrımı kalibrasyonu. Sonuç skynav_snow/ olarak bu dala yazılır. Tetikleme: .github/skynav-snow-trigger dosyasını değiştirip itmek.
+name: SkyNav kar doğruluğu
+on:
+  push:
+    branches: [ccr-75415aef-qqitct]
+    paths: ['.github/skynav-snow-trigger']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verileri topla ve değerlendir
+        run: |
+          rm -rf skynav_snow
+          python3 .github/scripts/skynav_snow.py skynav_snow || true
+          ls -la skynav_snow skynav_snow/ham || true
+      - name: Sonucu dala yaz
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skynav_snow
+          git commit -m "SkyNav kar doğruluğu sonucu" || exit 0
+          git pull --rebase -q || true
+          git push
