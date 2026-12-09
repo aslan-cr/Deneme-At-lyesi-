@@ -27,6 +27,9 @@ import urllib.request
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'skynav_snow'
 RAW = os.path.join(OUT, 'ham')
+PARTS = os.environ.get('SNOW_PARTS', '12')  # '1' yalnız Cuma verisi, '2' yalnız kalibrasyon
+T0 = time.time()
+BUDGET = float(os.environ.get('SNOW_BUDGET_MIN', '45')) * 60  # kalibrasyon veri toplama üst süresi (iş zaman aşımına düşmesin)
 os.makedirs(RAW, exist_ok=True)
 UA = {'User-Agent': 'skynav-ci-check/1.0', 'Accept-Encoding': 'gzip'}
 LOG = []
@@ -485,10 +488,17 @@ def part2(det_valid):
     meta = iem_meta()
     models = [m for m in CAL_MODELS if m == 'best_match' or m in det_valid or m in ('ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'gem_seamless')]
     samples = []
+    # METAR indirmeleri arka planda (2 eş zamanlı), Open-Meteo istekleri sırayla
+    from concurrent.futures import ThreadPoolExecutor
+    pool = ThreadPoolExecutor(max_workers=2)
+    futs = {icao: pool.submit(iem_obs, icao) for icao in STATIONS}
     for icao, fb in STATIONS.items():
+        if time.time() - T0 > BUDGET:
+            log(f'  sure butcesi doldu ({BUDGET/60:.0f} dk): {icao} ve sonrasi atlandi, eldeki orneklerle devam')
+            break
         lat, lon, elev = meta.get(icao, fb)
         try:
-            obs = iem_obs(icao)
+            obs = futs[icao].result(timeout=max(30, BUDGET - (time.time() - T0)))
         except Exception as e:
             log(f'  {icao}: IEM hata {e}')
             continue
@@ -639,16 +649,19 @@ def evaluate(samples):
 
 def main():
     det = []
-    try:
-        det = part1()
-    except Exception:
-        log('BOLUM 1 HATA:\n' + traceback.format_exc())
-    save_log()
-    try:
-        part2(det)
-    except Exception:
-        log('BOLUM 2 HATA:\n' + traceback.format_exc())
-    save_log()
+    if '1' in PARTS:
+        try:
+            det = part1()
+        except Exception:
+            log('BOLUM 1 HATA:\n' + traceback.format_exc())
+        save_log()
+    if '2' in PARTS:
+        try:
+            part2(det)
+        except Exception:
+            log('BOLUM 2 HATA:\n' + traceback.format_exc())
+        save_log()
+    os._exit(0)  # arka plandaki METAR indirmeleri beklenmesin
 
 
 if __name__ == '__main__':
