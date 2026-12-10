@@ -1,307 +1,306 @@
 ====================================================================================================
 Kahramanmaraş (uygulama noktası)  (37.5753, 36.9228)  yukseklik 527.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -1.2..7.3, yagista RH -, donma seviyesi 930.0..1200.0 m
-  best_match 2026-12-11: yagis 8.8 mm, kar 0.5 cm (2 karli saat), T 0.4..4.3, yagista RH 88.0, donma seviyesi 600.0..1130.0 m
-  best_match 2026-12-12: yagis 8.2 mm, kar 0.1 cm (0 karli saat), T 0.8..3.8, yagista RH 95.9, donma seviyesi 610.0..2120.0 m
-  best_match 2026-12-13: yagis 3.9 mm, kar 0.0 cm (0 karli saat), T 3.9..9.0, yagista RH 79.2, donma seviyesi 1500.0..1640.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -2.5..7.3° | 11: 11.1mm 0.0cm 2.1..4.9° | 12: 7.9mm 0.0cm 2.3..6.7° | 13: 4.9mm 0.0cm 5.2..10.5°
-  gfs_seamless          10: 0.0mm 0.0cm -0.6..5.8° | 11: 15.9mm 0.0cm 0.9..2.1° | 12: 20.1mm 0.0cm 1.2..2.0° | 13: 22.0mm 0.0cm 1.7..3.7°
-  icon_seamless         10: 0.0mm 0.0cm -1.2..7.3° | 11: 8.8mm 0.5cm 0.4..4.3° | 12: 8.2mm 0.1cm 0.8..3.8° | 13: 3.9mm 0.0cm 3.9..9.0°
-  gem_seamless          10: 0.0mm 0.0cm -7.5..4.0° | 11: 9.7mm 1.1cm -3.6..2.9° | 12: 6.2mm 0.0cm 0.5..4.7° | 13: 11.1mm 0.0cm 1.5..6.2°
-  ukmo_seamless         10: 0.0mm 0.0cm -1.3..6.6° | 11: 11.9mm 0.0cm 1.5..3.8° | 12: 8.2mm 0.0cm 1.9..5.3° | 13: 9.3mm 0.0cm 5.2..6.9°
-  meteofrance_seamless  10: 0.5mm 0.0cm -1.5..6.3° | 11: 6.1mm 0.6cm 0.1..3.5° | 12: 5.3mm 0.1cm 0.1..4.1° | 13: 0.5mm 0.0cm 2.1..8.1°
-  ecmwf_ifs             10: 0.0mm 0.0cm -2.2..7.1° | 11: 13.5mm 2.3cm 1.4..4.9° | 12: 9.1mm 0.0cm 1.6..6.4° | 13: 5.1mm 0.0cm 4.9..10.4°
-  ecmwf_aifs025_single  10: 0.2mm 0.0cm -1.3..6.0° | 11: 11.0mm 0.0cm 2.5..3.5° | 12: 6.6mm 0.0cm 2.8..5.4° | 13: 12.9mm 0.0cm 5.1..8.2°
-  jma_seamless          10: 0.0mm 0.0cm -0.6..6.6° | 11: 6.8mm 0.0cm 1.6..4.2° | 12: 13.1mm 0.0cm 2.6..7.9° | 13: 23.3mm 0.0cm 4.0..7.5°
-  cma_grapes_global     10: 0.0mm 0.0cm 0.2..7.2° | 11: 10.1mm 0.0cm 1.7..7.1° | 12: 20.3mm 0.0cm 6.6..10.2° | 13: 35.2mm 0.0cm 5.7..6.8°
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -2.0..7.6, yagista RH -, donma seviyesi 690.0..1200.0 m
+  best_match 2026-12-11: yagis 9.0 mm, kar 0.4 cm (1 karli saat), T 0.4..4.8, yagista RH 84.9, donma seviyesi 610.0..1150.0 m
+  best_match 2026-12-12: yagis 8.1 mm, kar 0.1 cm (0 karli saat), T 0.7..3.7, yagista RH 96.2, donma seviyesi 670.0..2140.0 m
+  best_match 2026-12-13: yagis 5.3 mm, kar 0.0 cm (0 karli saat), T 3.2..9.4, yagista RH 72.8, donma seviyesi 1490.0..1660.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -2.9..7.0° | 11: 6.6mm 0.0cm 2.4..4.6° | 12: 4.7mm 0.0cm 2.6..6.3° | 13: 1.0mm 0.0cm 4.2..10.0°
+  gfs_seamless          10: 0.0mm 0.0cm -0.6..5.8° | 11: 18.9mm 0.0cm 0.8..2.6° | 12: 20.4mm 0.0cm 1.1..1.9° | 13: 11.7mm 0.0cm 1.7..3.7°
+  icon_seamless         10: 0.0mm 0.0cm -2.0..7.6° | 11: 9.0mm 0.4cm 0.4..4.8° | 12: 8.1mm 0.1cm 0.7..3.7° | 13: 5.3mm 0.0cm 3.2..9.4°
+  gem_seamless          10: 0.0mm 0.0cm -6.6..4.4° | 11: 9.1mm 1.2cm -1.4..3.4° | 12: 8.9mm 0.0cm 1.2..5.0° | 13: 15.8mm 0.0cm 0.7..6.0°
+  ukmo_seamless         10: 0.0mm 0.0cm -1.3..5.7° | 11: 8.5mm 0.0cm 1.1..4.0° | 12: 9.7mm 0.0cm 1.1..3.8° | 13: 5.8mm 0.0cm 3.4..7.5°
+  meteofrance_seamless  10: 0.0mm 0.0cm -1.7..5.6° | 11: 4.3mm 0.5cm -0.3..2.7° | 12: 6.6mm 2.1cm -0.3..4.3° | 13: 1.7mm 0.0cm 1.5..7.8°
+  ecmwf_ifs             10: 0.0mm 0.0cm -2.7..6.8° | 11: 7.4mm 0.6cm 1.6..4.5° | 12: 6.0mm 0.0cm 1.9..5.7° | 13: 0.7mm 0.0cm 3.9..10.1°
+  ecmwf_aifs025_single  10: 0.3mm 0.0cm -2.5..5.4° | 11: 11.7mm 0.0cm 2.4..3.2° | 12: 5.9mm 0.0cm 2.9..5.5° | 13: 6.0mm 0.0cm 5.5..8.9°
+  jma_seamless          10: 0.0mm 0.0cm -0.7..6.3° | 11: 9.5mm 0.0cm 1.0..4.1° | 12: 9.5mm 0.0cm 1.7..6.5° | 13: 6.8mm 0.0cm 5.3..8.8°
+  cma_grapes_global     10: 0.1mm 0.0cm -0.6..7.3° | 11: 21.2mm 0.0cm 4.9..7.1° | 12: 17.9mm 0.0cm 6.0..9.5° | 13: 52.2mm 0.1cm 6.5..9.2°
   ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.3 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 4.7/9.9/15.9 mm | kar(model) 0.0/0.0/0.3 cm, >=1cm %4 | kar(Jennings,yerde) 0.1/0.7/2.8 cm, >=1cm %34
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.4/6.5/12.8 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %2 | kar(Jennings,yerde) 0.0/0.2/0.8 cm, >=1cm %8
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 3.1/10.8/19.9 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %3
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 6.0/9.9/15.1 mm | kar(model) 0.0/0.0/0.3 cm, >=1cm %5 | kar(Jennings,yerde) 0.3/0.8/2.0 cm, >=1cm %40
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.7/7.0/18.4 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %1 | kar(Jennings,yerde) 0.0/0.2/0.8 cm, >=1cm %7
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.7/9.8/24.0 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %3
   saatlik (best_match): saat T RH yagis kar donma-sev 850hPa-T
-    2026-12-11T04:00 3.4 78.0 0.1 0.0 1060.0 -3.4
-    2026-12-11T05:00 3.3 81.0 0.1 0.0 1080.0 -3.1
-    2026-12-11T06:00 3.0 86.0 0.2 0.0 1040.0 -3.0
-    2026-12-11T07:00 2.8 88.0 0.2 0.0 1020.0 -3.0
-    2026-12-11T08:00 2.7 88.0 0.2 0.0 950.0 -2.9
-    2026-12-11T09:00 2.8 86.0 0.4 0.0 960.0 -2.9
-    2026-12-11T10:00 2.6 88.0 0.6 0.0 940.0 -3.0
-    2026-12-11T11:00 2.7 90.0 0.6 0.0 960.0 -3.1
-    2026-12-11T12:00 3.4 87.0 0.4 0.0 1010.0 -2.9
-    2026-12-11T13:00 4.0 83.0 0.5 0.0 1000.0 -2.9
-    2026-12-11T14:00 4.3 80.0 0.6 0.0 1020.0 -2.9
-    2026-12-11T15:00 4.3 81.0 0.5 0.0 1020.0 -2.8
-    2026-12-11T16:00 3.7 83.0 0.7 0.0 990.0 -2.9
-    2026-12-11T17:00 3.2 85.0 0.6 0.0 1000.0 -3.0
-    2026-12-11T18:00 2.9 86.0 0.7 0.0 990.0 -3.0
-    2026-12-11T19:00 2.0 92.0 0.9 0.0 940.0 -3.1
-    2026-12-11T20:00 0.7 100.0 0.8 0.1 910.0 -2.9
-    2026-12-11T21:00 0.4 100.0 0.5 0.3 890.0 -2.8
-    2026-12-11T22:00 0.5 99.0 0.1 0.1 880.0 -2.5
-    2026-12-11T23:00 0.7 98.0 0.1 0.0 600.0 -2.3
-    2026-12-12T06:00 1.8 96.0 0.2 0.0 1310.0 -0.4
-    2026-12-12T07:00 1.9 94.0 0.4 0.0 1450.0 -0.2
-    2026-12-12T08:00 1.7 95.0 0.7 0.0 1460.0 -0.2
-    2026-12-12T09:00 1.0 100.0 0.7 0.0 1420.0 -0.6
-    2026-12-12T10:00 1.3 98.0 0.8 0.1 1450.0 -0.6
-    2026-12-12T11:00 1.5 98.0 0.4 0.0 1470.0 -0.5
-    2026-12-12T12:00 2.1 96.0 0.4 0.0 1460.0 -0.5
-    2026-12-12T13:00 2.4 96.0 0.4 0.0 1450.0 -0.5
-    2026-12-12T14:00 2.7 95.0 0.3 0.0 1460.0 -0.4
-    2026-12-12T15:00 3.0 94.0 0.3 0.0 2120.0 -0.1
-    2026-12-12T16:00 3.1 94.0 0.5 0.0 1940.0 0.0
-    2026-12-12T17:00 3.3 95.0 0.5 0.0 1760.0 0.0
-    2026-12-12T18:00 3.4 96.0 0.5 0.0 1580.0 0.1
-    2026-12-12T19:00 3.5 96.0 0.7 0.0 1670.0 0.5
-    2026-12-12T20:00 3.7 96.0 0.7 0.0 1760.0 0.8
-    2026-12-12T21:00 3.8 95.0 0.7 0.0 1850.0 1.1
+    2026-12-11T05:00 3.7 74.0 0.1 0.0 1050.0 -3.0
+    2026-12-11T06:00 3.5 77.0 0.2 0.0 1050.0 -2.9
+    2026-12-11T07:00 3.3 79.0 0.2 0.0 1030.0 -3.0
+    2026-12-11T08:00 3.0 82.0 0.4 0.0 1000.0 -2.9
+    2026-12-11T09:00 2.9 84.0 0.3 0.0 1000.0 -2.9
+    2026-12-11T10:00 2.8 84.0 0.5 0.0 930.0 -3.0
+    2026-12-11T11:00 3.3 85.0 0.3 0.0 970.0 -3.3
+    2026-12-11T12:00 4.2 80.0 0.4 0.0 1010.0 -3.1
+    2026-12-11T13:00 4.5 77.0 0.3 0.0 1030.0 -3.0
+    2026-12-11T14:00 4.8 75.0 0.5 0.0 1050.0 -2.9
+    2026-12-11T15:00 4.4 77.0 0.7 0.0 1050.0 -2.7
+    2026-12-11T16:00 3.8 84.0 0.7 0.0 1050.0 -2.8
+    2026-12-11T17:00 3.4 84.0 0.8 0.0 1040.0 -2.9
+    2026-12-11T18:00 2.7 86.0 1.1 0.0 1010.0 -3.1
+    2026-12-11T19:00 1.7 90.0 1.2 0.0 980.0 -3.3
+    2026-12-11T20:00 0.4 99.0 0.8 0.3 960.0 -3.1
+    2026-12-11T21:00 0.5 99.0 0.2 0.1 950.0 -3.4
+    2026-12-11T22:00 0.6 98.0 0.2 0.1 610.0 -3.0
+    2026-12-11T23:00 0.8 99.0 0.1 0.0 680.0 -2.4
+    2026-12-12T01:00 1.0 97.0 0.1 0.0 710.0 -1.7
+    2026-12-12T03:00 0.7 100.0 0.1 0.0 940.0 -1.0
+    2026-12-12T04:00 1.1 97.0 0.2 0.0 1150.0 -0.7
+    2026-12-12T07:00 1.1 97.0 0.2 0.0 1330.0 -0.5
+    2026-12-12T08:00 1.1 97.0 0.4 0.1 1410.0 -0.2
+    2026-12-12T09:00 1.1 97.0 0.1 0.0 1430.0 -0.5
+    2026-12-12T10:00 1.6 96.0 0.2 0.0 1480.0 -0.2
+    2026-12-12T11:00 1.7 97.0 0.4 0.0 1420.0 -0.5
+    2026-12-12T12:00 2.3 96.0 0.6 0.0 1470.0 -0.4
+    2026-12-12T13:00 2.4 96.0 0.4 0.0 1450.0 -0.4
+    2026-12-12T14:00 2.7 94.0 0.4 0.0 1510.0 -0.2
+    2026-12-12T15:00 3.0 94.0 0.3 0.0 1520.0 -0.1
+    2026-12-12T16:00 3.2 94.0 0.2 0.0 2140.0 -0.1
+    2026-12-12T17:00 3.2 94.0 0.4 0.0 1620.0 0.1
+    2026-12-12T18:00 3.3 96.0 1.4 0.0 1820.0 0.2
+    2026-12-12T19:00 3.3 96.0 1.5 0.0 1890.0 0.1
+    2026-12-12T20:00 3.4 96.0 0.6 0.0 1890.0 0.4
+    2026-12-12T21:00 3.4 97.0 0.6 0.0 1890.0 1.0
 ====================================================================================================
 Kahramanmaraş Havaalanı LTCN  (37.53812, 36.95547)  yukseklik 510.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -1.1..7.4, yagista RH -, donma seviyesi 930.0..1200.0 m
-  best_match 2026-12-11: yagis 8.8 mm, kar 0.5 cm (2 karli saat), T 0.5..4.4, yagista RH 88.0, donma seviyesi 600.0..1130.0 m
-  best_match 2026-12-12: yagis 8.2 mm, kar 0.1 cm (0 karli saat), T 0.9..3.9, yagista RH 95.9, donma seviyesi 610.0..2120.0 m
-  best_match 2026-12-13: yagis 3.9 mm, kar 0.0 cm (0 karli saat), T 4.0..9.1, yagista RH 79.2, donma seviyesi 1500.0..1640.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -2.4..7.4° | 11: 11.1mm 0.0cm 2.2..5.0° | 12: 7.9mm 0.0cm 2.4..6.8° | 13: 4.9mm 0.0cm 5.3..10.6°
-  gfs_seamless          10: 0.0mm 0.0cm -0.5..5.9° | 11: 15.9mm 0.0cm 1.1..2.3° | 12: 20.1mm 0.0cm 1.3..2.2° | 13: 22.0mm 0.0cm 1.9..3.9°
-  icon_seamless         10: 0.0mm 0.0cm -1.1..7.4° | 11: 8.8mm 0.5cm 0.5..4.4° | 12: 8.2mm 0.1cm 0.9..3.9° | 13: 3.9mm 0.0cm 4.0..9.1°
-  gem_seamless          10: 0.0mm 0.0cm -9.6..5.7° | 11: 6.9mm 1.2cm -3.6..3.6° | 12: 4.4mm 0.1cm -0.1..5.4° | 13: 10.3mm 0.0cm 1.4..7.9°
-  ukmo_seamless         10: 0.0mm 0.0cm 0.1..6.3° | 11: 5.5mm 0.0cm 2.5..4.2° | 12: 4.9mm 0.0cm 2.8..6.2° | 13: 8.4mm 0.0cm 5.5..6.7°
-  meteofrance_seamless  10: 0.4mm 0.0cm -1.2..6.7° | 11: 4.1mm 0.1cm 0.4..4.6° | 12: 3.3mm 0.8cm 0.2..4.2° | 13: 0.6mm 0.0cm 1.8..8.6°
-  ecmwf_ifs             10: 0.0mm 0.0cm -2.0..7.3° | 11: 13.5mm 2.3cm 1.6..5.1° | 12: 9.1mm 0.0cm 1.7..6.6° | 13: 5.1mm 0.0cm 5.0..10.6°
-  ecmwf_aifs025_single  10: 0.2mm 0.0cm -1.2..6.1° | 11: 11.0mm 0.0cm 2.6..3.6° | 12: 6.6mm 0.0cm 2.9..5.5° | 13: 12.9mm 0.0cm 5.2..8.3°
-  jma_seamless          10: 0.0mm 0.0cm -0.4..6.7° | 11: 6.8mm 0.0cm 1.8..4.3° | 12: 13.1mm 0.0cm 2.7..8.1° | 13: 23.3mm 0.0cm 4.2..7.7°
-  cma_grapes_global     10: 0.0mm 0.0cm 0.5..7.3° | 11: 9.3mm 0.0cm 2.3..7.8° | 12: 17.7mm 0.0cm 7.2..10.0° | 13: 31.2mm 0.0cm 6.2..7.1°
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -1.9..7.7, yagista RH -, donma seviyesi 690.0..1200.0 m
+  best_match 2026-12-11: yagis 9.0 mm, kar 0.4 cm (1 karli saat), T 0.5..4.9, yagista RH 84.9, donma seviyesi 610.0..1150.0 m
+  best_match 2026-12-12: yagis 8.1 mm, kar 0.1 cm (0 karli saat), T 0.8..3.8, yagista RH 96.2, donma seviyesi 670.0..2140.0 m
+  best_match 2026-12-13: yagis 5.3 mm, kar 0.0 cm (0 karli saat), T 3.3..9.5, yagista RH 72.8, donma seviyesi 1490.0..1660.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -2.8..7.1° | 11: 6.6mm 0.0cm 2.5..4.7° | 12: 4.7mm 0.0cm 2.7..6.4° | 13: 1.0mm 0.0cm 4.3..10.1°
+  gfs_seamless          10: 0.0mm 0.0cm -0.5..5.9° | 11: 18.9mm 0.0cm 1.0..2.8° | 12: 20.4mm 0.0cm 1.3..2.1° | 13: 11.7mm 0.0cm 1.8..3.8°
+  icon_seamless         10: 0.0mm 0.0cm -1.9..7.7° | 11: 9.0mm 0.4cm 0.5..4.9° | 12: 8.1mm 0.1cm 0.8..3.8° | 13: 5.3mm 0.0cm 3.3..9.5°
+  gem_seamless          10: 0.0mm 0.0cm -8.6..6.3° | 11: 7.9mm 1.5cm -0.7..3.9° | 12: 6.1mm 0.0cm 1.2..5.8° | 13: 9.5mm 0.0cm 0.6..7.9°
+  ukmo_seamless         10: 0.0mm 0.0cm -0.2..5.5° | 11: 3.2mm 0.0cm 2.2..4.0° | 12: 5.3mm 0.0cm 3.0..5.4° | 13: 4.1mm 0.0cm 4.6..7.8°
+  meteofrance_seamless  10: 0.0mm 0.0cm -1.4..5.8° | 11: 2.3mm 0.1cm 0.5..4.1° | 12: 4.4mm 2.3cm -0.1..4.2° | 13: 1.6mm 0.0cm 1.2..7.3°
+  ecmwf_ifs             10: 0.0mm 0.0cm -2.6..6.9° | 11: 7.4mm 0.6cm 1.8..4.7° | 12: 6.0mm 0.0cm 2.0..5.9° | 13: 0.7mm 0.0cm 4.1..10.3°
+  ecmwf_aifs025_single  10: 0.3mm 0.0cm -2.4..5.5° | 11: 11.7mm 0.0cm 2.5..3.3° | 12: 5.9mm 0.0cm 3.0..5.6° | 13: 6.0mm 0.0cm 5.6..9.0°
+  jma_seamless          10: 0.0mm 0.0cm -0.6..6.4° | 11: 9.5mm 0.0cm 1.1..4.3° | 12: 9.5mm 0.0cm 1.9..6.6° | 13: 6.8mm 0.0cm 5.4..9.0°
+  cma_grapes_global     10: 0.1mm 0.0cm -0.3..7.5° | 11: 19.0mm 0.0cm 5.1..7.2° | 12: 19.8mm 0.0cm 6.6..9.7° | 13: 44.7mm 0.0cm 6.9..8.8°
   ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.3 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 4.4/9.6/15.4 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.1/0.6/2.3 cm, >=1cm %30
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.4/6.5/12.8 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.1/0.5 cm, >=1cm %1
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 3.0/10.0/19.9 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %1
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 5.8/9.8/15.1 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.2/0.7/1.8 cm, >=1cm %35
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.6/7.0/18.4 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.1/0.5 cm, >=1cm %1
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.6/9.2/23.1 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %1
 ====================================================================================================
 Türkoğlu  (37.38648, 36.84742)  yukseklik 496.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -1.9..7.3, yagista RH -, donma seviyesi 920.0..1190.0 m
-  best_match 2026-12-11: yagis 12.2 mm, kar 0.1 cm (0 karli saat), T 1.0..4.1, yagista RH 85.7, donma seviyesi 880.0..1090.0 m
-  best_match 2026-12-12: yagis 7.9 mm, kar 0.0 cm (0 karli saat), T 2.4..5.3, yagista RH 85.8, donma seviyesi 910.0..2230.0 m
-  best_match 2026-12-13: yagis 3.7 mm, kar 0.0 cm (0 karli saat), T 5.0..9.2, yagista RH 84.2, donma seviyesi 1410.0..1590.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -1.1..6.8° | 11: 17.9mm 0.0cm 1.9..4.5° | 12: 9.6mm 0.0cm 2.0..5.4° | 13: 9.0mm 0.0cm 4.7..8.9°
-  gfs_seamless          10: 0.0mm 0.0cm -0.5..5.5° | 11: 24.1mm 0.0cm 1.1..2.1° | 12: 25.3mm 0.0cm 1.5..2.6° | 13: 27.8mm 0.0cm 1.9..3.4°
-  icon_seamless         10: 0.0mm 0.0cm -1.9..7.3° | 11: 12.2mm 0.1cm 1.0..4.1° | 12: 7.9mm 0.0cm 2.4..5.3° | 13: 3.7mm 0.0cm 5.0..9.2°
-  gem_seamless          10: 0.0mm 0.0cm -8.9..5.4° | 11: 6.7mm 1.0cm -2.3..3.1° | 12: 3.9mm 0.0cm 0.5..4.9° | 13: 10.9mm 0.0cm 1.9..7.5°
-  ukmo_seamless         10: 0.0mm 0.0cm -3.0..7.1° | 11: 13.9mm 0.0cm 2.3..3.8° | 12: 5.4mm 0.0cm 2.9..5.4° | 13: 12.1mm 0.0cm 4.7..7.5°
-  meteofrance_seamless  10: 0.7mm 0.0cm -0.9..5.8° | 11: 16.3mm 0.0cm 1.5..2.7° | 12: 10.0mm 0.0cm 1.4..3.8° | 13: 1.6mm 0.0cm 3.3..7.5°
-  ecmwf_ifs             10: 0.0mm 0.0cm -2.6..7.8° | 11: 15.0mm 0.8cm 2.0..5.2° | 12: 11.8mm 0.0cm 2.3..7.0° | 13: 7.1mm 0.0cm 5.5..11.2°
-  ecmwf_aifs025_single  10: 0.2mm 0.0cm -1.9..5.9° | 11: 13.3mm 0.0cm 2.4..3.4° | 12: 9.0mm 0.0cm 2.7..5.1° | 13: 16.6mm 0.0cm 4.8..7.6°
-  jma_seamless          10: 0.0mm 0.0cm -0.4..6.8° | 11: 6.8mm 0.0cm 1.8..4.4° | 12: 13.1mm 0.0cm 2.8..8.1° | 13: 23.3mm 0.0cm 4.2..7.7°
-  cma_grapes_global     10: 0.0mm 0.0cm -0.6..7.6° | 11: 7.8mm 0.0cm 2.0..7.5° | 12: 18.3mm 0.0cm 6.5..11.1° | 13: 39.1mm 0.0cm 5.1..6.9°
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -2.9..7.5, yagista RH -, donma seviyesi 750.0..1210.0 m
+  best_match 2026-12-11: yagis 9.4 mm, kar 0.2 cm (1 karli saat), T 0.9..4.1, yagista RH 85.6, donma seviyesi 850.0..1120.0 m
+  best_match 2026-12-12: yagis 7.8 mm, kar 0.0 cm (0 karli saat), T 1.9..5.2, yagista RH 86.2, donma seviyesi 890.0..2110.0 m
+  best_match 2026-12-13: yagis 5.4 mm, kar 0.0 cm (0 karli saat), T 3.9..9.2, yagista RH 84.4, donma seviyesi 1310.0..1620.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -1.3..6.5° | 11: 12.9mm 0.0cm 1.8..3.8° | 12: 6.9mm 0.0cm 2.0..5.4° | 13: 2.8mm 0.0cm 4.4..8.9°
+  gfs_seamless          10: 0.0mm 0.0cm -0.4..5.6° | 11: 27.4mm 0.0cm 0.8..2.3° | 12: 27.5mm 0.0cm 1.4..2.4° | 13: 15.8mm 0.0cm 2.0..3.6°
+  icon_seamless         10: 0.0mm 0.0cm -2.9..7.5° | 11: 9.4mm 0.2cm 0.9..4.1° | 12: 7.8mm 0.0cm 1.9..5.2° | 13: 5.4mm 0.0cm 3.9..9.2°
+  gem_seamless          10: 0.0mm 0.0cm -8.2..6.1° | 11: 6.9mm 1.5cm -0.5..3.4° | 12: 5.2mm 0.0cm 1.3..5.4° | 13: 9.2mm 0.0cm 0.4..7.5°
+  ukmo_seamless         10: 0.0mm 0.0cm -3.0..6.2° | 11: 10.5mm 0.0cm 1.9..3.9° | 12: 7.2mm 0.0cm 2.5..4.2° | 13: 4.5mm 0.0cm 3.8..8.1°
+  meteofrance_seamless  10: 0.6mm 0.0cm -0.8..5.4° | 11: 14.9mm 0.0cm 0.8..2.1° | 12: 10.5mm 0.0cm 1.0..4.0° | 13: 3.9mm 0.0cm 3.0..7.8°
+  ecmwf_ifs             10: 0.0mm 0.0cm -2.5..7.3° | 11: 11.0mm 0.2cm 2.1..4.6° | 12: 6.5mm 0.0cm 2.6..6.4° | 13: 1.6mm 0.0cm 5.2..11.0°
+  ecmwf_aifs025_single  10: 0.3mm 0.0cm -2.1..5.6° | 11: 14.2mm 0.0cm 2.1..3.1° | 12: 7.9mm 0.0cm 2.8..5.1° | 13: 8.5mm 0.0cm 5.0..8.4°
+  jma_seamless          10: 0.0mm 0.0cm -0.5..6.5° | 11: 9.5mm 0.0cm 1.2..4.3° | 12: 9.5mm 0.0cm 1.9..6.7° | 13: 6.8mm 0.0cm 5.5..9.0°
+  cma_grapes_global     10: 0.5mm 0.0cm -0.6..8.0° | 11: 20.0mm 0.0cm 4.4..7.8° | 12: 21.7mm 0.0cm 6.6..9.7° | 13: 55.9mm 0.0cm 6.4..9.3°
   ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.3 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 5.3/10.8/19.5 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %5 | kar(Jennings,yerde) 0.2/0.7/1.9 cm, >=1cm %31
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 4.0/7.6/15.3 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %1 | kar(Jennings,yerde) 0.0/0.1/0.5 cm, >=1cm %3
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 4.0/13.6/25.9 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 6.7/12.4/19.7 mm | kar(model) 0.0/0.0/0.4 cm, >=1cm %8 | kar(Jennings,yerde) 0.2/0.8/2.3 cm, >=1cm %41
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 4.6/9.1/18.5 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %1 | kar(Jennings,yerde) 0.0/0.2/0.5 cm, >=1cm %4
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 2.6/11.8/26.7 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
 ====================================================================================================
 Pazarcık  (37.48949, 37.29352)  yukseklik 747.0 m
-  best_match 2026-12-10: yagis 0.2 mm, kar 0.1 cm (0 karli saat), T -1.6..4.3, yagista RH 77.5, donma seviyesi 690.0..1140.0 m
-  best_match 2026-12-11: yagis 9.0 mm, kar 6.2 cm (18 karli saat), T 0.9..1.7, yagista RH 91.3, donma seviyesi 860.0..1010.0 m
-  best_match 2026-12-12: yagis 7.5 mm, kar 0.5 cm (2 karli saat), T 1.6..4.0, yagista RH 88.2, donma seviyesi 950.0..2010.0 m
-  best_match 2026-12-13: yagis 3.8 mm, kar 0.0 cm (0 karli saat), T 4.1..6.4, yagista RH 86.8, donma seviyesi 1410.0..1610.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -3.1..5.0° | 11: 10.6mm 0.0cm 1.5..2.5° | 12: 7.4mm 0.0cm 1.5..3.9° | 13: 6.0mm 0.0cm 3.5..8.1°
-  gfs_seamless          10: 0.0mm 0.0cm -1.5..3.1° | 11: 16.2mm 0.6cm -0.4..1.1° | 12: 21.8mm 0.0cm -1.5..2.1° | 13: 25.5mm 0.0cm 2.0..3.0°
-  icon_seamless         10: 0.2mm 0.1cm -1.6..4.3° | 11: 9.0mm 6.2cm 0.9..1.7° | 12: 7.5mm 0.5cm 1.6..4.0° | 13: 3.8mm 0.0cm 4.1..6.4°
-  gem_seamless          10: 0.0mm 0.0cm -8.6..4.5° | 11: 11.6mm 4.9cm -2.8..1.3° | 12: 3.6mm 0.2cm -0.5..3.1° | 13: 16.5mm 0.0cm 2.2..5.3°
-  ukmo_seamless         10: 0.0mm 0.0cm -1.5..3.4° | 11: 12.6mm 0.0cm 0.2..1.0° | 12: 7.1mm 0.0cm 1.0..3.7° | 13: 13.6mm 0.0cm 3.3..4.3°
-  meteofrance_seamless  10: 0.3mm 0.2cm -2.2..3.8° | 11: 5.2mm 3.6cm 0.1..1.3° | 12: 4.1mm 1.5cm 0.7..3.4° | 13: 1.8mm 0.0cm 2.5..6.1°
-  ecmwf_ifs             10: 0.0mm 0.0cm -2.9..4.8° | 11: 9.0mm 0.0cm 1.4..2.3° | 12: 7.3mm 0.0cm 1.7..4.1° | 13: 5.4mm 0.0cm 3.3..8.0°
-  ecmwf_aifs025_single  10: 0.3mm 0.0cm -2.0..4.7° | 11: 11.2mm 0.0cm 1.5..2.2° | 12: 6.4mm 0.0cm 1.9..4.2° | 13: 12.1mm 0.0cm 4.1..7.1°
-  jma_seamless          10: 0.0mm 0.0cm -0.5..4.2° | 11: 7.4mm 0.0cm 0.9..1.6° | 12: 13.5mm 0.0cm 1.0..5.3° | 13: 25.1mm 0.0cm 3.0..5.7°
-  cma_grapes_global     10: 0.0mm 0.0cm -1.6..6.0° | 11: 5.2mm 0.0cm 0.4..6.4° | 12: 11.1mm 0.0cm 5.2..8.3° | 13: 29.8mm 0.0cm 4.0..5.2°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.5 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %1 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %1
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 5.6/9.6/15.0 mm | kar(model) 0.0/0.0/2.9 cm, >=1cm %13 | kar(Jennings,yerde) 1.2/2.5/5.0 cm, >=1cm %95
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.1/6.3/13.6 mm | kar(model) 0.0/0.0/0.6 cm, >=1cm %9 | kar(Jennings,yerde) 0.2/0.6/1.5 cm, >=1cm %25
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 2.7/9.5/20.1 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %4 | kar(Jennings,yerde) 0.0/0.1/0.6 cm, >=1cm %6
+  best_match 2026-12-10: yagis 0.2 mm, kar 0.1 cm (0 karli saat), T -2.8..4.3, yagista RH 78.5, donma seviyesi 600.0..1130.0 m
+  best_match 2026-12-11: yagis 8.0 mm, kar 5.6 cm (13 karli saat), T 0.6..2.0, yagista RH 91.8, donma seviyesi 830.0..1020.0 m
+  best_match 2026-12-12: yagis 7.8 mm, kar 0.6 cm (3 karli saat), T 1.3..3.9, yagista RH 87.7, donma seviyesi 910.0..2090.0 m
+  best_match 2026-12-13: yagis 3.9 mm, kar 0.0 cm (0 karli saat), T 4.0..6.6, yagista RH 83.8, donma seviyesi 1340.0..1790.0 m
+  ecmwf_ifs025          10: 0.1mm 0.0cm -3.5..4.5° | 11: 9.2mm 0.0cm 1.3..2.0° | 12: 5.6mm 0.0cm 1.6..3.7° | 13: 0.9mm 0.0cm 3.2..7.2°
+  gfs_seamless          10: 0.0mm 0.0cm -1.6..3.3° | 11: 16.0mm 0.1cm -0.3..1.4° | 12: 17.2mm 0.0cm 1.1..2.3° | 13: 7.1mm 0.0cm 0.7..3.1°
+  icon_seamless         10: 0.2mm 0.1cm -2.8..4.3° | 11: 8.0mm 5.6cm 0.6..2.0° | 12: 7.8mm 0.6cm 1.3..3.9° | 13: 3.9mm 0.0cm 4.0..6.6°
+  gem_seamless          10: 0.0mm 0.0cm -7.8..4.7° | 11: 11.0mm 1.1cm -1.2..1.8° | 12: 6.5mm 0.0cm 0.4..3.2° | 13: 8.4mm 0.0cm 1.2..5.4°
+  ukmo_seamless         10: 0.0mm 0.0cm -1.4..2.6° | 11: 10.8mm 0.1cm -0.0..1.0° | 12: 7.4mm 0.0cm 0.8..2.6° | 13: 5.6mm 0.0cm 2.7..5.1°
+  meteofrance_seamless  10: 0.0mm 0.0cm -2.3..3.1° | 11: 3.5mm 2.5cm -0.4..0.9° | 12: 3.9mm 2.1cm 0.4..3.2° | 13: 1.8mm 0.0cm 2.5..6.6°
+  ecmwf_ifs             10: 0.1mm 0.0cm -3.9..4.5° | 11: 9.9mm 0.0cm 1.3..2.1° | 12: 5.4mm 0.0cm 1.5..3.5° | 13: 0.8mm 0.0cm 3.0..7.0°
+  ecmwf_aifs025_single  10: 0.4mm 0.0cm -3.9..3.6° | 11: 11.9mm 0.0cm 1.3..1.9° | 12: 6.0mm 0.0cm 1.7..4.4° | 13: 5.5mm 0.0cm 4.4..7.9°
+  jma_seamless          10: 0.0mm 0.0cm -0.5..3.8° | 11: 9.0mm 0.0cm 0.6..1.4° | 12: 8.7mm 0.0cm 0.9..4.2° | 13: 5.4mm 0.0cm 3.6..7.1°
+  cma_grapes_global     10: 0.8mm 0.0cm -2.3..5.7° | 11: 15.4mm 0.0cm 3.1..4.9° | 12: 19.7mm 0.0cm 4.6..7.3° | 13: 32.9mm 0.0cm 4.6..6.6°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.1/0.4 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 6.6/10.9/16.2 mm | kar(model) 0.0/0.0/2.0 cm, >=1cm %12 | kar(Jennings,yerde) 1.6/3.0/5.4 cm, >=1cm %97
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.6/7.1/17.6 mm | kar(model) 0.0/0.0/0.3 cm, >=1cm %9 | kar(Jennings,yerde) 0.3/0.7/1.7 cm, >=1cm %28
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.2/8.1/20.0 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %3 | kar(Jennings,yerde) 0.0/0.1/0.6 cm, >=1cm %7
 ====================================================================================================
 Andırın  (37.57502, 36.35525)  yukseklik 1028.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -1.4..4.0, yagista RH -, donma seviyesi 920.0..1330.0 m
-  best_match 2026-12-11: yagis 14.6 mm, kar 7.9 cm (14 karli saat), T 0.6..1.5, yagista RH 83.3, donma seviyesi 1100.0..2040.0 m
-  best_match 2026-12-12: yagis 8.9 mm, kar 0.0 cm (0 karli saat), T 1.6..3.8, yagista RH 80.2, donma seviyesi 1770.0..2280.0 m
-  best_match 2026-12-13: yagis 6.0 mm, kar 0.0 cm (0 karli saat), T 3.3..5.2, yagista RH 81.6, donma seviyesi 1600.0..1860.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -5.6..5.7° | 11: 5.3mm 0.0cm -1.6..2.7° | 12: 7.0mm 0.0cm 1.0..5.6° | 13: 14.5mm 0.0cm 1.8..5.0°
-  gfs_seamless          10: 0.0mm 0.0cm -3.4..3.3° | 11: 8.9mm 3.7cm -1.9..-0.1° | 12: 4.5mm 0.3cm -0.6..0.9° | 13: 25.4mm 0.0cm 0.2..1.1°
-  icon_seamless         10: 0.0mm 0.0cm -1.4..4.0° | 11: 14.6mm 7.9cm 0.6..1.5° | 12: 8.9mm 0.0cm 1.6..3.8° | 13: 6.0mm 0.0cm 3.3..5.2°
-  gem_seamless          10: 0.0mm 0.0cm -6.4..2.2° | 11: 42.2mm 13.9cm -1.2..0.4° | 12: 12.7mm 0.0cm 0.5..2.3° | 13: 33.8mm 0.0cm 1.1..2.5°
-  ukmo_seamless         10: 0.1mm 0.1cm -2.4..3.8° | 11: 26.5mm 18.6cm -0.9..-0.3° | 12: 16.9mm 3.2cm -0.3..1.6° | 13: 21.6mm 0.0cm 1.2..2.3°
-  meteofrance_seamless  10: 0.7mm 0.5cm -7.0..1.2° | 11: 29.5mm 20.6cm -1.3..-0.4° | 12: 35.4mm 4.1cm -0.5..1.8° | 13: 7.8mm 0.0cm 1.7..2.9°
-  ecmwf_ifs             10: 0.0mm 0.0cm -6.2..4.1° | 11: 12.5mm 5.3cm -1.4..1.3° | 12: 11.4mm 0.0cm 1.0..4.1° | 13: 18.7mm 2.9cm 1.6..3.5°
-  ecmwf_aifs025_single  10: 0.0mm 0.0cm -4.2..4.2° | 11: 13.9mm 0.0cm -0.4..1.4° | 12: 10.0mm 0.0cm 0.9..3.8° | 13: 22.4mm 0.0cm 2.4..5.1°
-  jma_seamless          10: 0.0mm 0.0cm -1.8..4.1° | 11: 14.4mm 2.5cm -0.5..0.9° | 12: 11.6mm 0.0cm 0.7..4.2° | 13: 31.3mm 0.0cm 1.2..3.6°
-  cma_grapes_global     10: 0.0mm 0.0cm -2.6..4.6° | 11: 7.2mm 0.0cm -0.2..5.4° | 12: 21.5mm 0.0cm 4.1..7.3° | 13: 34.4mm 0.0cm 3.4..5.1°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.1 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.0 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 4.4/10.5/18.9 mm | kar(model) 0.0/0.4/8.8 cm, >=1cm %46 | kar(Jennings,yerde) 2.0/5.2/10.8 cm, >=1cm %97
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.2/8.4/17.6 mm | kar(model) 0.0/0.0/0.5 cm, >=1cm %6 | kar(Jennings,yerde) 0.5/1.7/6.3 cm, >=1cm %70
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 5.4/15.8/30.1 mm | kar(model) 0.0/0.0/0.3 cm, >=1cm %7 | kar(Jennings,yerde) 0.1/1.5/9.6 cm, >=1cm %58
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -2.4..4.5, yagista RH -, donma seviyesi 850.0..1360.0 m
+  best_match 2026-12-11: yagis 15.9 mm, kar 7.7 cm (14 karli saat), T 0.4..1.2, yagista RH 82.4, donma seviyesi 1080.0..2050.0 m
+  best_match 2026-12-12: yagis 18.2 mm, kar 0.0 cm (0 karli saat), T 1.5..3.6, yagista RH 81.8, donma seviyesi 1750.0..2260.0 m
+  best_match 2026-12-13: yagis 12.5 mm, kar 0.0 cm (0 karli saat), T 2.9..4.7, yagista RH 80.5, donma seviyesi 1680.0..1930.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -6.1..5.4° | 11: 9.3mm 1.1cm -0.8..2.5° | 12: 4.1mm 0.0cm 0.6..4.6° | 13: 6.4mm 0.0cm 2.1..4.7°
+  gfs_seamless          10: 0.0mm 0.0cm -3.5..3.6° | 11: 10.9mm 4.8cm -1.6..0.7° | 12: 24.3mm 1.8cm -0.8..0.6° | 13: 26.2mm 1.7cm -0.0..0.7°
+  icon_seamless         10: 0.0mm 0.0cm -2.4..4.5° | 11: 15.9mm 7.7cm 0.4..1.2° | 12: 18.2mm 0.0cm 1.5..3.6° | 13: 12.5mm 0.0cm 2.9..4.7°
+  gem_seamless          10: 0.1mm 0.1cm -6.4..2.3° | 11: 46.6mm 4.1cm -0.7..0.9° | 12: 27.2mm 0.0cm 0.5..2.7° | 13: 39.3mm 0.0cm 0.9..2.7°
+  ukmo_seamless         10: 0.0mm 0.0cm -2.0..2.8° | 11: 20.5mm 14.3cm -1.2..-0.1° | 12: 19.7mm 1.7cm -0.6..1.3° | 13: 22.9mm 0.0cm 1.1..3.5°
+  meteofrance_seamless  10: 0.9mm 0.6cm -5.1..1.4° | 11: 27.8mm 19.5cm -2.0..-0.7° | 12: 33.0mm 8.9cm -0.7..1.7° | 13: 6.7mm 0.0cm 1.1..3.4°
+  ecmwf_ifs             10: 0.0mm 0.0cm -6.7..3.6° | 11: 12.1mm 6.0cm -1.5..1.3° | 12: 7.5mm 0.0cm 0.8..3.0° | 13: 6.5mm 0.3cm 2.2..4.1°
+  ecmwf_aifs025_single  10: 0.0mm 0.0cm -6.4..3.9° | 11: 14.3mm 0.4cm -1.0..1.4° | 12: 8.4mm 0.0cm 1.1..3.9° | 13: 12.3mm 0.0cm 3.3..6.1°
+  jma_seamless          10: 0.0mm 0.0cm -2.0..3.7° | 11: 25.7mm 2.3cm -0.8..0.5° | 12: 12.1mm 0.0cm 0.5..3.0° | 13: 9.8mm 0.0cm 2.0..4.7°
+  cma_grapes_global     10: 0.1mm 0.0cm -2.5..4.4° | 11: 12.6mm 0.0cm 0.9..4.5° | 12: 15.1mm 0.0cm 3.4..7.9° | 13: 48.2mm 0.0cm 3.2..6.0°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.1 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 5.8/10.8/18.2 mm | kar(model) 0.0/0.2/9.0 cm, >=1cm %40 | kar(Jennings,yerde) 2.6/5.8/11.0 cm, >=1cm %100
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 4.5/10.2/22.3 mm | kar(model) 0.0/0.0/0.5 cm, >=1cm %8 | kar(Jennings,yerde) 0.6/1.9/8.0 cm, >=1cm %77
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 5.2/16.3/32.3 mm | kar(model) 0.0/0.0/2.0 cm, >=1cm %13 | kar(Jennings,yerde) 0.2/1.8/10.6 cm, >=1cm %68
 ====================================================================================================
 Çağlayancerit  (37.74997, 37.29278)  yukseklik 1094.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -3.2..0.4, yagista RH -, donma seviyesi 910.0..1160.0 m
-  best_match 2026-12-11: yagis 13.9 mm, kar 9.7 cm (18 karli saat), T -2.7..-0.6, yagista RH 95.2, donma seviyesi 940.0..1090.0 m
-  best_match 2026-12-12: yagis 8.3 mm, kar 5.2 cm (11 karli saat), T -2.4..1.0, yagista RH 96.2, donma seviyesi 970.0..1380.0 m
-  best_match 2026-12-13: yagis 10.2 mm, kar 0.3 cm (2 karli saat), T 1.0..2.4, yagista RH 97.3, donma seviyesi 1390.0..1500.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -10.6..-1.2° | 11: 17.9mm 0.7cm -1.9..0.5° | 12: 13.5mm 0.0cm 0.7..2.8° | 13: 12.7mm 0.0cm 1.8..2.5°
-  gfs_seamless          10: 0.1mm 0.1cm -6.2..0.0° | 11: 18.6mm 13.0cm -3.8..-1.0° | 12: 20.2mm 14.1cm -5.6..0.3° | 13: 27.0mm 14.0cm 0.2..1.2°
-  icon_seamless         10: 0.0mm 0.0cm -3.2..0.4° | 11: 13.9mm 9.7cm -2.7..-0.6° | 12: 8.3mm 5.2cm -2.4..1.0° | 13: 10.2mm 0.3cm 1.0..2.4°
-  gem_seamless          10: 0.0mm 0.0cm -8.7..0.8° | 11: 5.1mm 3.6cm -6.0..-0.1° | 12: 3.2mm 0.2cm -2.4..2.8° | 13: 11.3mm 0.0cm 1.1..3.3°
-  ukmo_seamless         10: 0.1mm 0.1cm -2.9..0.7° | 11: 12.3mm 8.6cm -2.0..-0.9° | 12: 7.0mm 1.2cm -1.7..0.3° | 13: 14.2mm 0.0cm 0.2..0.5°
-  meteofrance_seamless  10: 0.5mm 0.4cm -9.9..-0.5° | 11: 7.9mm 5.5cm -3.4..-1.2° | 12: 3.3mm 0.7cm -2.5..1.5° | 13: 4.3mm 0.0cm 0.8..2.8°
-  ecmwf_ifs             10: 0.0mm 0.0cm -9.3..-0.9° | 11: 19.2mm 8.8cm -2.5..0.5° | 12: 11.8mm 0.0cm 0.5..2.4° | 13: 9.9mm 0.0cm 1.4..2.0°
-  ecmwf_aifs025_single  10: 0.3mm 0.1cm -6.0..1.3° | 11: 11.2mm 0.2cm -0.4..1.9° | 12: 6.4mm 0.0cm 1.8..4.5° | 13: 14.6mm 0.0cm 4.5..5.8°
-  jma_seamless          10: 0.0mm 0.0cm -2.8..2.0° | 11: 7.4mm 5.2cm -1.3..-0.6° | 12: 13.5mm 1.1cm -1.3..3.1° | 13: 25.1mm 0.0cm 0.8..3.5°
-  cma_grapes_global     10: 0.0mm 0.0cm -1.7..3.5° | 11: 10.3mm 0.4cm -1.3..5.0° | 12: 19.0mm 0.0cm 4.3..6.1° | 13: 27.5mm 0.3cm 2.7..4.1°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.1/0.4 mm | kar(model) 0.0/0.0/0.2 cm, >=1cm %1 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %1
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 7.0/11.6/18.4 mm | kar(model) 0.4/4.2/9.4 cm, >=1cm %73 | kar(Jennings,yerde) 3.1/6.4/9.5 cm, >=1cm %100
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 4.3/9.4/16.4 mm | kar(model) 0.0/0.0/2.1 cm, >=1cm %25 | kar(Jennings,yerde) 0.4/1.6/4.1 cm, >=1cm %70
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 5.5/15.3/27.6 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %3 | kar(Jennings,yerde) 0.2/1.1/4.8 cm, >=1cm %51
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -4.4..0.4, yagista RH -, donma seviyesi 830.0..1160.0 m
+  best_match 2026-12-11: yagis 15.3 mm, kar 10.6 cm (19 karli saat), T -2.5..-0.6, yagista RH 95.4, donma seviyesi 960.0..1090.0 m
+  best_match 2026-12-12: yagis 8.4 mm, kar 5.7 cm (11 karli saat), T -2.2..0.9, yagista RH 96.2, donma seviyesi 980.0..1300.0 m
+  best_match 2026-12-13: yagis 12.7 mm, kar 0.1 cm (1 karli saat), T 0.5..2.3, yagista RH 93.9, donma seviyesi 1350.0..1500.0 m
+  ecmwf_ifs025          10: 0.1mm 0.0cm -11.2..-1.6° | 11: 14.0mm 9.0cm -2.1..0.5° | 12: 10.2mm 0.0cm 0.8..2.5° | 13: 6.9mm 0.0cm 1.1..2.2°
+  gfs_seamless          10: 0.0mm 0.0cm -6.2..0.1° | 11: 16.9mm 11.8cm -3.8..-0.6° | 12: 19.4mm 13.2cm -1.4..0.3° | 13: 10.6mm 4.3cm -1.9..1.0°
+  icon_seamless         10: 0.0mm 0.0cm -4.4..0.4° | 11: 15.3mm 10.6cm -2.5..-0.6° | 12: 8.4mm 5.7cm -2.2..0.9° | 13: 12.7mm 0.1cm 0.5..2.3°
+  gem_seamless          10: 0.0mm 0.0cm -7.8..0.9° | 11: 5.2mm 2.7cm -4.9..0.5° | 12: 4.5mm 0.8cm -2.0..3.2° | 13: 11.1mm 0.0cm 1.2..3.2°
+  ukmo_seamless         10: 0.0mm 0.0cm -3.3..0.1° | 11: 10.9mm 7.6cm -2.1..-1.4° | 12: 7.3mm 1.8cm -1.7..0.4° | 13: 10.2mm 0.0cm 0.3..1.7°
+  meteofrance_seamless  10: 0.2mm 0.1cm -9.9..-1.9° | 11: 6.8mm 4.8cm -4.3..-1.8° | 12: 2.5mm 0.9cm -3.1..1.5° | 13: 3.8mm 0.0cm 0.8..3.4°
+  ecmwf_ifs             10: 0.0mm 0.0cm -9.4..-1.1° | 11: 14.8mm 9.9cm -1.2..-0.0° | 12: 10.3mm 0.0cm 0.2..2.1° | 13: 4.7mm 0.0cm -0.2..2.2°
+  ecmwf_aifs025_single  10: 0.2mm 0.1cm -7.0..1.4° | 11: 11.2mm 0.2cm -0.4..1.9° | 12: 6.1mm 0.0cm 1.9..4.6° | 13: 7.9mm 0.0cm 4.7..6.3°
+  jma_seamless          10: 0.0mm 0.0cm -2.8..1.5° | 11: 9.0mm 6.4cm -1.7..-0.8° | 12: 8.7mm 1.3cm -1.4..1.9° | 13: 5.4mm 0.0cm 1.4..4.9°
+  cma_grapes_global     10: 0.8mm 0.1cm -1.9..2.7° | 11: 17.6mm 0.7cm 1.1..3.7° | 12: 22.7mm 0.0cm 4.2..6.3° | 13: 40.8mm 1.4cm 2.4..5.3°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.1/0.5 mm | kar(model) 0.0/0.0/0.3 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.3 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 8.2/13.9/19.8 mm | kar(model) 0.3/6.7/11.8 cm, >=1cm %84 | kar(Jennings,yerde) 2.7/7.7/11.9 cm, >=1cm %100
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 5.6/10.2/20.0 mm | kar(model) 0.0/0.0/1.9 cm, >=1cm %23 | kar(Jennings,yerde) 0.7/1.8/4.6 cm, >=1cm %75
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 4.6/13.5/31.7 mm | kar(model) 0.0/0.0/0.0 cm, >=1cm %3 | kar(Jennings,yerde) 0.2/1.3/5.3 cm, >=1cm %57
 ====================================================================================================
 Elbistan  (38.20223, 37.1903)  yukseklik 1136.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -7.7..-1.2, yagista RH -, donma seviyesi 600.0..1060.0 m
-  best_match 2026-12-11: yagis 1.5 mm, kar 1.1 cm (3 karli saat), T -5.3..-0.5, yagista RH 94.7, donma seviyesi 780.0..1110.0 m
-  best_match 2026-12-12: yagis 0.5 mm, kar 0.3 cm (0 karli saat), T -1.6..1.2, yagista RH 97.2, donma seviyesi 1030.0..1630.0 m
-  best_match 2026-12-13: yagis 0.3 mm, kar 0.0 cm (0 karli saat), T -0.5..5.5, yagista RH 92.7, donma seviyesi 1640.0..1750.0 m
-  ecmwf_ifs025          10: 0.1mm 0.1cm -9.1..-2.4° | 11: 2.7mm 1.9cm -5.6..1.4° | 12: 1.4mm 0.2cm 0.0..3.2° | 13: 1.8mm 0.4cm 0.4..4.1°
-  gfs_seamless          10: 0.0mm 0.0cm -11.3..-3.5° | 11: 0.7mm 0.5cm -8.8..-1.7° | 12: 3.4mm 2.4cm -5.1..0.5° | 13: 5.7mm 3.6cm -2.3..1.7°
-  icon_seamless         10: 0.0mm 0.0cm -7.7..-1.2° | 11: 1.5mm 1.1cm -5.3..-0.5° | 12: 0.5mm 0.3cm -1.6..1.2° | 13: 0.3mm 0.0cm -0.5..5.5°
-  gem_seamless          10: 0.0mm 0.0cm -16.3..-5.8° | 11: 0.6mm 0.4cm -17.4..-4.6° | 12: 0.1mm 0.1cm -9.6..0.7° | 13: 1.6mm 0.9cm -8.4..3.1°
-  ukmo_seamless         10: 0.0mm 0.0cm -2.7..2.2° | 11: 0.0mm 0.0cm -1.4..2.4° | 12: 0.0mm 0.0cm 0.5..5.9° | 13: 0.0mm 0.0cm 2.4..5.8°
-  meteofrance_seamless  10: 0.0mm 0.0cm -6.6..2.5° | 11: 0.2mm 0.0cm -1.1..3.7° | 12: 0.8mm 0.0cm -0.0..5.5° | 13: 0.3mm 0.0cm 2.9..6.0°
-  ecmwf_ifs             10: 0.0mm 0.0cm -12.5..-3.8° | 11: 2.8mm 1.9cm -9.2..0.4° | 12: 1.4mm 0.0cm -1.8..2.1° | 13: 3.1mm 1.4cm -0.7..3.0°
-  ecmwf_aifs025_single  10: -0.1mm 0.0cm -9.3..-2.8° | 11: 5.6mm 3.9cm -5.5..-1.0° | 12: 2.7mm 1.6cm -1.8..1.2° | 13: 7.4mm 4.4cm 1.3..3.1°
-  jma_seamless          10: 0.0mm 0.0cm -2.6..1.1° | 11: 3.3mm 0.4cm -0.7..1.6° | 12: 4.0mm 0.0cm 1.9..3.8° | 13: 9.3mm 0.0cm 2.4..3.0°
-  cma_grapes_global     10: 0.7mm 0.1cm -2.1..3.5° | 11: 1.5mm 0.0cm -0.3..5.7° | 12: 6.2mm 0.0cm 4.4..6.8° | 13: 8.6mm 0.2cm 3.4..5.2°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.3 mm | kar(model) 0.0/0.0/0.2 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 0.8/2.6/5.4 mm | kar(model) 0.0/0.9/2.7 cm, >=1cm %43 | kar(Jennings,yerde) 0.4/1.6/3.3 cm, >=1cm %72
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 0.3/1.8/4.9 mm | kar(model) 0.0/0.1/1.2 cm, >=1cm %12 | kar(Jennings,yerde) 0.1/0.5/1.4 cm, >=1cm %21
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 0.3/4.1/10.1 mm | kar(model) 0.0/0.0/1.7 cm, >=1cm %12 | kar(Jennings,yerde) 0.0/0.5/2.5 cm, >=1cm %33
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -8.5..-1.4, yagista RH -, donma seviyesi 550.0..1050.0 m
+  best_match 2026-12-11: yagis 1.8 mm, kar 1.3 cm (2 karli saat), T -5.3..-0.2, yagista RH 94.2, donma seviyesi 770.0..1130.0 m
+  best_match 2026-12-12: yagis 0.5 mm, kar 0.4 cm (2 karli saat), T -1.8..1.7, yagista RH 96.7, donma seviyesi 1020.0..1500.0 m
+  best_match 2026-12-13: yagis 0.3 mm, kar 0.1 cm (0 karli saat), T -1.4..5.3, yagista RH 91.0, donma seviyesi 1680.0..1780.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -9.2..-2.0° | 11: 0.8mm 0.7cm -4.8..1.4° | 12: 0.9mm 0.0cm -1.2..2.7° | 13: 1.2mm 0.6cm 0.2..3.9°
+  gfs_seamless          10: 0.0mm 0.0cm -11.1..-3.3° | 11: 0.9mm 0.6cm -9.2..-1.5° | 12: 4.6mm 2.7cm -4.3..0.5° | 13: 0.9mm 0.6cm -3.2..1.6°
+  icon_seamless         10: 0.0mm 0.0cm -8.5..-1.4° | 11: 1.8mm 1.3cm -5.3..-0.2° | 12: 0.5mm 0.4cm -1.8..1.7° | 13: 0.3mm 0.1cm -1.4..5.3°
+  gem_seamless          10: 0.0mm 0.0cm -15.9..-5.0° | 11: 0.2mm 0.1cm -15.6..-3.0° | 12: 0.5mm 0.4cm -8.8..1.6° | 13: 0.4mm 0.3cm -9.1..3.4°
+  ukmo_seamless         10: 0.0mm 0.0cm -3.0..1.5° | 11: 0.0mm 0.0cm -1.6..2.3° | 12: 0.1mm 0.0cm -0.5..4.2° | 13: 0.0mm 0.0cm 1.5..4.9°
+  meteofrance_seamless  10: 0.0mm 0.0cm -7.7..1.3° | 11: 0.1mm 0.1cm -3.3..3.2° | 12: 1.1mm 0.0cm -0.7..5.3° | 13: 0.5mm 0.0cm 2.0..6.3°
+  ecmwf_ifs             10: 0.0mm 0.0cm -10.4..-2.5° | 11: 1.7mm 1.1cm -6.9..1.0° | 12: 1.2mm 0.1cm -2.4..1.4° | 13: 0.9mm 0.4cm -1.3..3.4°
+  ecmwf_aifs025_single  10: 0.1mm 0.0cm -9.1..-2.1° | 11: 5.3mm 3.8cm -5.1..-0.8° | 12: 2.4mm 1.5cm -1.8..1.2° | 13: 4.2mm 2.2cm 1.3..3.6°
+  jma_seamless          10: 0.0mm 0.0cm -3.2..0.8° | 11: 4.2mm 0.5cm -1.1..1.1° | 12: 2.8mm 0.0cm 1.4..3.6° | 13: 3.7mm 0.0cm 2.4..3.4°
+  cma_grapes_global     10: 0.0mm 0.0cm -4.0..3.6° | 11: 3.7mm 0.1cm 0.8..5.4° | 12: 8.9mm 0.0cm 2.6..7.9° | 13: 21.2mm 0.7cm 2.7..5.4°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.2 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 0.8/2.4/5.2 mm | kar(model) 0.1/1.0/2.7 cm, >=1cm %47 | kar(Jennings,yerde) 0.4/1.4/3.2 cm, >=1cm %71
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 0.5/2.2/6.4 mm | kar(model) 0.0/0.3/2.0 cm, >=1cm %24 | kar(Jennings,yerde) 0.1/0.7/2.5 cm, >=1cm %34
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 0.2/2.8/10.5 mm | kar(model) 0.0/0.0/0.9 cm, >=1cm %9 | kar(Jennings,yerde) 0.0/0.4/2.0 cm, >=1cm %26
 ====================================================================================================
 Afşin  (38.24385, 36.91529)  yukseklik 1220.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -9.8..-1.3, yagista RH -, donma seviyesi 560.0..1160.0 m
-  best_match 2026-12-11: yagis 3.1 mm, kar 2.2 cm (9 karli saat), T -5.2..-0.7, yagista RH 95.0, donma seviyesi 880.0..1200.0 m
-  best_match 2026-12-12: yagis 1.7 mm, kar 1.1 cm (5 karli saat), T -1.6..1.0, yagista RH 95.3, donma seviyesi 1130.0..1670.0 m
-  best_match 2026-12-13: yagis 1.0 mm, kar 0.1 cm (1 karli saat), T 0.0..4.1, yagista RH 90.0, donma seviyesi 1610.0..1710.0 m
-  ecmwf_ifs025          10: 0.2mm 0.2cm -10.6..-4.9° | 11: 4.5mm 3.1cm -8.6..-0.6° | 12: 2.3mm 0.5cm -2.9..0.9° | 13: 3.4mm 1.2cm -0.7..2.4°
-  gfs_seamless          10: 0.0mm 0.0cm -11.2..-4.1° | 11: 3.8mm 2.6cm -9.3..-2.0° | 12: 6.4mm 4.4cm -4.7..-0.5° | 13: 12.2mm 1.1cm -1.7..1.1°
-  icon_seamless         10: 0.0mm 0.0cm -9.8..-1.3° | 11: 3.1mm 2.2cm -5.2..-0.7° | 12: 1.7mm 1.1cm -1.6..1.0° | 13: 1.0mm 0.1cm 0.0..4.1°
-  gem_seamless          10: 0.0mm 0.0cm -15.5..-4.7° | 11: 2.8mm 2.0cm -14.0..-4.3° | 12: 1.5mm 1.1cm -6.4..0.4° | 13: 9.3mm 5.9cm -3.1..2.9°
-  ukmo_seamless         10: 0.0mm 0.0cm -3.4..1.7° | 11: 0.6mm 0.2cm -2.6..1.0° | 12: 0.6mm 0.4cm -0.5..4.0° | 13: 0.0mm 0.0cm 1.8..5.8°
-  meteofrance_seamless  10: 0.0mm 0.0cm -7.7..2.8° | 11: 1.2mm 0.1cm -3.1..4.1° | 12: 1.9mm 0.0cm -1.1..4.1° | 13: 0.5mm 0.0cm -0.4..5.9°
-  ecmwf_ifs             10: 0.0mm 0.0cm -10.3..-4.9° | 11: 2.4mm 1.5cm -8.3..0.4° | 12: 2.3mm 0.3cm -2.1..1.7° | 13: 4.3mm 1.5cm 0.1..2.7°
-  ecmwf_aifs025_single  10: 0.2mm 0.0cm -9.1..-2.3° | 11: 6.8mm 4.8cm -5.5..-1.5° | 12: 3.5mm 2.0cm -2.3..0.5° | 13: 9.3mm 5.2cm 0.5..2.4°
-  jma_seamless          10: 0.0mm 0.0cm -3.2..0.6° | 11: 3.3mm 0.8cm -1.2..1.1° | 12: 4.0mm 0.0cm 1.3..3.2° | 13: 9.3mm 0.0cm 1.8..2.5°
-  cma_grapes_global     10: 0.2mm 0.0cm -2.8..3.4° | 11: 5.1mm 0.2cm -1.6..3.8° | 12: 15.4mm 0.0cm 3.8..6.5° | 13: 18.6mm 0.8cm 2.8..4.7°
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -9.3..-1.0, yagista RH -, donma seviyesi 590.0..1180.0 m
+  best_match 2026-12-11: yagis 4.2 mm, kar 2.9 cm (12 karli saat), T -5.2..-0.6, yagista RH 94.1, donma seviyesi 880.0..1210.0 m
+  best_match 2026-12-12: yagis 2.5 mm, kar 1.5 cm (4 karli saat), T -1.9..0.5, yagista RH 96.6, donma seviyesi 1110.0..1630.0 m
+  best_match 2026-12-13: yagis 3.5 mm, kar 0.5 cm (2 karli saat), T -0.5..3.8, yagista RH 92.1, donma seviyesi 1600.0..1680.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -9.8..-3.7° | 11: 1.1mm 1.0cm -7.5..0.3° | 12: 1.5mm 0.4cm -3.4..0.2° | 13: 0.9mm 0.2cm -0.6..2.4°
+  gfs_seamless          10: 0.0mm 0.0cm -11.3..-4.1° | 11: 4.0mm 2.8cm -9.3..-1.9° | 12: 9.0mm 6.3cm -4.9..-0.4° | 13: 6.1mm 2.0cm -2.2..1.2°
+  icon_seamless         10: 0.0mm 0.0cm -9.3..-1.0° | 11: 4.2mm 2.9cm -5.2..-0.6° | 12: 2.5mm 1.5cm -1.9..0.5° | 13: 3.5mm 0.5cm -0.5..3.8°
+  gem_seamless          10: 0.0mm 0.0cm -14.8..-4.0° | 11: 2.5mm 1.8cm -12.9..-2.6° | 12: 3.2mm 2.2cm -5.9..1.1° | 13: 3.5mm 2.0cm -3.0..2.7°
+  ukmo_seamless         10: 0.0mm 0.0cm -3.8..0.9° | 11: 0.6mm 0.1cm -3.2..2.0° | 12: 0.9mm 0.4cm -1.1..2.9° | 13: 0.0mm 0.0cm 0.8..5.5°
+  meteofrance_seamless  10: 0.0mm 0.0cm -8.4..0.7° | 11: 0.3mm 0.1cm -4.1..3.5° | 12: 1.4mm 0.0cm -1.6..4.5° | 13: 0.9mm 0.0cm -0.5..6.3°
+  ecmwf_ifs             10: 0.0mm 0.0cm -9.0..-3.1° | 11: 1.2mm 0.9cm -6.3..1.0° | 12: 1.4mm 0.7cm -2.3..1.0° | 13: 0.9mm 0.2cm -0.1..2.9°
+  ecmwf_aifs025_single  10: 0.1mm 0.1cm -8.4..-1.6° | 11: 6.5mm 4.5cm -5.1..-1.3° | 12: 3.5mm 1.8cm -2.5..0.5° | 13: 5.6mm 2.6cm 0.6..2.9°
+  jma_seamless          10: 0.0mm 0.0cm -3.7..0.3° | 11: 4.2mm 0.8cm -1.6..0.5° | 12: 2.8mm 0.0cm 0.9..3.1° | 13: 3.7mm 0.0cm 1.9..2.9°
+  cma_grapes_global     10: 0.1mm 0.0cm -3.1..2.8° | 11: 5.7mm 0.3cm 1.0..4.4° | 12: 11.7mm 0.1cm 2.9..7.0° | 13: 18.9mm 0.9cm 1.9..4.9°
   ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.3 mm | kar(model) 0.0/0.0/0.2 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 1.8/3.9/7.7 mm | kar(model) 0.7/2.7/5.4 cm, >=1cm %86 | kar(Jennings,yerde) 1.0/2.6/5.2 cm, >=1cm %90
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 0.9/2.9/6.9 mm | kar(model) 0.0/1.1/2.7 cm, >=1cm %53 | kar(Jennings,yerde) 0.3/1.2/3.2 cm, >=1cm %61
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.0/5.7/13.6 mm | kar(model) 0.0/1.8/6.8 cm, >=1cm %66 | kar(Jennings,yerde) 0.2/1.7/6.0 cm, >=1cm %65
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 1.5/3.6/7.7 mm | kar(model) 0.6/2.2/5.2 cm, >=1cm %83 | kar(Jennings,yerde) 0.9/2.4/5.0 cm, >=1cm %88
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 1.2/3.5/9.6 mm | kar(model) 0.0/1.6/4.5 cm, >=1cm %65 | kar(Jennings,yerde) 0.5/1.6/4.7 cm, >=1cm %69
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.0/5.2/14.6 mm | kar(model) 0.0/1.7/7.6 cm, >=1cm %61 | kar(Jennings,yerde) 0.3/1.5/5.3 cm, >=1cm %69
 ====================================================================================================
 Ekinözü  (38.06067, 37.18941)  yukseklik 1278.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -9.1..-0.1, yagista RH -, donma seviyesi 640.0..1270.0 m
-  best_match 2026-12-11: yagis 1.4 mm, kar 1.0 cm (3 karli saat), T -2.3..0.2, yagista RH 76.1, donma seviyesi 1120.0..1300.0 m
-  best_match 2026-12-12: yagis 2.1 mm, kar 0.1 cm (0 karli saat), T -1.5..2.9, yagista RH 78.6, donma seviyesi 1250.0..1750.0 m
-  best_match 2026-12-13: yagis 2.2 mm, kar 0.0 cm (0 karli saat), T 1.9..4.1, yagista RH 75.2, donma seviyesi 1640.0..1720.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -13.8..-1.8° | 11: 6.0mm 4.0cm -4.7..-0.6° | 12: 4.4mm 0.1cm -0.8..2.1° | 13: 6.8mm 0.0cm 1.2..1.8°
-  gfs_seamless          10: 0.0mm 0.0cm -9.9..-0.8° | 11: 3.2mm 2.1cm -7.3..0.2° | 12: 4.8mm 1.9cm -4.4..2.0° | 13: 9.9mm 0.1cm -1.1..1.8°
-  icon_seamless         10: 0.0mm 0.0cm -9.1..-0.1° | 11: 1.4mm 1.0cm -2.3..0.2° | 12: 2.1mm 0.1cm -1.5..2.9° | 13: 2.2mm 0.0cm 1.9..4.1°
-  gem_seamless          10: 0.1mm 0.1cm -13.4..-4.2° | 11: 0.7mm 0.5cm -14.7..-3.4° | 12: 0.0mm 0.0cm -7.9..1.8° | 13: 1.1mm 0.6cm -4.9..5.0°
-  ukmo_seamless         10: 0.0mm 0.0cm -4.3..1.5° | 11: 0.0mm 0.0cm -2.1..0.9° | 12: 0.0mm 0.0cm -0.5..4.3° | 13: 0.0mm 0.0cm 1.0..4.1°
-  meteofrance_seamless  10: 0.0mm 0.0cm -8.4..0.4° | 11: 0.0mm 0.0cm -3.0..0.8° | 12: 0.0mm 0.0cm -0.5..3.5° | 13: 0.0mm 0.0cm 1.7..3.6°
-  ecmwf_ifs             10: 0.0mm 0.0cm -13.3..-2.0° | 11: 4.9mm 3.0cm -6.2..1.1° | 12: 1.8mm 0.0cm -0.7..3.0° | 13: 6.4mm 0.0cm 0.5..2.7°
-  ecmwf_aifs025_single  10: 0.1mm 0.1cm -8.7..-2.3° | 11: 7.9mm 5.5cm -4.3..-0.4° | 12: 4.2mm 0.5cm -0.6..2.3° | 13: 11.0mm 0.0cm 2.3..3.5°
-  jma_seamless          10: 0.0mm 0.0cm -3.6..0.2° | 11: 3.3mm 1.0cm -1.6..0.7° | 12: 4.0mm 0.0cm 0.9..2.8° | 13: 9.3mm 0.0cm 1.4..2.1°
-  cma_grapes_global     10: 0.4mm 0.0cm -2.8..2.4° | 11: 3.1mm 0.1cm -1.0..4.6° | 12: 13.9mm 0.0cm 3.8..5.5° | 13: 14.0mm 1.1cm 2.6..4.7°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.2 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.1 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 0.9/4.0/8.3 mm | kar(model) 0.5/1.9/5.0 cm, >=1cm %76 | kar(Jennings,yerde) 0.5/2.4/5.3 cm, >=1cm %81
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 0.9/3.7/8.5 mm | kar(model) 0.0/0.1/1.0 cm, >=1cm %10 | kar(Jennings,yerde) 0.1/0.8/2.3 cm, >=1cm %42
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.1/7.0/16.4 mm | kar(model) 0.0/0.0/1.0 cm, >=1cm %9 | kar(Jennings,yerde) 0.2/1.3/4.2 cm, >=1cm %60
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -9.2..-0.2, yagista RH -, donma seviyesi 640.0..1270.0 m
+  best_match 2026-12-11: yagis 2.3 mm, kar 1.6 cm (7 karli saat), T -2.2..0.3, yagista RH 76.0, donma seviyesi 1120.0..1300.0 m
+  best_match 2026-12-12: yagis 2.2 mm, kar 0.0 cm (0 karli saat), T -1.7..2.8, yagista RH 77.6, donma seviyesi 1160.0..1830.0 m
+  best_match 2026-12-13: yagis 3.7 mm, kar 0.0 cm (0 karli saat), T 1.9..3.9, yagista RH 74.6, donma seviyesi 1620.0..1750.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -15.2..-1.9° | 11: 2.9mm 1.9cm -5.1..-1.0° | 12: 2.8mm 0.0cm -1.8..2.2° | 13: 3.1mm 0.0cm 0.6..1.6°
+  gfs_seamless          10: 0.0mm 0.0cm -9.9..-0.8° | 11: 3.3mm 2.2cm -7.3..0.5° | 12: 15.6mm 4.5cm -1.8..1.5° | 13: 4.7mm 0.1cm -2.6..1.8°
+  icon_seamless         10: 0.0mm 0.0cm -9.2..-0.2° | 11: 2.3mm 1.6cm -2.2..0.3° | 12: 2.2mm 0.0cm -1.7..2.8° | 13: 3.7mm 0.0cm 1.9..3.9°
+  gem_seamless          10: 0.1mm 0.1cm -14.1..-3.6° | 11: 0.2mm 0.1cm -12.7..-1.2° | 12: 0.2mm 0.1cm -8.1..2.4° | 13: 0.2mm 0.0cm -5.2..5.1°
+  ukmo_seamless         10: 0.0mm 0.0cm -4.6..0.7° | 11: 0.0mm 0.0cm -2.1..0.8° | 12: 0.0mm 0.0cm -1.2..3.9° | 13: 0.0mm 0.0cm -0.5..3.5°
+  meteofrance_seamless  10: 0.0mm 0.0cm -9.8..-0.6° | 11: 0.0mm 0.0cm -4.3..0.4° | 12: 0.0mm 0.0cm -1.4..3.7° | 13: 0.0mm 0.0cm 1.1..3.9°
+  ecmwf_ifs             10: 0.0mm 0.0cm -13.6..-1.5° | 11: 1.5mm 1.0cm -5.2..0.7° | 12: 1.5mm 0.0cm -1.2..2.9° | 13: 0.9mm 0.0cm 0.7..2.7°
+  ecmwf_aifs025_single  10: 0.1mm 0.0cm -10.0..-1.8° | 11: 7.7mm 5.4cm -3.8..-0.4° | 12: 3.9mm 0.4cm -0.5..2.3° | 13: 6.2mm 0.0cm 2.4..3.8°
+  jma_seamless          10: 0.0mm 0.0cm -4.1..-0.1° | 11: 4.2mm 2.2cm -2.0..0.1° | 12: 2.8mm 0.0cm 0.5..2.7° | 13: 3.7mm 0.0cm 1.5..2.5°
+  cma_grapes_global     10: 0.0mm 0.0cm -3.4..2.3° | 11: 7.6mm 0.6cm 0.1..3.8° | 12: 13.4mm 0.1cm 3.2..6.7° | 13: 32.9mm 2.4cm 2.0..4.5°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.2 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 0.9/4.4/9.0 mm | kar(model) 0.4/2.2/4.8 cm, >=1cm %79 | kar(Jennings,yerde) 0.6/2.8/5.0 cm, >=1cm %84
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 1.1/4.2/11.3 mm | kar(model) 0.0/0.1/1.3 cm, >=1cm %14 | kar(Jennings,yerde) 0.2/1.2/2.8 cm, >=1cm %54
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 1.2/6.1/17.1 mm | kar(model) 0.0/0.0/1.0 cm, >=1cm %10 | kar(Jennings,yerde) 0.2/1.3/4.1 cm, >=1cm %62
 ====================================================================================================
 Göksun  (38.02131, 36.49456)  yukseklik 1362.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -10.3..0.4, yagista RH -, donma seviyesi 690.0..1440.0 m
-  best_match 2026-12-11: yagis 6.1 mm, kar 4.3 cm (13 karli saat), T -4.7..-0.7, yagista RH 93.1, donma seviyesi 1090.0..1370.0 m
-  best_match 2026-12-12: yagis 4.4 mm, kar 3.1 cm (8 karli saat), T -2.1..0.5, yagista RH 97.5, donma seviyesi 1270.0..1450.0 m
-  best_match 2026-12-13: yagis 2.2 mm, kar 1.3 cm (3 karli saat), T -0.8..2.1, yagista RH 91.2, donma seviyesi 1360.0..1660.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -10.5..-1.7° | 11: 7.1mm 4.2cm -5.7..-0.0° | 12: 6.8mm 0.1cm -0.2..1.5° | 13: 13.2mm 0.0cm 0.5..1.5°
-  gfs_seamless          10: 0.0mm 0.0cm -10.5..-0.6° | 11: 10.0mm 7.0cm -7.6..-0.9° | 12: 7.6mm 3.6cm -2.6..1.2° | 13: 25.1mm 6.8cm -0.5..1.1°
-  icon_seamless         10: 0.0mm 0.0cm -10.3..0.4° | 11: 6.1mm 4.3cm -4.7..-0.7° | 12: 4.4mm 3.1cm -2.1..0.5° | 13: 2.2mm 1.3cm -0.8..2.1°
-  gem_seamless          10: 0.0mm 0.0cm -14.4..-1.6° | 11: 5.4mm 3.8cm -10.0..-1.1° | 12: 3.0mm 1.1cm -2.4..2.2° | 13: 6.4mm 3.3cm -1.3..1.2°
-  ukmo_seamless         10: 0.0mm 0.0cm -6.0..1.8° | 11: 3.0mm 2.1cm -1.6..0.2° | 12: 3.5mm 1.8cm -1.0..2.6° | 13: 2.9mm 0.0cm 0.2..2.1°
-  meteofrance_seamless  10: 0.0mm 0.0cm -8.0..0.6° | 11: 1.5mm 0.8cm -2.7..1.1° | 12: 1.3mm 0.0cm -0.2..3.1° | 13: 0.4mm 0.0cm -1.5..3.2°
-  ecmwf_ifs             10: 0.0mm 0.0cm -12.4..-1.7° | 11: 7.1mm 3.1cm -7.8..0.2° | 12: 5.0mm 0.0cm -0.5..2.0° | 13: 14.4mm 0.0cm 0.4..1.7°
-  ecmwf_aifs025_single  10: 0.1mm 0.1cm -8.5..-1.9° | 11: 12.0mm 8.4cm -4.4..-0.6° | 12: 6.9mm 0.7cm -0.6..1.6° | 13: 18.8mm 0.0cm 1.4..2.2°
-  jma_seamless          10: 0.0mm 0.0cm -5.8..-0.6° | 11: 8.0mm 2.9cm -4.4..1.0° | 12: 6.4mm 0.0cm 1.0..2.3° | 13: 16.7mm 0.0cm 0.9..1.6°
-  cma_grapes_global     10: 0.6mm 0.1cm -3.4..2.0° | 11: 8.2mm 0.4cm -1.4..3.7° | 12: 26.3mm 0.1cm 3.9..5.5° | 13: 28.4mm 1.8cm 2.5..4.8°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.2 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 4.2/8.2/14.0 mm | kar(model) 1.5/4.0/8.5 cm, >=1cm %94 | kar(Jennings,yerde) 2.6/5.1/8.8 cm, >=1cm %100
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 2.8/6.6/14.1 mm | kar(model) 0.0/0.1/2.3 cm, >=1cm %20 | kar(Jennings,yerde) 0.7/1.9/4.8 cm, >=1cm %83
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 4.6/13.1/29.8 mm | kar(model) 0.0/0.0/2.8 cm, >=1cm %15 | kar(Jennings,yerde) 1.1/3.8/8.9 cm, >=1cm %90
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -12.5..0.3, yagista RH -, donma seviyesi 540.0..1440.0 m
+  best_match 2026-12-11: yagis 8.4 mm, kar 5.9 cm (12 karli saat), T -3.6..-0.7, yagista RH 92.5, donma seviyesi 1160.0..1370.0 m
+  best_match 2026-12-12: yagis 4.6 mm, kar 3.2 cm (7 karli saat), T -2.9..1.1, yagista RH 96.2, donma seviyesi 1210.0..1600.0 m
+  best_match 2026-12-13: yagis 7.6 mm, kar 5.3 cm (11 karli saat), T -0.4..1.8, yagista RH 93.0, donma seviyesi 1420.0..1620.0 m
+  ecmwf_ifs025          10: 0.1mm 0.0cm -11.6..-1.8° | 11: 5.9mm 3.7cm -5.2..-0.3° | 12: 4.6mm 0.0cm -0.8..1.6° | 13: 6.6mm 0.0cm 0.1..1.2°
+  gfs_seamless          10: 0.0mm 0.0cm -10.6..-0.5° | 11: 9.9mm 6.9cm -8.0..-1.0° | 12: 15.7mm 9.9cm -4.4..0.6° | 13: 27.1mm 15.6cm -0.7..1.0°
+  icon_seamless         10: 0.0mm 0.0cm -12.5..0.3° | 11: 8.4mm 5.9cm -3.6..-0.7° | 12: 4.6mm 3.2cm -2.9..1.1° | 13: 7.6mm 5.3cm -0.4..1.8°
+  gem_seamless          10: 0.1mm 0.1cm -13.3..-1.5° | 11: 5.4mm 3.8cm -5.0..-0.0° | 12: 4.5mm 1.9cm -2.4..2.5° | 13: 4.7mm 2.5cm -0.6..1.3°
+  ukmo_seamless         10: 0.0mm 0.0cm -6.1..0.9° | 11: 1.2mm 0.8cm -1.7..0.2° | 12: 3.7mm 0.4cm -1.3..1.6° | 13: 2.7mm 0.0cm 0.4..2.3°
+  meteofrance_seamless  10: 0.0mm 0.0cm -7.6..0.3° | 11: 0.6mm 0.4cm -3.4..0.7° | 12: 0.9mm 0.0cm 0.6..3.1° | 13: 0.5mm 0.1cm -1.3..3.6°
+  ecmwf_ifs             10: 0.0mm 0.0cm -12.6..-1.9° | 11: 5.7mm 3.2cm -5.1..-0.0° | 12: 5.0mm 0.0cm -0.9..1.8° | 13: 5.6mm 0.0cm 0.3..1.5°
+  ecmwf_aifs025_single  10: 0.0mm 0.0cm -8.6..-1.2° | 11: 11.3mm 7.9cm -4.5..-0.6° | 12: 6.6mm 0.6cm -0.6..1.7° | 13: 11.9mm 0.0cm 1.4..2.7°
+  jma_seamless          10: 0.0mm 0.0cm -6.5..-0.9° | 11: 8.7mm 6.0cm -5.0..0.4° | 12: 8.8mm 0.0cm 0.8..2.2° | 13: 11.3mm 0.0cm 1.0..1.7°
+  cma_grapes_global     10: 0.1mm 0.0cm -2.6..2.4° | 11: 10.1mm 1.0cm 0.4..4.4° | 12: 18.5mm 0.1cm 1.9..6.2° | 13: 30.8mm 2.4cm 1.8..4.2°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.2 mm | kar(model) 0.0/0.0/0.2 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 4.5/8.2/15.2 mm | kar(model) 1.8/4.4/8.6 cm, >=1cm %96 | kar(Jennings,yerde) 2.8/5.3/9.0 cm, >=1cm %100
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 3.6/7.3/17.6 mm | kar(model) 0.0/0.1/2.2 cm, >=1cm %24 | kar(Jennings,yerde) 1.1/2.2/5.0 cm, >=1cm %92
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 4.9/13.7/28.5 mm | kar(model) 0.0/0.0/3.5 cm, >=1cm %16 | kar(Jennings,yerde) 1.2/4.0/10.5 cm, >=1cm %94
   saatlik (best_match): saat T RH yagis kar donma-sev 850hPa-T
-    2026-12-11T06:00 -2.6 92.0 0.1 0.1 1230.0 -3.4
-    2026-12-11T09:00 -1.8 92.0 0.1 0.1 1290.0 -3.0
-    2026-12-11T10:00 -1.4 92.0 0.3 0.2 1320.0 -2.8
-    2026-12-11T12:00 -0.8 90.0 0.3 0.2 1360.0 -2.2
-    2026-12-11T13:00 -0.7 92.0 0.2 0.1 1360.0 -2.1
-    2026-12-11T14:00 -0.7 91.0 0.3 0.2 1370.0 -2.1
-    2026-12-11T15:00 -0.8 93.0 0.5 0.3 1360.0 -2.1
-    2026-12-11T16:00 -0.8 93.0 0.4 0.3 1360.0 -1.9
-    2026-12-11T17:00 -1.1 94.0 0.5 0.3 1340.0 -2.1
-    2026-12-11T18:00 -1.4 94.0 0.5 0.3 1320.0 -2.2
-    2026-12-11T19:00 -1.6 94.0 0.6 0.4 1300.0 -2.4
-    2026-12-11T20:00 -1.8 95.0 0.8 0.6 1290.0 -2.5
-    2026-12-11T21:00 -1.8 95.0 0.9 0.6 1290.0 -2.4
-    2026-12-11T22:00 -1.8 95.0 0.4 0.3 1290.0 -2.3
-    2026-12-11T23:00 -1.6 95.0 0.2 0.1 1310.0 -2.2
-    2026-12-12T00:00 -1.2 93.0 0.1 0.1 1330.0 -1.8
-    2026-12-12T08:00 -1.4 96.0 0.1 0.1 1320.0 -1.6
-    2026-12-12T11:00 -0.1 96.0 0.2 0.1 1410.0 -1.1
-    2026-12-12T12:00 0.1 97.0 0.1 0.1 1430.0 -0.8
-    2026-12-12T13:00 0.2 97.0 0.2 0.1 1430.0 -0.6
-    2026-12-12T15:00 0.4 98.0 0.3 0.2 1440.0 -0.5
-    2026-12-12T16:00 0.3 98.0 0.1 0.1 1430.0 -0.4
-    2026-12-12T17:00 0.1 99.0 0.1 0.1 1420.0 -0.4
-    2026-12-12T18:00 -0.1 99.0 0.1 0.1 1410.0 -0.4
-    2026-12-12T19:00 -0.2 99.0 0.7 0.5 1410.0 -0.4
-    2026-12-12T20:00 -0.2 98.0 0.7 0.5 1400.0 -0.5
-    2026-12-12T21:00 -0.3 98.0 0.7 0.5 1400.0 -0.5
-    2026-12-12T22:00 -0.2 98.0 0.5 0.3 1400.0 -0.4
-    2026-12-12T23:00 -0.1 99.0 0.5 0.3 1410.0 -0.2
+    2026-12-11T07:00 -1.8 90.0 0.1 0.1 1290.0 -2.8
+    2026-12-11T08:00 -1.9 92.0 0.2 0.1 1280.0 -2.9
+    2026-12-11T09:00 -1.8 93.0 0.5 0.3 1290.0 -3.0
+    2026-12-11T10:00 -1.2 88.0 0.1 0.1 1330.0 -2.7
+    2026-12-11T12:00 -0.7 85.0 0.1 0.1 1370.0 -2.2
+    2026-12-11T13:00 -1.0 92.0 0.4 0.3 1350.0 -2.3
+    2026-12-11T14:00 -0.9 93.0 0.6 0.4 1350.0 -2.2
+    2026-12-11T15:00 -0.8 91.0 0.3 0.2 1360.0 -2.1
+    2026-12-11T16:00 -1.0 92.0 0.4 0.3 1350.0 -2.1
+    2026-12-11T17:00 -1.4 95.0 0.8 0.6 1320.0 -2.3
+    2026-12-11T18:00 -1.6 95.0 0.9 0.6 1300.0 -2.4
+    2026-12-11T19:00 -2.0 93.0 0.5 0.3 1280.0 -2.7
+    2026-12-11T20:00 -2.2 96.0 0.6 0.4 1260.0 -2.8
+    2026-12-11T21:00 -2.1 96.0 1.9 1.3 1270.0 -2.8
+    2026-12-11T22:00 -2.1 95.0 0.9 0.6 1270.0 -2.7
+    2026-12-11T23:00 -2.0 94.0 0.1 0.1 1270.0 -2.3
+    2026-12-12T12:00 0.1 95.0 0.1 0.1 1420.0 -0.7
+    2026-12-12T13:00 0.4 96.0 0.1 0.1 1440.0 -0.4
+    2026-12-12T15:00 0.9 94.0 0.2 0.1 1600.0 0.4
+    2026-12-12T16:00 1.1 92.0 0.2 0.1 1580.0 0.4
+    2026-12-12T17:00 0.9 92.0 0.1 0.1 1570.0 0.4
+    2026-12-12T18:00 0.4 96.0 0.2 0.1 1550.0 0.1
+    2026-12-12T19:00 0.1 98.0 0.7 0.5 1430.0 -0.4
+    2026-12-12T20:00 0.0 99.0 1.0 0.7 1420.0 -0.4
+    2026-12-12T21:00 -0.0 99.0 1.3 0.9 1410.0 -0.4
+    2026-12-12T22:00 -0.2 99.0 0.1 0.1 1400.0 -0.4
+    2026-12-12T23:00 -0.1 98.0 0.6 0.4 1410.0 -0.4
 ====================================================================================================
 Nurhak  (37.96615, 37.44219)  yukseklik 1417.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -7.7..-2.3, yagista RH -, donma seviyesi 870.0..1250.0 m
-  best_match 2026-12-11: yagis 3.9 mm, kar 2.7 cm (12 karli saat), T -3.7..-2.4, yagista RH 87.9, donma seviyesi 1150.0..1240.0 m
-  best_match 2026-12-12: yagis 3.3 mm, kar 2.3 cm (8 karli saat), T -3.4..0.6, yagista RH 91.2, donma seviyesi 1160.0..1510.0 m
-  best_match 2026-12-13: yagis 4.0 mm, kar 2.9 cm (6 karli saat), T -0.2..0.4, yagista RH 94.3, donma seviyesi 1390.0..1500.0 m
-  ecmwf_ifs025          10: 0.1mm 0.0cm -11.5..-3.6° | 11: 8.0mm 4.9cm -4.0..-1.9° | 12: 8.8mm 0.1cm -1.6..1.2° | 13: 8.1mm 0.2cm -0.0..1.0°
-  gfs_seamless          10: 0.0mm 0.0cm -10.7..-3.0° | 11: 7.9mm 5.5cm -7.5..-2.4° | 12: 9.3mm 6.5cm -7.0..-0.8° | 13: 15.6mm 10.9cm -1.2..-0.1°
-  icon_seamless         10: 0.0mm 0.0cm -7.7..-2.3° | 11: 3.9mm 2.7cm -3.7..-2.4° | 12: 3.3mm 2.3cm -3.4..0.6° | 13: 4.0mm 2.9cm -0.2..0.4°
-  gem_seamless          10: 0.0mm 0.0cm -10.0..-1.1° | 11: 2.6mm 1.8cm -7.4..-1.9° | 12: 1.6mm 0.9cm -3.3..0.8° | 13: 5.6mm 0.8cm -0.1..2.0°
-  ukmo_seamless         10: 0.1mm 0.1cm -3.8..-1.9° | 11: 7.2mm 5.0cm -3.5..-2.5° | 12: 5.7mm 3.2cm -2.5..0.1° | 13: 16.2mm 9.9cm -0.5..0.2°
-  meteofrance_seamless  10: 0.0mm 0.0cm -10.0..-1.6° | 11: 2.1mm 1.5cm -4.8..-1.9° | 12: 0.5mm 0.3cm -4.7..0.8° | 13: 2.2mm 0.5cm -1.0..1.7°
-  ecmwf_ifs             10: 0.0mm 0.0cm -12.7..-3.8° | 11: 10.3mm 6.6cm -5.7..-2.7° | 12: 10.2mm 3.7cm -2.9..0.6° | 13: 9.4mm 5.6cm -0.7..0.2°
-  ecmwf_aifs025_single  10: 0.1mm 0.1cm -9.0..-3.3° | 11: 8.1mm 5.7cm -4.7..-1.2° | 12: 4.4mm 0.6cm -1.3..1.6° | 13: 10.9mm 0.0cm 1.6..2.5°
-  jma_seamless          10: 0.0mm 0.0cm -5.4..-1.8° | 11: 3.9mm 2.8cm -4.4..-1.3° | 12: 7.1mm 0.2cm -1.1..1.5° | 13: 14.0mm 0.0cm 0.1..0.6°
-  cma_grapes_global     10: 0.1mm 0.0cm -3.9..1.6° | 11: 8.5mm 0.8cm -2.4..2.4° | 12: 21.0mm 0.2cm 2.5..3.6° | 13: 28.6mm 2.7cm 0.8..2.6°
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -8.6..-2.2, yagista RH -, donma seviyesi 800.0..1250.0 m
+  best_match 2026-12-11: yagis 4.9 mm, kar 3.4 cm (13 karli saat), T -3.9..-2.6, yagista RH 87.9, donma seviyesi 1130.0..1220.0 m
+  best_match 2026-12-12: yagis 4.1 mm, kar 2.9 cm (8 karli saat), T -4.1..0.5, yagista RH 89.8, donma seviyesi 1120.0..1500.0 m
+  best_match 2026-12-13: yagis 6.5 mm, kar 4.6 cm (9 karli saat), T -0.3..0.9, yagista RH 95.3, donma seviyesi 1380.0..1510.0 m
+  ecmwf_ifs025          10: 0.1mm 0.0cm -13.1..-4.3° | 11: 5.8mm 3.5cm -4.4..-2.1° | 12: 5.5mm 0.0cm -2.8..0.9° | 13: 4.2mm 0.2cm -0.2..1.0°
+  gfs_seamless          10: 0.0mm 0.0cm -10.7..-3.1° | 11: 7.8mm 5.5cm -7.2..-2.1° | 12: 13.2mm 9.1cm -2.9..-1.0° | 13: 8.1mm 5.6cm -2.7..-0.4°
+  icon_seamless         10: 0.0mm 0.0cm -8.6..-2.2° | 11: 4.9mm 3.4cm -3.9..-2.6° | 12: 4.1mm 2.9cm -4.1..0.5° | 13: 6.5mm 4.6cm -0.3..0.9°
+  gem_seamless          10: 0.0mm 0.0cm -9.5..-1.0° | 11: 1.9mm 1.3cm -5.9..-1.3° | 12: 2.5mm 1.0cm -3.0..1.4° | 13: 5.1mm 0.8cm -0.5..1.7°
+  ukmo_seamless         10: 0.6mm 0.4cm -4.4..-2.6° | 11: 5.8mm 4.1cm -3.6..-2.8° | 12: 6.7mm 4.7cm -3.0..-0.5° | 13: 11.8mm 7.3cm -0.7..0.2°
+  meteofrance_seamless  10: 0.0mm 0.0cm -10.4..-2.5° | 11: 1.9mm 1.3cm -6.2..-2.3° | 12: 0.3mm 0.1cm -6.0..1.0° | 13: 1.6mm 0.8cm -1.7..2.6°
+  ecmwf_ifs             10: 0.0mm 0.0cm -13.6..-4.4° | 11: 7.9mm 5.2cm -4.4..-2.9° | 12: 7.0mm 3.1cm -3.1..0.1° | 13: 4.9mm 3.0cm -1.0..0.6°
+  ecmwf_aifs025_single  10: 0.1mm 0.1cm -12.0..-3.2° | 11: 8.1mm 5.7cm -4.7..-1.2° | 12: 4.2mm 0.5cm -1.2..1.7° | 13: 6.3mm 0.0cm 1.7..2.8°
+  jma_seamless          10: 0.0mm 0.0cm -6.1..-2.2° | 11: 5.4mm 3.7cm -4.9..-1.7° | 12: 6.3mm 0.9cm -1.4..1.4° | 13: 7.5mm 0.0cm 0.1..1.0°
+  cma_grapes_global     10: 0.6mm 0.1cm -4.2..0.4° | 11: 17.0mm 1.6cm -0.8..0.7° | 12: 27.3mm 0.6cm 0.9..4.4° | 13: 41.6mm 3.8cm 0.7..2.3°
   ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.1/0.3 mm | kar(model) 0.0/0.0/0.2 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 2.9/5.8/9.4 mm | kar(model) 1.8/3.8/6.1 cm, >=1cm %98 | kar(Jennings,yerde) 2.0/4.0/6.2 cm, >=1cm %98
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 2.2/5.4/9.5 mm | kar(model) 0.0/0.9/3.2 cm, >=1cm %47 | kar(Jennings,yerde) 1.1/2.1/4.2 cm, >=1cm %93
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 3.5/9.9/18.6 mm | kar(model) 0.0/0.0/9.3 cm, >=1cm %38 | kar(Jennings,yerde) 1.3/3.8/8.9 cm, >=1cm %94
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 3.4/7.4/10.6 mm | kar(model) 1.8/4.5/7.2 cm, >=1cm %97 | kar(Jennings,yerde) 2.3/4.9/7.2 cm, >=1cm %98
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 2.8/5.8/11.2 mm | kar(model) 0.0/0.9/4.1 cm, >=1cm %49 | kar(Jennings,yerde) 1.4/2.5/4.4 cm, >=1cm %97
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 2.4/8.5/20.1 mm | kar(model) 0.0/0.2/6.8 cm, >=1cm %37 | kar(Jennings,yerde) 1.0/3.5/8.8 cm, >=1cm %90
 ====================================================================================================
 Yedikuyular Kayak Merkezi  (37.64449, 37.04049)  yukseklik 1833.0 m
-  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -8.7..-3.9, yagista RH -, donma seviyesi 1150.0..1490.0 m
-  best_match 2026-12-11: yagis 18.0 mm, kar 12.5 cm (18 karli saat), T -5.6..-4.0, yagista RH 94.0, donma seviyesi 1370.0..1480.0 m
-  best_match 2026-12-12: yagis 13.0 mm, kar 9.1 cm (16 karli saat), T -4.4..-1.5, yagista RH 95.0, donma seviyesi 1460.0..1660.0 m
-  best_match 2026-12-13: yagis 6.9 mm, kar 4.8 cm (5 karli saat), T -2.2..-1.0, yagista RH 97.1, donma seviyesi 1610.0..1690.0 m
-  ecmwf_ifs025          10: 0.0mm 0.0cm -12.2..-3.7° | 11: 12.0mm 7.3cm -6.0..-3.9° | 12: 8.4mm 2.7cm -3.9..-1.7° | 13: 6.4mm 2.8cm -2.6..-1.2°
-  gfs_seamless          10: 0.0mm 0.0cm -10.8..-4.2° | 11: 15.6mm 10.9cm -7.9..-4.8° | 12: 18.6mm 12.4cm -5.3..-3.3° | 13: 25.5mm 13.7cm -3.7..-3.0°
-  icon_seamless         10: 0.0mm 0.0cm -8.7..-3.9° | 11: 18.0mm 12.5cm -5.6..-4.0° | 12: 13.0mm 9.1cm -4.4..-1.5° | 13: 6.9mm 4.8cm -2.2..-1.0°
-  gem_seamless          10: 0.0mm 0.0cm -13.6..-4.5° | 11: 6.3mm 4.4cm -11.1..-5.8° | 12: 4.7mm 2.7cm -7.7..-3.4° | 13: 7.3mm 1.8cm -6.5..-1.8°
-  ukmo_seamless         10: 0.0mm 0.0cm -7.4..-2.7° | 11: 7.4mm 5.2cm -6.0..-3.3° | 12: 5.1mm 3.6cm -4.8..-2.3° | 13: 6.4mm 4.5cm -3.2..-2.1°
-  meteofrance_seamless  10: 0.6mm 0.4cm -13.3..-5.2° | 11: 4.8mm 3.4cm -6.4..-4.0° | 12: 3.2mm 2.2cm -4.9..-1.8° | 13: 2.8mm 1.9cm -3.2..-0.8°
-  ecmwf_ifs             10: 0.0mm 0.0cm -13.4..-4.8° | 11: 13.2mm 8.8cm -7.7..-3.1° | 12: 7.8mm 4.3cm -2.9..-1.2° | 13: 7.6mm 5.5cm -2.4..-1.4°
-  ecmwf_aifs025_single  10: 0.2mm 0.1cm -11.9..-4.6° | 11: 11.7mm 7.8cm -6.8..-4.5° | 12: 7.0mm 3.2cm -4.5..-2.0° | 13: 15.6mm 8.3cm -2.0..-0.5°
-  jma_seamless          10: 0.0mm 0.0cm -9.0..-1.9° | 11: 6.8mm 4.8cm -6.8..-4.3° | 12: 13.1mm 9.3cm -5.9..-0.5° | 13: 23.3mm 16.3cm -4.4..-0.9°
-  cma_grapes_global     10: 0.0mm 0.0cm -7.3..-1.4° | 11: 9.5mm 0.2cm -6.1..0.0° | 12: 19.8mm 0.0cm -0.6..1.5° | 13: 28.5mm 0.0cm -1.8..-1.0°
-  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.2 mm | kar(model) 0.0/0.0/0.1 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
-  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 5.1/10.3/16.3 mm | kar(model) 3.1/6.7/10.2 cm, >=1cm %100 | kar(Jennings,yerde) 3.5/7.2/11.4 cm, >=1cm %100
-  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 4.1/7.6/14.3 mm | kar(model) 1.2/2.8/6.7 cm, >=1cm %93 | kar(Jennings,yerde) 2.9/5.3/10.0 cm, >=1cm %100
-  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 4.4/13.1/25.0 mm | kar(model) 1.0/5.4/13.3 cm, >=1cm %90 | kar(Jennings,yerde) 3.0/9.1/17.3 cm, >=1cm %98
+  best_match 2026-12-10: yagis 0.0 mm, kar 0.0 cm (0 karli saat), T -8.6..-3.9, yagista RH -, donma seviyesi 1160.0..1490.0 m
+  best_match 2026-12-11: yagis 19.9 mm, kar 13.9 cm (19 karli saat), T -5.3..-3.9, yagista RH 93.8, donma seviyesi 1390.0..1490.0 m
+  best_match 2026-12-12: yagis 15.4 mm, kar 10.8 cm (18 karli saat), T -4.3..-0.7, yagista RH 95.6, donma seviyesi 1460.0..1730.0 m
+  best_match 2026-12-13: yagis 9.1 mm, kar 6.2 cm (9 karli saat), T -2.5..-0.6, yagista RH 94.7, donma seviyesi 1590.0..1740.0 m
+  ecmwf_ifs025          10: 0.0mm 0.0cm -13.1..-4.1° | 11: 8.2mm 5.1cm -6.2..-3.9° | 12: 6.1mm 1.9cm -4.1..-1.9° | 13: 2.8mm 1.1cm -3.6..-1.2°
+  gfs_seamless          10: 0.0mm 0.0cm -10.9..-4.1° | 11: 15.5mm 10.8cm -8.5..-4.6° | 12: 21.5mm 15.1cm -5.7..-3.5° | 13: 17.8mm 10.0cm -4.2..-2.9°
+  icon_seamless         10: 0.0mm 0.0cm -8.6..-3.9° | 11: 19.9mm 13.9cm -5.3..-3.9° | 12: 15.4mm 10.8cm -4.3..-0.7° | 13: 9.1mm 6.2cm -2.5..-0.6°
+  gem_seamless          10: 0.0mm 0.0cm -13.0..-4.1° | 11: 6.2mm 4.3cm -9.7..-5.3° | 12: 5.7mm 2.9cm -7.1..-2.9° | 13: 6.4mm 0.0cm -7.6..-1.8°
+  ukmo_seamless         10: 0.0mm 0.0cm -7.0..-3.4° | 11: 4.9mm 3.4cm -6.1..-4.0° | 12: 5.7mm 4.0cm -4.9..-2.8° | 13: 4.9mm 3.4cm -3.0..-1.7°
+  meteofrance_seamless  10: 0.4mm 0.3cm -13.7..-5.7° | 11: 4.9mm 3.4cm -7.3..-4.6° | 12: 2.7mm 1.8cm -5.1..-1.3° | 13: 3.5mm 2.4cm -3.5..-0.7°
+  ecmwf_ifs             10: 0.0mm 0.0cm -14.4..-5.2° | 11: 9.6mm 6.3cm -6.3..-3.8° | 12: 6.3mm 3.4cm -3.5..-1.3° | 13: 3.0mm 2.1cm -3.5..-1.2°
+  ecmwf_aifs025_single  10: 0.1mm 0.1cm -11.0..-3.9° | 11: 11.7mm 7.6cm -6.5..-4.2° | 12: 6.4mm 2.8cm -4.3..-2.0° | 13: 8.5mm 3.9cm -2.0..-0.0°
+  jma_seamless          10: 0.0mm 0.0cm -9.2..-2.2° | 11: 9.5mm 6.7cm -7.5..-4.3° | 12: 9.5mm 6.7cm -6.7..-2.0° | 13: 6.8mm 4.5cm -3.2..0.4°
+  cma_grapes_global     10: 0.1mm 0.0cm -7.9..-1.7° | 11: 18.5mm 0.1cm -3.4..-1.0° | 12: 15.7mm 0.0cm -1.0..1.6° | 13: 45.0mm 0.3cm -1.9..0.5°
+  ENSEMBLE 2026-12-10 (212 uye): yagis p10/p50/p90 0.0/0.0/0.3 mm | kar(model) 0.0/0.0/0.2 cm, >=1cm %0 | kar(Jennings,yerde) 0.0/0.0/0.2 cm, >=1cm %0
+  ENSEMBLE 2026-12-11 (212 uye): yagis p10/p50/p90 6.1/11.5/16.6 mm | kar(model) 3.9/7.1/11.0 cm, >=1cm %100 | kar(Jennings,yerde) 4.2/8.1/11.6 cm, >=1cm %100
+  ENSEMBLE 2026-12-12 (212 uye): yagis p10/p50/p90 4.6/8.3/18.4 mm | kar(model) 1.3/3.7/8.1 cm, >=1cm %94 | kar(Jennings,yerde) 3.2/5.8/12.8 cm, >=1cm %100
+  ENSEMBLE 2026-12-13 (212 uye): yagis p10/p50/p90 2.6/10.7/26.6 mm | kar(model) 0.3/5.2/13.1 cm, >=1cm %84 | kar(Jennings,yerde) 1.8/7.4/18.5 cm, >=1cm %94
