@@ -1,0 +1,57 @@
+# SkyNav: Open-Meteo yanıt hızı/boyutu ölçümü (uygulamanın gerçek istekleriyle). Sonuç: skynav_om_diag/sonuc.txt
+# Tetikleme: .github/skynav-om-diag-trigger dosyasını değiştirip itmek.
+name: SkyNav Open-Meteo hız testi
+on:
+  push:
+    branches: [ccr-75415aef-qqitct]
+    paths: ['.github/skynav-om-diag-trigger']
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ölç
+        run: |
+          mkdir -p skynav_om_diag
+          OUT="$GITHUB_WORKSPACE/skynav_om_diag/sonuc.txt"
+          : > "$OUT"
+          LL="latitude=37.5753&longitude=36.9228"
+          PL=""; for lv in 1000 925 850 700 500 300; do PL="$PL,temperature_${lv}hPa,relative_humidity_${lv}hPa,wind_speed_${lv}hPa,geopotential_height_${lv}hPa"; done
+          CUR="temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,snowfall,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m"
+          HR="temperature_2m,relative_humidity_2m,precipitation,snowfall,weather_code,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m,cloud_cover,cloud_cover_high,visibility,cape,uv_index,freezing_level_height,snow_depth,precipitation_probability,soil_temperature_0cm,soil_temperature_6cm,soil_temperature_18cm,soil_temperature_54cm$PL"
+          DY="weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max,sunrise,sunset,precipitation_probability_max"
+          U_TINY="https://api.open-meteo.com/v1/forecast?$LL&current=temperature_2m"
+          U_MAIN="https://api.open-meteo.com/v1/forecast?$LL&current=$CUR&minutely_15=precipitation,snowfall&hourly=$HR&daily=$DY&past_days=3&wind_speed_unit=ms&timezone=auto"
+          U_MOD="https://api.open-meteo.com/v1/forecast?$LL&models=ecmwf_ifs025,gfs_seamless,icon_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless&hourly=temperature_2m,relative_humidity_2m,precipitation,snowfall&daily=temperature_2m_max,temperature_2m_min&past_days=1&timezone=auto"
+          U_ENS="https://ensemble-api.open-meteo.com/v1/ensemble?$LL&models=gfs_seamless,icon_seamless,ecmwf_ifs025&hourly=temperature_2m,relative_humidity_2m,precipitation,snowfall&timezone=auto"
+          U_ENS_OLD="https://ensemble-api.open-meteo.com/v1/ensemble?$LL&models=gfs_seamless,icon_seamless,ecmwf_ifs025&hourly=snowfall,rain&timezone=auto"
+          U_AIR="https://air-quality-api.open-meteo.com/v1/air-quality?$LL&current=pm10,pm2_5,dust"
+          m() { # ad url
+            local f; f=$(mktemp)
+            local w; w=$(curl -s -o "$f" --compressed --max-time 60 -w 'http %{http_code} | aktarilan %{size_download} B | baglanti %{time_connect}s | ilk bayt %{time_starttransfer}s | toplam %{time_total}s' "$2") || w="$w | CURL HATA $?"
+            echo "$(date -u +%T) $1: $w | acilmis $(wc -c < "$f") B" >> "$OUT"
+            if grep -q '"error"' "$f"; then echo "   yanit: $(head -c 300 "$f")" >> "$OUT"; fi
+            rm -f "$f"
+          }
+          echo "== Sirayla (3 tur) ==" >> "$OUT"
+          for i in 1 2 3; do
+            m kucuk "$U_TINY"; m ana "$U_MAIN"; m modeller "$U_MOD"; m ensemble "$U_ENS"; m ensemble_eski "$U_ENS_OLD"; m hava_kalitesi "$U_AIR"
+          done
+          echo "== Uygulama gibi paralel (3 tur) ==" >> "$OUT"
+          for i in 1 2 3; do
+            s=$(date +%s.%N)
+            m p_ana "$U_MAIN" & m p_modeller "$U_MOD" & m p_ensemble "$U_ENS" & m p_hava "$U_AIR" & wait
+            echo "   tur $i toplam: $(echo "$(date +%s.%N) - $s" | bc) s" >> "$OUT"
+          done
+          cat "$OUT"
+      - name: Sonuçları kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skynav_om_diag
+          git commit -m "SkyNav Open-Meteo hız testi sonucu" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
