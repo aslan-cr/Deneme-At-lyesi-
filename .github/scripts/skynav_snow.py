@@ -65,12 +65,14 @@ def get(url, params=None, tries=5, timeout=240):
             except Exception:
                 pass
             if e.code in (429, 500, 502, 503, 504) and k < tries - 1:
+                log(f'      (HTTP {e.code}, {15 * (k + 1)} sn sonra yeniden: {body[:100]!r})')
                 time.sleep(15 * (k + 1))
                 continue
             return e.code, body
         except Exception as e:  # ağ hatası
             last = e
             if k < tries - 1:
+                log(f'      (ag hatasi {str(e)[:80]}, yeniden)')
                 time.sleep(10 * (k + 1))
                 continue
     return 0, str(last).encode()
@@ -318,7 +320,7 @@ STATIONS = {  # yedek koordinatlar (IEM listesi alınamazsa)
 WINTERS = [('2022-11-15', '2023-03-31'), ('2023-11-15', '2024-03-31'), ('2024-11-15', '2025-03-31'),
            ('2025-11-15', '2026-03-31'), ('2026-11-01', '2026-12-07')]
 CAL_MODELS = ['best_match', 'ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'gem_seamless', 'ukmo_seamless', 'meteofrance_seamless']
-W = {'best_match': .30, 'ecmwf_ifs025': .30, 'icon_seamless': .15, 'gfs_seamless': .15, 'gem_seamless': .10}
+W = {'best_match': .30, 'ecmwf_ifs025': .30, 'icon_seamless': .15, 'gfs_seamless': .15, 'gem_seamless': .10, 'ukmo_seamless': .15, 'meteofrance_seamless': .10}
 SOLID = {'SN', 'SG', 'PL', 'GS'}
 LIQUID = {'RA', 'DZ'}
 DESC = ('MI', 'PR', 'BC', 'DR', 'BL', 'SH', 'TS', 'FZ')
@@ -408,11 +410,13 @@ def iem_obs(icao):
     return rows
 
 
-def om_hist(lat, lon, a, b, models):
-    st, j, _ = get_json('https://historical-forecast-api.open-meteo.com/v1/forecast', {
-        'latitude': lat, 'longitude': lon, 'start_date': a, 'end_date': b,
-        'hourly': 'temperature_2m,relative_humidity_2m,precipitation,snowfall,freezing_level_height',
-        'models': ','.join(models), 'timezone': 'GMT'}, timeout=300)
+def om_hist(lat, lon, a, b, models, elev=None):
+    q = {'latitude': lat, 'longitude': lon, 'start_date': a, 'end_date': b,
+         'hourly': 'temperature_2m,relative_humidity_2m,precipitation,snowfall,freezing_level_height',
+         'models': ','.join(models), 'timezone': 'GMT'}
+    if elev is not None:
+        q['elevation'] = elev  # sıcaklık istasyonun GERÇEK yüksekliğine indirgensin (uygulamada da yerin yüksekliği)
+    st, j, _ = get_json('https://historical-forecast-api.open-meteo.com/v1/forecast', q, tries=4, timeout=150)
     return st, j
 
 
@@ -481,22 +485,24 @@ def scores(pairs):
     return f'n={len(pairs):5d} Brier {br:.4f} | dogru %{100*acc:5.1f} | kar yakalama %{100*hit:5.1f} | yagmura kar deme %{100*fa:5.1f}'
 
 
-def part2(det_valid):
+def part2(det_valid, evaluate_after=True):
     log('')
     log('=' * 100)
     log('2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin')
-    meta = iem_meta()
-    models = [m for m in CAL_MODELS if m == 'best_match' or m in det_valid or m in ('ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'gem_seamless')]
+    models = list(CAL_MODELS)
     samples = []
+    shard, shards = int(os.environ.get('SNOW_SHARD', '0')), int(os.environ.get('SNOW_SHARDS', '1'))
+    mine = {k: v for i, (k, v) in enumerate(STATIONS.items()) if i % shards == shard}
+    log(f'  parca {shard}/{shards}: {",".join(mine)}')
     # METAR indirmeleri arka planda (2 eş zamanlı), Open-Meteo istekleri sırayla
     from concurrent.futures import ThreadPoolExecutor
     pool = ThreadPoolExecutor(max_workers=2)
-    futs = {icao: pool.submit(iem_obs, icao) for icao in STATIONS}
-    for icao, fb in STATIONS.items():
+    futs = {icao: pool.submit(iem_obs, icao) for icao in mine}
+    for icao, fb in mine.items():
         if time.time() - T0 > BUDGET:
             log(f'  sure butcesi doldu ({BUDGET/60:.0f} dk): {icao} ve sonrasi atlandi, eldeki orneklerle devam')
             break
-        lat, lon, elev = meta.get(icao, fb)
+        lat, lon, elev = fb  # bilinen havalimanı koordinatı ve yüksekliği (IEM listesindeki bazıları kaymış)
         try:
             obs = futs[icao].result(timeout=max(30, BUDGET - (time.time() - T0)))
         except Exception as e:
@@ -509,11 +515,11 @@ def part2(det_valid):
             if not ws:
                 continue
             ms = models
-            st, j = om_hist(lat, lon, a, b, ms)
+            st, j = om_hist(lat, lon, a, b, ms, elev)
             if st != 200:
                 log(f'    {icao} {a}: HTTP {st} {str(j.get("reason", j.get("_raw", "")))[:150]} -> temel modellerle yeniden')
                 ms = ['best_match', 'ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'gem_seamless']
-                st, j = om_hist(lat, lon, a, b, ms)
+                st, j = om_hist(lat, lon, a, b, ms, elev)
                 if st != 200:
                     log(f'    {icao} {a}: yine HTTP {st}; atlandi')
                     continue
@@ -553,7 +559,32 @@ def part2(det_valid):
         w.writeheader()
         for r in samples:
             w.writerow(r)
-    evaluate(samples)
+    if evaluate_after:
+        evaluate(samples)
+
+
+def load_samples(d):
+    out = []
+    for root, _, files in os.walk(d):
+        for fn in sorted(files):
+            if not fn.endswith('.csv.gz'):
+                continue
+            with gzip.open(os.path.join(root, fn), 'rt', encoding='utf-8') as g:
+                for r in csv.DictReader(g):
+                    rec = {}
+                    for k, v in r.items():
+                        if k in ('st', 'time', 'winter', 'wx'):
+                            rec[k] = v
+                        elif v in ('', None):
+                            rec[k] = None
+                        else:
+                            try:
+                                rec[k] = float(v)
+                            except ValueError:
+                                rec[k] = v
+                    out.append(rec)
+    log(f'{d}: {len(out)} ornek okundu; istasyonlar {sorted({r["st"] for r in out})}')
+    return out
 
 
 def feats(r):
@@ -603,6 +634,7 @@ def evaluate(samples):
             'Jennings (tek model T/RH)': lambda f: jennings(f['Tbest'], f['RHbest']),
             'Jennings (ortak T/RH, yerin yuksekligi)': lambda f: jennings(f['Tb'], f['RHb']),
             'Yari yari: Jennings(ortak) + model orani': lambda f: .5 * jennings(f['Tb'], f['RHb']) + .5 * f['rm'],
+            'Uygulama gecici katsayilar (7.06,-1.04,-.071,.42)': lambda f: sig(7.06 - 1.04 * f['Tb'] - .071 * f['RHb'] + .42 * logit(f['rm'])),
             'Jennings (gozlenen T/RH; ust sinir)': lambda f: jennings(f['Tobs'], f['RHobs']) if f['Tobs'] not in (None, '') and f['RHobs'] not in (None, '') else None,
         }
         for name, fn in meths.items():
@@ -644,6 +676,7 @@ def evaluate(samples):
         log(f'  {name:36s} {scores(pairs)}')
         log(f'  {"   (zor bolge -1..+4)":36s} {scores(hard)}')
         log(f'     katsayilar (tum veri): {[round(x, 4) for x in bfull]}')
+        log(f'KATSAYI {name} {json.dumps([round(x, 5) for x in bfull])}')
     save_log()
 
 
@@ -655,11 +688,17 @@ def main():
         except Exception:
             log('BOLUM 1 HATA:\n' + traceback.format_exc())
         save_log()
-    if '2' in PARTS:
+    if '2' in PARTS or 'c' in PARTS:
         try:
-            part2(det)
+            part2(det, evaluate_after='2' in PARTS)
         except Exception:
             log('BOLUM 2 HATA:\n' + traceback.format_exc())
+        save_log()
+    if 'e' in PARTS:
+        try:
+            evaluate(load_samples(os.environ.get('SNOW_SAMPLES_DIR', 'parcalar')))
+        except Exception:
+            log('DEGERLENDIRME HATA:\n' + traceback.format_exc())
         save_log()
     os._exit(0)  # arka plandaki METAR indirmeleri beklenmesin
 

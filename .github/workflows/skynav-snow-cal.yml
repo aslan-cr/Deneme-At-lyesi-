@@ -1,0 +1,55 @@
+# SkyNav kar/yağmur ayrımı kalibrasyonu, paralel: 8 iş Türkiye havalimanlarının geçmiş METAR gözlemlerini ve
+# Open-Meteo geçmiş tahminlerini toplar (her biri 3 istasyon), son iş hepsini birleştirip yöntemleri karşılaştırır,
+# katsayıları uydurur. Sonuç skynav_snow_cal/ olarak bu dala yazılır. Tetikleme: .github/skynav-snow-cal-trigger.
+name: SkyNav kar kalibrasyonu (paralel)
+on:
+  push:
+    branches: [ccr-75415aef-qqitct]
+    paths: ['.github/skynav-snow-cal-trigger']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: METAR + geçmiş tahmin (parça ${{ matrix.shard }})
+        run: |
+          SNOW_PARTS=c SNOW_SHARD=${{ matrix.shard }} SNOW_SHARDS=8 SNOW_BUDGET_MIN=27 python3 .github/scripts/skynav_snow.py out || true
+          ls -la out || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ornek-${{ matrix.shard }}
+          path: out/
+          if-no-files-found: ignore
+  evaluate:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parcalar
+      - name: Değerlendir
+        run: |
+          rm -rf skynav_snow_cal
+          mkdir -p skynav_snow_cal
+          SNOW_PARTS=e SNOW_SAMPLES_DIR=parcalar python3 .github/scripts/skynav_snow.py skynav_snow_cal || true
+          for f in parcalar/*/rapor.txt; do echo "##### $f"; cat "$f"; done > skynav_snow_cal/toplama.txt 2>/dev/null || true
+          mkdir -p skynav_snow_cal/ornekler
+          for d in parcalar/*/; do n=$(basename "$d"); [ -f "$d/ornekler.csv.gz" ] && cp "$d/ornekler.csv.gz" "skynav_snow_cal/ornekler/$n.csv.gz"; done; true
+      - name: Sonucu dala yaz
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skynav_snow_cal
+          git commit -m "SkyNav kar kalibrasyonu sonucu" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
