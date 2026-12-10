@@ -1,0 +1,35 @@
+== Sirayla (3 tur) ==
+15:38:30 kucuk: http 200 | aktarilan 220 B | baglanti 0.231136s | ilk bayt 0.335546s | toplam 0.335638s | acilmis 325 B
+15:38:30 ana: http 200 | aktarilan 17296 B | baglanti 0.108902s | ilk bayt 0.231193s | toplam 0.252935s | acilmis 79132 B
+15:38:30 modeller: http 200 | aktarilan 4476 B | baglanti 0.106591s | ilk bayt 0.206597s | toplam 0.206809s | acilmis 27071 B
+15:38:31 ensemble: http 200 | aktarilan 48417 B | baglanti 0.170865s | ilk bayt 0.723501s | toplam 0.862050s | acilmis 401353 B
+15:38:32 ensemble_eski: http 200 | aktarilan 11803 B | baglanti 0.144211s | ilk bayt 0.660260s | toplam 0.660883s | acilmis 228492 B
+15:38:33 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.164073s | ilk bayt 0.564801s | toplam 0.564898s | acilmis 360 B
+15:38:33 kucuk: http 200 | aktarilan 218 B | baglanti 0.051085s | ilk bayt 0.145263s | toplam 0.145383s | acilmis 324 B
+15:38:33 ana: http 200 | aktarilan 17297 B | baglanti 0.060141s | ilk bayt 0.208085s | toplam 0.210504s | acilmis 79132 B
+15:38:33 modeller: http 200 | aktarilan 4477 B | baglanti 0.050541s | ilk bayt 0.153746s | toplam 0.153957s | acilmis 27071 B
+15:38:34 ensemble: http 200 | aktarilan 48417 B | baglanti 0.142534s | ilk bayt 0.709578s | toplam 0.851544s | acilmis 401353 B
+15:38:35 ensemble_eski: http 200 | aktarilan 11803 B | baglanti 0.143680s | ilk bayt 0.663874s | toplam 0.664500s | acilmis 228492 B
+15:38:35 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.139809s | ilk bayt 0.556302s | toplam 0.556396s | acilmis 360 B
+15:38:36 kucuk: http 200 | aktarilan 219 B | baglanti 0.060920s | ilk bayt 0.166765s | toplam 0.166875s | acilmis 324 B
+15:38:36 ana: http 200 | aktarilan 17296 B | baglanti 0.111620s | ilk bayt 0.231725s | toplam 0.255648s | acilmis 79132 B
+15:38:36 modeller: http 200 | aktarilan 4476 B | baglanti 0.032927s | ilk bayt 0.136216s | toplam 0.136433s | acilmis 27072 B
+15:38:37 ensemble: http 200 | aktarilan 48417 B | baglanti 0.144467s | ilk bayt 0.718649s | toplam 0.862362s | acilmis 401353 B
+15:38:38 ensemble_eski: http 200 | aktarilan 11803 B | baglanti 0.142245s | ilk bayt 0.661215s | toplam 0.661826s | acilmis 228492 B
+15:38:38 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.137168s | ilk bayt 0.547006s | toplam 0.547109s | acilmis 359 B
+== Uygulama gibi paralel (3 tur) ==
+15:38:38 p_modeller: http 200 | aktarilan 4478 B | baglanti 0.050549s | ilk bayt 0.160976s | toplam 0.161173s | acilmis 27072 B
+15:38:38 p_ana: http 200 | aktarilan 17297 B | baglanti 0.050416s | ilk bayt 0.172454s | toplam 0.189927s | acilmis 79132 B
+15:38:39 p_hava: http 200 | aktarilan 231 B | baglanti 0.136468s | ilk bayt 0.544111s | toplam 0.544203s | acilmis 360 B
+15:38:39 p_ensemble: http 200 | aktarilan 48417 B | baglanti 0.135973s | ilk bayt 0.676291s | toplam 0.811051s | acilmis 401353 B
+   tur 1 toplam: .836197006 s
+15:38:39 p_modeller: http 200 | aktarilan 4475 B | baglanti 0.033623s | ilk bayt 0.134796s | toplam 0.134989s | acilmis 27070 B
+15:38:39 p_ana: http 200 | aktarilan 17296 B | baglanti 0.037955s | ilk bayt 0.175834s | toplam 0.203516s | acilmis 79133 B
+15:38:40 p_hava: http 200 | aktarilan 230 B | baglanti 0.128616s | ilk bayt 0.515314s | toplam 0.515417s | acilmis 360 B
+15:38:40 p_ensemble: http 200 | aktarilan 48416 B | baglanti 0.143629s | ilk bayt 0.718829s | toplam 0.861700s | acilmis 401353 B
+   tur 2 toplam: .886285674 s
+15:38:40 p_modeller: http 200 | aktarilan 4476 B | baglanti 0.142026s | ilk bayt 0.256014s | toplam 0.256245s | acilmis 27071 B
+15:38:40 p_ana: http 200 | aktarilan 17295 B | baglanti 0.142027s | ilk bayt 0.282047s | toplam 0.299000s | acilmis 79132 B
+15:38:41 p_hava: http 200 | aktarilan 231 B | baglanti 0.132298s | ilk bayt 0.529943s | toplam 0.530056s | acilmis 360 B
+15:38:41 p_ensemble: http 200 | aktarilan 48417 B | baglanti 0.132989s | ilk bayt 0.661919s | toplam 0.793997s | acilmis 401353 B
+   tur 3 toplam: .818460404 s
