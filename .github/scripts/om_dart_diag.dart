@@ -1,7 +1,6 @@
 // SkyNav: Open-Meteo isteklerini uygulamanın kullandığı dart:io HttpClient ile tekrarlar (canlı testteki sırayla).
 // Her isteğin süresi, durumu ve bağlanılan IP (IPv4/IPv6) yazılır. Amaç: canlı testteki takılmaların nedeni.
 import 'dart:async';
-import 'dart:convert';
 import 'dart:io';
 
 final t0 = DateTime.now();
@@ -12,11 +11,11 @@ String el() => (DateTime.now().difference(t0).inMilliseconds / 1000).toStringAsF
 Future<void> get(HttpClient c, String name, String url) async {
   final sw = Stopwatch()..start();
   try {
-    final rq = await c.getUrl(Uri.parse(url)).timeout(const Duration(seconds: 40));
+    final rq = await c.getUrl(Uri.parse(url)).timeout(const Duration(seconds: 20));
     rq.headers.set('Accept', 'application/json');
-    final rs = await rq.close().timeout(const Duration(seconds: 40));
+    final rs = await rq.close().timeout(const Duration(seconds: 20));
     final ttfb = sw.elapsedMilliseconds;
-    final body = await rs.fold<int>(0, (a, b) => a + b.length).timeout(const Duration(seconds: 40));
+    final body = await rs.fold<int>(0, (a, b) => a + b.length).timeout(const Duration(seconds: 20));
     final ip = rs.connectionInfo?.remoteAddress;
     log('${el()}s ${name.padRight(22)} http ${rs.statusCode} ${(body / 1024).toStringAsFixed(0).padLeft(4)} KB ilk ${(ttfb / 1000).toStringAsFixed(2)}s top ${(sw.elapsedMilliseconds / 1000).toStringAsFixed(2)}s ip ${ip?.address} (${ip?.type.name})'
         '${rs.headers.value('x-ratelimit-remaining') == null ? '' : ' kalan ${rs.headers.value('x-ratelimit-remaining')}'}');
@@ -44,7 +43,7 @@ Future<void> main(List<String> args) async {
   log(closeEach
       ? '== B: her yerden sonra istemci kapatılır (bekleyen bağlantı kalmaz) =='
       : '== A: canlı testteki gibi her yer için yeni istemci, kapatılmaz (boşta bağlantılar 15 sn açık kalır) ==');
-  for (final (la, lo, nm) in ll) {
+  for (final (la, lo, nm) in ll.take(9)) {
     final q = 'latitude=${la.toStringAsFixed(4)}&longitude=${lo.toStringAsFixed(4)}';
     final c = HttpClient(); // uygulama gibi: her "fetch" yeni istemci
     final n = nm.length > 10 ? nm.substring(0, 10) : nm;
