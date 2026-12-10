@@ -1,0 +1,54 @@
+parcalar: 43510 ornek okundu; istasyonlar ['LTAC', 'LTAI', 'LTAJ', 'LTAN', 'LTAP', 'LTAR', 'LTAT', 'LTAU', 'LTAZ', 'LTBA', 'LTBJ', 'LTBY', 'LTCA', 'LTCC', 'LTCD', 'LTCE', 'LTCF', 'LTCI', 'LTCK', 'LTCN', 'LTCP', 'LTCS', 'LTFJ', 'LTFM']
+
+Toplam eslenmis ornek: 43510
+Tum yontemlerin hesaplanabildigi (modeller de yagis goruyor): 33145
+
+--- Hepsi (modeller yagis goruyor) ---
+  Open-Meteo tek model (simdiki uygulama)      n=33145 Brier 0.0771 | dogru % 92.2 | kar yakalama % 70.2 | yagmura kar deme %  0.5
+  Modellerin ortalama kar orani                n=33145 Brier 0.0628 | dogru % 92.1 | kar yakalama % 68.8 | yagmura kar deme %  0.2
+  Jennings (tek model T/RH)                    n=33145 Brier 0.0313 | dogru % 96.4 | kar yakalama % 89.2 | yagmura kar deme %  1.3
+  Jennings (ortak T/RH, yerin yuksekligi)      n=33145 Brier 0.0307 | dogru % 96.2 | kar yakalama % 87.4 | yagmura kar deme %  0.9
+  Yari yari: Jennings(ortak) + model orani     n=33145 Brier 0.0402 | dogru % 94.9 | kar yakalama % 80.3 | yagmura kar deme %  0.3
+  Uygulama gecici katsayilar (7.06,-1.04,-.071,.42) n=33145 Brier 0.0503 | dogru % 93.7 | kar yakalama % 75.1 | yagmura kar deme %  0.2
+  Jennings (gozlenen T/RH; ust sinir)          n=33136 Brier 0.0232 | dogru % 97.6 | kar yakalama % 92.3 | yagmura kar deme %  0.6
+
+--- Zor bolge: ortak T -1..+4 °C ---
+  Open-Meteo tek model (simdiki uygulama)      n= 8296 Brier 0.2340 | dogru % 73.1 | kar yakalama % 55.9 | yagmura kar deme %  3.7
+  Modellerin ortalama kar orani                n= 8296 Brier 0.2074 | dogru % 70.3 | kar yakalama % 49.6 | yagmura kar deme %  1.7
+  Jennings (tek model T/RH)                    n= 8296 Brier 0.1130 | dogru % 84.3 | kar yakalama % 80.3 | yagmura kar deme % 10.2
+  Jennings (ortak T/RH, yerin yuksekligi)      n= 8296 Brier 0.1106 | dogru % 83.7 | kar yakalama % 76.6 | yagmura kar deme %  6.8
+  Yari yari: Jennings(ortak) + model orani     n= 8296 Brier 0.1407 | dogru % 78.3 | kar yakalama % 64.2 | yagmura kar deme %  2.5
+  Uygulama gecici katsayilar (7.06,-1.04,-.071,.42) n= 8296 Brier 0.1876 | dogru % 72.2 | kar yakalama % 52.6 | yagmura kar deme %  1.2
+  Jennings (gozlenen T/RH; ust sinir)          n= 8290 Brier 0.0832 | dogru % 89.8 | kar yakalama % 85.7 | yagmura kar deme %  4.7
+
+--- Kahramanmaras LTCN ---
+  Open-Meteo tek model (simdiki uygulama)      n= 1381 Brier 0.0156 | dogru % 98.2 | kar yakalama % 70.8 | yagmura kar deme %  0.2
+  Modellerin ortalama kar orani                n= 1381 Brier 0.0227 | dogru % 96.8 | kar yakalama % 43.1 | yagmura kar deme %  0.2
+  Jennings (tek model T/RH)                    n= 1381 Brier 0.0110 | dogru % 98.4 | kar yakalama % 76.4 | yagmura kar deme %  0.4
+  Jennings (ortak T/RH, yerin yuksekligi)      n= 1381 Brier 0.0144 | dogru % 98.0 | kar yakalama % 66.7 | yagmura kar deme %  0.2
+  Yari yari: Jennings(ortak) + model orani     n= 1381 Brier 0.0174 | dogru % 97.7 | kar yakalama % 61.1 | yagmura kar deme %  0.3
+  Uygulama gecici katsayilar (7.06,-1.04,-.071,.42) n= 1381 Brier 0.0223 | dogru % 97.4 | kar yakalama % 51.4 | yagmura kar deme %  0.0
+  Jennings (gozlenen T/RH; ust sinir)          n= 1381 Brier 0.0076 | dogru % 99.0 | kar yakalama % 84.7 | yagmura kar deme %  0.2
+
+--- Alcak (<700 m) ---
+  Open-Meteo tek model (simdiki uygulama)      n=14130 Brier 0.0439 | dogru % 96.0 | kar yakalama % 42.9 | yagmura kar deme %  0.1
+  Modellerin ortalama kar orani                n=14130 Brier 0.0361 | dogru % 95.8 | kar yakalama % 38.8 | yagmura kar deme %  0.0
+  Jennings (tek model T/RH)                    n=14130 Brier 0.0208 | dogru % 97.7 | kar yakalama % 71.2 | yagmura kar deme %  0.3
+  Jennings (ortak T/RH, yerin yuksekligi)      n=14130 Brier 0.0209 | dogru % 97.6 | kar yakalama % 66.6 | yagmura kar deme %  0.1
+  Yari yari: Jennings(ortak) + model orani     n=14130 Brier 0.0262 | dogru % 96.9 | kar yakalama % 55.3 | yagmura kar deme %  0.1
+  Uygulama gecici katsayilar (7.06,-1.04,-.071,.42) n=14130 Brier 0.0341 | dogru % 96.1 | kar yakalama % 43.4 | yagmura kar deme %  0.0
+  Jennings (gozlenen T/RH; ust sinir)          n=14127 Brier 0.0170 | dogru % 98.2 | kar yakalama % 76.2 | yagmura kar deme %  0.2
+
+--- Lojistik model (kis bazli capraz dogrulama; test kisi egitimde yok) ---
+  T+RH                                 n=33145 Brier 0.0264 | dogru % 96.9 | kar yakalama % 94.3 | yagmura kar deme %  2.2
+     (zor bolge -1..+4)                n= 8296 Brier 0.0942 | dogru % 87.0 | kar yakalama % 90.1 | yagmura kar deme % 17.3
+     katsayilar (tum veri): [11.4277, -1.4755, -0.0947]
+KATSAYI T+RH [11.42767, -1.47554, -0.0947]
+  T+RH+model orani                     n=33145 Brier 0.0250 | dogru % 97.2 | kar yakalama % 94.2 | yagmura kar deme %  1.8
+     (zor bolge -1..+4)                n= 8296 Brier 0.0889 | dogru % 88.0 | kar yakalama % 89.8 | yagmura kar deme % 14.5
+     katsayilar (tum veri): [10.4888, -1.1435, -0.0826, 0.3805]
+KATSAYI T+RH+model orani [10.48885, -1.14347, -0.08264, 0.3805]
+  T+RH+model orani+donma seviyesi      n=33145 Brier 0.0225 | dogru % 97.5 | kar yakalama % 95.0 | yagmura kar deme %  1.6
+     (zor bolge -1..+4)                n= 8296 Brier 0.0797 | dogru % 89.5 | kar yakalama % 91.3 | yagmura kar deme % 13.0
+     katsayilar (tum veri): [9.1689, -0.8817, -0.0621, 0.2525, -0.3131]
+KATSAYI T+RH+model orani+donma seviyesi [9.16894, -0.8817, -0.06206, 0.25246, -0.31309]

@@ -1,0 +1,207 @@
+##### parcalar/ornek-0/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 0/8: LTCN,LTFJ,LTCC
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTFJ: 72109 METAR, yagisli saat 3387 (kar 236, yagmur 2953, karisik 198)
+  LTCC: 73074 METAR, yagisli saat 1779 (kar 140, yagmur 1609, karisik 30)
+  LTCN: 36000 METAR, yagisli saat 1915 (kar 80, yagmur 1824, karisik 11)
+    LTCN 2022-11-15..2023-03-31: 314 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 525.0 m
+    LTCN 2023-11-15..2024-03-31: 424 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 525.0 m
+    LTCN 2024-11-15..2025-03-31: 237 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 525.0 m
+    LTCN 2025-11-15..2026-03-31: 529 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 525.0 m
+    LTCN 2026-11-01..2026-12-07: 106 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 525.0 m
+    LTFJ 2022-11-15..2023-03-31: 591 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 95.0 m
+    LTFJ 2023-11-15..2024-03-31: 639 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 95.0 m
+    LTFJ 2024-11-15..2025-03-31: 743 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 95.0 m
+    LTFJ 2025-11-15..2026-03-31: 741 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 95.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTFJ 2026-11-01..2026-12-07: 276 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 95.0 m
+    LTCC 2022-11-15..2023-03-31: 329 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 686.0 m
+    LTCC 2023-11-15..2024-03-31: 410 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 686.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTCC 2024-11-15..2025-03-31: 195 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 686.0 m
+    LTCC 2025-11-15..2026-03-31: 487 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 686.0 m
+    LTCC 2026-11-01..2026-12-07: 98 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 686.0 m
+##### parcalar/ornek-1/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 1/8: LTAJ,LTFM,LTBY
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTFM: 71898 METAR, yagisli saat 3914 (kar 273, yagmur 3420, karisik 221)
+  LTBY: 36060 METAR, yagisli saat 1610 (kar 389, yagmur 1190, karisik 31)
+  LTAJ: 72774 METAR, yagisli saat 1758 (kar 105, yagmur 1613, karisik 40)
+    LTAJ 2022-11-15..2023-03-31: 362 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 703.0 m
+    LTAJ 2023-11-15..2024-03-31: 389 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 703.0 m
+    LTAJ 2024-11-15..2025-03-31: 198 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 703.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTAJ 2025-11-15..2026-03-31: 453 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 703.0 m
+    LTAJ 2026-11-01..2026-12-07: 93 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 703.0 m
+    LTFM 2022-11-15..2023-03-31: 706 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 99.0 m
+    LTFM 2023-11-15..2024-03-31: 715 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 99.0 m
+    LTFM 2024-11-15..2025-03-31: 811 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 99.0 m
+    LTFM 2025-11-15..2026-03-31: 845 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 99.0 m
+    LTFM 2026-11-01..2026-12-07: 298 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 99.0 m
+    LTBY 2022-11-15..2023-03-31: 324 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 789.0 m
+    LTBY 2023-11-15..2024-03-31: 305 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 789.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTBY 2024-11-15..2025-03-31: 293 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 789.0 m
+    LTBY 2025-11-15..2026-03-31: 327 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 789.0 m
+    LTBY 2026-11-01..2026-12-07: 123 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 789.0 m
+##### parcalar/ornek-2/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 2/8: LTAT,LTCS,LTCI
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTAT: 72615 METAR, yagisli saat 2057 (kar 328, yagmur 1680, karisik 49)
+  LTCI: 40056 METAR, yagisli saat 2206 (kar 971, yagmur 1099, karisik 136)
+  LTCS: 71963 METAR, yagisli saat 1808 (kar 132, yagmur 1638, karisik 38)
+    LTAT 2022-11-15..2023-03-31: 399 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 862.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTAT 2023-11-15..2024-03-31: 346 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 862.0 m
+    LTAT 2024-11-15..2025-03-31: 337 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 862.0 m
+    LTAT 2025-11-15..2026-03-31: 483 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 862.0 m
+    LTAT 2026-11-01..2026-12-07: 133 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 862.0 m
+    LTCS 2022-11-15..2023-03-31: 345 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 818.0 m
+    LTCS 2023-11-15..2024-03-31: 356 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 818.0 m
+    LTCS 2024-11-15..2025-03-31: 264 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 818.0 m
+    LTCS 2025-11-15..2026-03-31: 470 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 818.0 m
+    LTCS 2026-11-01..2026-12-07: 110 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 818.0 m
+    LTCI 2022-11-15..2023-03-31: 346 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1669.0 m
+    LTCI 2023-11-15..2024-03-31: 496 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1669.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTCI 2024-11-15..2025-03-31: 269 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1669.0 m
+    LTCI 2025-11-15..2026-03-31: 509 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1669.0 m
+    LTCI 2026-11-01..2026-12-07: 160 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1669.0 m
+##### parcalar/ornek-3/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 3/8: LTAU,LTAP,LTCF
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTAU: 73833 METAR, yagisli saat 2346 (kar 921, yagmur 1352, karisik 73)
+  LTCF: 38043 METAR, yagisli saat 2222 (kar 1420, yagmur 680, karisik 122)
+  LTAP: 55193 METAR, yagisli saat 1730 (kar 312, yagmur 1318, karisik 100)
+    LTAU 2022-11-15..2023-03-31: 355 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1054.0 m
+    LTAU 2023-11-15..2024-03-31: 343 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1054.0 m
+    LTAU 2024-11-15..2025-03-31: 457 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1054.0 m
+    LTAU 2025-11-15..2026-03-31: 607 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1054.0 m
+    LTAU 2026-11-01..2026-12-07: 128 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1054.0 m
+    LTAP 2022-11-15..2023-03-31: 335 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 534.0 m
+    LTAP 2023-11-15..2024-03-31: 235 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 534.0 m
+    LTAP 2024-11-15..2025-03-31: 302 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 534.0 m
+    LTAP 2025-11-15..2026-03-31: 414 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 534.0 m
+    LTAP 2026-11-01..2026-12-07: 82 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 534.0 m
+    LTCF 2022-11-15..2023-03-31: 400 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1795.0 m
+    LTCF 2023-11-15..2024-03-31: 404 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1795.0 m
+    LTCF 2024-11-15..2025-03-31: 286 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1795.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTCF 2025-11-15..2026-03-31: 551 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1795.0 m
+    LTCF 2026-11-01..2026-12-07: 144 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1795.0 m
+##### parcalar/ornek-4/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 4/8: LTAC,LTAR,LTCK
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTAR: 39266 METAR, yagisli saat 3675 (kar 2262, yagmur 1238, karisik 175)
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+      (HTTP 429, 30 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTAC: 73181 METAR, yagisli saat 2008 (kar 362, yagmur 1537, karisik 109)
+    LTAC 2022-11-15..2023-03-31: 281 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 953.0 m
+  LTCK: 22332 METAR, yagisli saat 1541 (kar 495, yagmur 940, karisik 106)
+    LTAC 2023-11-15..2024-03-31: 374 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 953.0 m
+    LTAC 2024-11-15..2025-03-31: 334 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 953.0 m
+    LTAC 2025-11-15..2026-03-31: 512 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 953.0 m
+    LTAC 2026-11-01..2026-12-07: 137 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 953.0 m
+    LTAR 2022-11-15..2023-03-31: 666 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1588.0 m
+    LTAR 2023-11-15..2024-03-31: 647 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1588.0 m
+    LTAR 2024-11-15..2025-03-31: 661 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1588.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTAR 2025-11-15..2026-03-31: 909 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1588.0 m
+    LTAR 2026-11-01..2026-12-07: 154 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1588.0 m
+    LTCK 2022-11-15..2023-03-31: 220 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1268.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTCK 2023-11-15..2024-03-31: 269 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1268.0 m
+    LTCK 2024-11-15..2025-03-31: 190 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1268.0 m
+    LTCK 2025-11-15..2026-03-31: 389 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1268.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTCK 2026-11-01..2026-12-07: 120 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1268.0 m
+##### parcalar/ornek-5/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 5/8: LTAN,LTCD,LTBA
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTAN: 38591 METAR, yagisli saat 1548 (kar 395, yagmur 1137, karisik 16)
+  LTBA: 72889 METAR, yagisli saat 3008 (kar 194, yagmur 2695, karisik 119)
+  LTCD: 37867 METAR, yagisli saat 2005 (kar 594, yagmur 1325, karisik 86)
+    LTAN 2022-11-15..2023-03-31: 269 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1031.0 m
+    LTAN 2023-11-15..2024-03-31: 269 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1031.0 m
+    LTAN 2024-11-15..2025-03-31: 296 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1031.0 m
+    LTAN 2025-11-15..2026-03-31: 348 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1031.0 m
+    LTAN 2026-11-01..2026-12-07: 79 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1031.0 m
+    LTCD 2022-11-15..2023-03-31: 306 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1153.0 m
+    LTCD 2023-11-15..2024-03-31: 367 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1153.0 m
+    LTCD 2024-11-15..2025-03-31: 313 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1153.0 m
+    LTCD 2025-11-15..2026-03-31: 475 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1153.0 m
+    LTCD 2026-11-01..2026-12-07: 139 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1153.0 m
+    LTBA 2022-11-15..2023-03-31: 444 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 50.0 m
+    LTBA 2023-11-15..2024-03-31: 537 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 50.0 m
+    LTBA 2024-11-15..2025-03-31: 675 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 50.0 m
+    LTBA 2025-11-15..2026-03-31: 687 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 50.0 m
+      (ag hatasi <urlopen error _ssl.c:1063: The handshake operation timed out>, yeniden)
+    LTBA 2026-11-01..2026-12-07: 262 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 50.0 m
+##### parcalar/ornek-6/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 6/8: LTCA,LTCE,LTAI
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTCE: 74432 METAR, yagisli saat 2932 (kar 1778, yagmur 953, karisik 201)
+  LTAI: 74342 METAR, yagisli saat 1915 (kar 0, yagmur 1915, karisik 0)
+  LTCA: 37532 METAR, yagisli saat 2004 (kar 316, yagmur 1567, karisik 121)
+    LTCA 2022-11-15..2023-03-31: 402 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 916.0 m
+    LTCA 2023-11-15..2024-03-31: 381 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 916.0 m
+    LTCA 2024-11-15..2025-03-31: 307 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 916.0 m
+    LTCA 2025-11-15..2026-03-31: 431 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 916.0 m
+    LTCA 2026-11-01..2026-12-07: 123 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 916.0 m
+    LTCE 2022-11-15..2023-03-31: 546 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1757.0 m
+    LTCE 2023-11-15..2024-03-31: 554 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1757.0 m
+    LTCE 2024-11-15..2025-03-31: 397 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1757.0 m
+    LTCE 2025-11-15..2026-03-31: 628 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1757.0 m
+    LTCE 2026-11-01..2026-12-07: 185 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 1757.0 m
+    LTAI 2022-11-15..2023-03-31: 305 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 54.0 m
+    LTAI 2023-11-15..2024-03-31: 368 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 54.0 m
+    LTAI 2024-11-15..2025-03-31: 376 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 54.0 m
+    LTAI 2025-11-15..2026-03-31: 518 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 54.0 m
+    LTAI 2026-11-01..2026-12-07: 77 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 54.0 m
+##### parcalar/ornek-7/rapor.txt
+
+====================================================================================================
+2) KALIBRASYON: METAR (IEM) + Open-Meteo gecmis tahmin
+  parca 7/8: LTAZ,LTCP,LTBJ
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTCP: 19611 METAR, yagisli saat 1146 (kar 65, yagmur 1039, karisik 42)
+      (HTTP 429, 15 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+      (HTTP 429, 30 sn sonra yeniden: b'Too many requests from your IP address, slow down.')
+  LTAZ: 71987 METAR, yagisli saat 1935 (kar 548, yagmur 1337, karisik 50)
+    LTAZ 2022-11-15..2023-03-31: 351 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 945.0 m
+  LTBJ: 74143 METAR, yagisli saat 1846 (kar 4, yagmur 1842, karisik 0)
+    LTAZ 2023-11-15..2024-03-31: 310 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 945.0 m
+    LTAZ 2024-11-15..2025-03-31: 360 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 945.0 m
+    LTAZ 2025-11-15..2026-03-31: 450 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 945.0 m
+    LTAZ 2026-11-01..2026-12-07: 114 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 945.0 m
+    LTCP 2022-11-15..2023-03-31: 251 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 683.0 m
+    LTCP 2023-11-15..2024-03-31: 269 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 683.0 m
+    LTCP 2024-11-15..2025-03-31: 154 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 683.0 m
+    LTCP 2025-11-15..2026-03-31: 254 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 683.0 m
+    LTCP 2026-11-01..2026-12-07: 62 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 683.0 m
+    LTBJ 2022-11-15..2023-03-31: 333 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 125.0 m
+    LTBJ 2023-11-15..2024-03-31: 363 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 125.0 m
+    LTBJ 2024-11-15..2025-03-31: 374 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 125.0 m
+    LTBJ 2025-11-15..2026-03-31: 449 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 125.0 m
+    LTBJ 2026-11-01..2026-12-07: 62 ornek (modeller best_match,ecmwf_ifs025,icon_seamless,gfs_seamless,gem_seamless,ukmo_seamless,meteofrance_seamless) DEM 125.0 m
