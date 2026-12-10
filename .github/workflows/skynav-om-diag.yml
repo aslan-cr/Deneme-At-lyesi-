@@ -13,11 +13,25 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Canlı test sırasını curl ile tekrarla (önce; temiz IP)
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+          cache: true
+      - name: Ağ bilgisi (IPv6 var mı?)
         run: |
           mkdir -p skynav_om_diag
-          python3 .github/scripts/skynav_om_load.py skynav_om_diag/yuk.txt || true
+          { echo "getent:"; getent ahosts api.open-meteo.com | awk '{print $1}' | sort -u;
+            echo "curl -6:"; curl -6 -s -o /dev/null -m 8 -w '%{http_code} %{time_total}s\n' 'https://api.open-meteo.com/v1/forecast?latitude=37.5&longitude=36.9&current=temperature_2m' || echo "IPv6 HATA ($?)";
+            echo "curl -4:"; curl -4 -s -o /dev/null -m 8 -w '%{http_code} %{time_total}s\n' 'https://api.open-meteo.com/v1/forecast?latitude=37.5&longitude=36.9&current=temperature_2m' || echo "IPv4 HATA ($?)";
+            ip -6 addr | grep inet6 || echo "IPv6 adresi yok"; } > skynav_om_diag/ag.txt 2>&1; cat skynav_om_diag/ag.txt
+      - name: Dart istemcisiyle canlı test sırası
+        run: dart run .github/scripts/om_dart_diag.dart skynav_om_diag/dart.txt || true
+      - name: Canlı test sırasını curl ile tekrarla
+        if: false
+        run: python3 .github/scripts/skynav_om_load.py skynav_om_diag/yuk.txt || true
       - name: Ölç
+        if: false
         run: |
           mkdir -p skynav_om_diag
           OUT="$GITHUB_WORKSPACE/skynav_om_diag/sonuc.txt"
@@ -52,6 +66,7 @@ jobs:
           done
           cat "$OUT"
       - name: Belgeler (istek sınırları ve sayım kuralları)
+        if: false
         run: python3 .github/scripts/skynav_om_docs.py skynav_om_diag/belgeler.txt || true
       - name: Sonuçları kaydet
         run: |
