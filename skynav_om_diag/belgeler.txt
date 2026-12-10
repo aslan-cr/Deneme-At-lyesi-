@@ -1,0 +1,80 @@
+===== https://open-meteo.com/en/terms (167 parca, 22 ilgili) =====
+- Less than 10'000 API calls per day, 5'000 per hour and 600 per minute.
+- We reserve the right to block applications and IP addresses that misuse our service without prior notice.
+- Rate limits are applied by IP addresses and application. If you are using providers like Vercel, Netlify, Render, or Google Sheets you might be rate-limited earlier then expected. Consider using Cloudflare Workers, as we apply limits per Cloudflare user.
+- Private or non-profit websites or apps that do not have subscriptions or advertising.
+- Voluntary donations, including contributions through a tip jar, are permitted.
+- Websites or apps that have subscriptions or display advertisements.
+- If you plan to use our service for commercial purposes or require additional API calls, we kindly request you to consider subscribing to our API plans as explained in detail on the
+- page. Your subscription helps support the continuous development, maintenance, and support of Open-Meteo.
+- By subscribing to our service, you authorize us to charge the applicable subscription fees through the payment gateway Stripe.
+- All intellectual property rights in our SaaS service, including but not limited to software, content, and trademarks, belong to us.
+- You are granted a limited, non-exclusive, and non-transferable licence to use our service for the duration of your subscription.
+- The most either you or we can be held responsible for is the total amount you paid for your subscription in the 12 months before the issue came up. Neither of us will be responsible for any indirect or unexpected damages, even if we were told they might happen. This limit doesn’t apply if the problem was caused by serious misconduct, fraud, or breaking the law.
+- Either party may terminate the subscription at the end of each payment schedule, for any reason, with or without notice.
+- Upon missed payments, we reserve the right to terminate the subscription and access to our service after 14 days.
+- Governing Law: These terms of use shall be governed by and construed in accordance with the laws of Switzerland. Any disputes arising from or in connection with these terms shall be subject to the exclusive jurisdiction of the courts in Switzerland. Please read these terms of use carefully before using our paid API subscription. If you have any questions or concerns, please contact us at
+- to manage our newsletter. This platform collects information such as your email address and IP address. We use this information solely for the purpose of sending you our newsletter and will not share or sell it with any third-party providers.
+- We may collect non-personal information, such as IP addresses, for technical reasons such as server maintenance or prevent misuse, but this information is not linked to user identities in any way.
+- Subscription to Paid API Services
+- When you sign up for our paid API service and make payments through Stripe, we may collect the following information:
+- We may share your personal with Stripe, who assist us in processing payments and delivering our service. Stripe is obligated to protect your information and are prohibited from using it for any other purpose.
+- You information is solely used process and manage your payments through Stripe, provide our API service, including customer support and troubleshooting
+- When using the API service, we gather certain information, including IP addresses and URLs, to monitor the usage of the API. This usage data is associated with your subscription. However, after a period of 90 days, all individual log files will be removed, and only aggregated usage data will be retained, such as the number of API calls per day.
+===== https://open-meteo.com/en/pricing (192 parca, 12 ilgili) =====
+- A subscription grants a commercial use licence and an API key for the dedicated customer endpoint at
+- Payments via credit card, Apple Pay, Google Pay, SOFORT, or SEPA — processed through Stripe. A PDF invoice is issued on each billing cycle. Subscription details and payment method are managed in the
+- How does the subscription process work?
+- Click a plan above to subscribe via Stripe. After checkout, an API key and PDF invoice are issued immediately. The key grants access to
+- What happens if I exceed my monthly call volume?
+- A usage statistics portal is under development. Until it is available, monthly limits are not enforced.
+- The free API is for non-commercial use, rate-limited to 10,000 calls/day, and carries no uptime guarantee. The customer API runs on dedicated servers, has no daily rate limit, and includes a commercial use licence.
+- How is one API call defined?
+- Typically, one API call corresponds to one HTTP API request. However, if you select 200 weather variables simultaneously and make extensive use of the API, the number of API calls can increase. Requests for data covering more than 10 weather variables or extending over a period of more than 2 weeks for a single location are considered multiple API calls.
+- To calculate the number of API calls accurately, fractional counts are used. For example, a request for 2 weeks of data with 15 weather variables will be calculated as 1.5 API calls, while 4 weeks of data equals 3.0 API calls.
+- This distinction is crucial for developing future features such as APIs for multiple locations simultaneously.
+- Subscriptions fund the infrastructure, data ingestion pipelines, and ongoing development behind the API. The server code is open-source under AGPLv3; the weather data is CC BY 4.0.
+===== https://open-meteo.com/en/docs/ensemble-api (1138 parca, 32 ilgili) =====
+- Perturbed Weather Forecasts from Hundreds of Members
+- This API offers access to individual ensemble member forecasts from various weather models. You can retrieve up to three days of historical data. Additionally, we store
+- Precipitation (rain + snow)
+- Additional Variables And Options
+- Note: You can further adjust the forecast time range for hourly weather variables using
+- Note: This API call is equivalent to
+- calls because of factors like long time intervals, the number of locations, variables, or models involved.
+- Ensemble models are a type of weather forecasting technique that use multiple members or versions of a model to produce a range of possible outcomes for a given forecast. Each member is initialized with slightly different initial conditions and/or model parameters to account for uncertainties and variations in the atmosphere, resulting in a set of perturbed forecasts.
+- Different national weather services calculate ensemble models, each with varying resolutions of weather variables and forecast time-range. For instance, the German weather service DWD's ICON model provides exceptionally high resolution for Europe but only forecasts up to 7 days. Meanwhile, the GFS model can forecast up to 35 days, albeit at a lower resolution of 50 km. The appropriate ensemble model to use would depend on the forecast horizon and region of interest.
+- Native, full-resolution ECMWF IFS (O1280 grid) and AIFS (N320 grid) ensemble models are available for Europe, preserving original model output and offering 1-hourly timesteps for IFS. Retrieved via ECMWF pre-scheduled delivery, this data arrives significantly earlier than the standard 0.25° open-data distribution, though IFS ensembles are limited to 0z and 6z runs with a smaller set of variables.
+- accepts a geographical coordinate, a list of weather variables and responds with a JSON hourly weather forecast for 7 days for each ensemble member. Time always starts at 0:00 today. All URL parameters are listed below:
+- Geographical WGS84 coordinates of the location. Multiple coordinates can be comma separated. E.g.
+- . To return data for multiple locations the JSON output changes to a list of structures. CSV and XLSX formats add a column
+- is specified, downscaling will be disabled and the API uses the average grid-cell height. For multiple locations, elevation can also be comma separated.
+- A list of weather variables which should be returned. Values can be comma separated, or multiple
+- Other precipitation amount units:
+- resolves the time zone from the coordinates. For multiple coordinates, a comma separated list of time zones can be specified.
+- accepts the following values. Most weather variables are given as an instantaneous value for the indicated hour. Some variables like precipitation are calculated from the preceding hour as an average or sum.
+- Total cloud cover as an area fraction
+- Number of seconds of sunshine of the preceding hour per hour calculated by direct normalized irradiance exceeding 120 W/m², following the WMO definition.
+- Evapotranspiration from land surface and plants that weather models assumes for this location. Available soil water is considered. 1 mm evapotranspiration per hour equals 1 liter of water per square meter.
+- ET₀ is calculated from temperature, wind speed, humidity and solar radiation. Unlimited soil water is assumed. ET₀ is commonly used to estimate the required irrigation for plants.
+- Instant for clouds and fog, preceding time step for precipitation
+- Weather condition as a numeric code. Follow WMO weather interpretation codes. See table below for details. Weather code is calculated from cloud cover analysis, precipitation, snowfall, cape, lifted index and gusts.
+- Total precipitation (rain, showers, snow) sum of the preceding hour
+- Snowfall amount of the preceding hour in centimeters. For the water equivalent in millimeter, divide by 7. E.g. 7 cm snow = 10 mm precipitation water equivalent
+- Liquid precipitation of the preceding hour in millimeter
+- Maximum, mean and minimum cloud cover as an area fraction
+- Sum of daily precipitation (including rain, showers and snowfall)
+- Weather code descriptions as JSON
+- The API only returns numeric weather codes. To display descriptions, map the codes on the client. The mapping below can be copied directly.
+===== https://open-meteo.com/en/features (162 parca, 11 ilgili) =====
+- Multiple Historical Data Layers
+- Beyond standard surface variables, the APIs provide: solar radiation (including global tilted irradiance for arbitrary panel orientation), wind at multiple altitudes (10 m to 300 m+), pressure levels (1000–10 hPa), soil moisture and temperature at multiple depths, ocean waves, air quality with pollen, and ensemble probabilistic forecasts.
+- provides ECMWF SEAS5 forecasts out to 9 months and sub-seasonal ECMWF EC46 forecasts out to 6 weeks, both at 36 km resolution with 51 ensemble members.
+- This is the right dataset when you need weather model output that is consistent with the live forecast for training bias-correction and post-processing models: the historical archive and real-time forecast use the same variables, units, and time alignment. Data is available for all models supported by the Forecast API.
+- Hourly and daily weather forecasts for any global location. Returns temperature, wind, precipitation, solar radiation, soil variables, and more. Supports multiple models or automatic best-match selection. Past days parameter provides seamless access to recent history without switching endpoints.
+- Seamless archive of weather forecast model output, built by continuously storing the initial-hours data from each model update. The format is identical to the live Forecast API, making it the standard dataset for training bias-correction and post-processing pipelines.
+- Access ensemble forecasts from ECMWF IFS ENS, GFS ENS, ICON EPS, GEM EPS, and others, with up to 51 members and a 35-day horizon. Returns each member individually, enabling probability distributions, percentiles, and spread calculations.
+- CMIP6 climate model output downscaled to 10 km resolution and statistically bias-corrected against ERA5. Daily resolution from 1950 to 2050 under multiple emissions scenarios. Suitable for long-range climate risk assessment and adaptation planning.
+- ECMWF SEAS5 seasonal forecasts to 9 months and EC46 sub-seasonal forecasts to 6 weeks, both at 36 km resolution with 51 ensemble members. Data are not bias-corrected and should be interpreted as probabilistic area guidance for anomaly direction, not as precise local values.
+- Resolves city and place names to WGS84 coordinates, country, timezone, and elevation. Supports partial name search in multiple languages with ranked results.
+- CSV and XLSX output formats are also available. Multiple locations can be queried in a single request by providing comma-separated coordinate lists.

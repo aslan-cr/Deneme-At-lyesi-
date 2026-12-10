@@ -1,35 +1,44 @@
 == Sirayla (3 tur) ==
-15:38:30 kucuk: http 200 | aktarilan 220 B | baglanti 0.231136s | ilk bayt 0.335546s | toplam 0.335638s | acilmis 325 B
-15:38:30 ana: http 200 | aktarilan 17296 B | baglanti 0.108902s | ilk bayt 0.231193s | toplam 0.252935s | acilmis 79132 B
-15:38:30 modeller: http 200 | aktarilan 4476 B | baglanti 0.106591s | ilk bayt 0.206597s | toplam 0.206809s | acilmis 27071 B
-15:38:31 ensemble: http 200 | aktarilan 48417 B | baglanti 0.170865s | ilk bayt 0.723501s | toplam 0.862050s | acilmis 401353 B
-15:38:32 ensemble_eski: http 200 | aktarilan 11803 B | baglanti 0.144211s | ilk bayt 0.660260s | toplam 0.660883s | acilmis 228492 B
-15:38:33 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.164073s | ilk bayt 0.564801s | toplam 0.564898s | acilmis 360 B
-15:38:33 kucuk: http 200 | aktarilan 218 B | baglanti 0.051085s | ilk bayt 0.145263s | toplam 0.145383s | acilmis 324 B
-15:38:33 ana: http 200 | aktarilan 17297 B | baglanti 0.060141s | ilk bayt 0.208085s | toplam 0.210504s | acilmis 79132 B
-15:38:33 modeller: http 200 | aktarilan 4477 B | baglanti 0.050541s | ilk bayt 0.153746s | toplam 0.153957s | acilmis 27071 B
-15:38:34 ensemble: http 200 | aktarilan 48417 B | baglanti 0.142534s | ilk bayt 0.709578s | toplam 0.851544s | acilmis 401353 B
-15:38:35 ensemble_eski: http 200 | aktarilan 11803 B | baglanti 0.143680s | ilk bayt 0.663874s | toplam 0.664500s | acilmis 228492 B
-15:38:35 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.139809s | ilk bayt 0.556302s | toplam 0.556396s | acilmis 360 B
-15:38:36 kucuk: http 200 | aktarilan 219 B | baglanti 0.060920s | ilk bayt 0.166765s | toplam 0.166875s | acilmis 324 B
-15:38:36 ana: http 200 | aktarilan 17296 B | baglanti 0.111620s | ilk bayt 0.231725s | toplam 0.255648s | acilmis 79132 B
-15:38:36 modeller: http 200 | aktarilan 4476 B | baglanti 0.032927s | ilk bayt 0.136216s | toplam 0.136433s | acilmis 27072 B
-15:38:37 ensemble: http 200 | aktarilan 48417 B | baglanti 0.144467s | ilk bayt 0.718649s | toplam 0.862362s | acilmis 401353 B
-15:38:38 ensemble_eski: http 200 | aktarilan 11803 B | baglanti 0.142245s | ilk bayt 0.661215s | toplam 0.661826s | acilmis 228492 B
-15:38:38 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.137168s | ilk bayt 0.547006s | toplam 0.547109s | acilmis 359 B
+15:55:15 kucuk: http 200 | aktarilan 219 B | baglanti 0.006823s | ilk bayt 0.028072s | toplam 0.028134s | acilmis 324 B
+15:55:15 ana: http 200 | aktarilan 17297 B | baglanti 0.007383s | ilk bayt 0.062842s | toplam 0.063225s | acilmis 79133 B
+15:55:15 modeller: http 200 | aktarilan 4489 B | baglanti 0.006876s | ilk bayt 0.033328s | toplam 0.033476s | acilmis 27046 B
+15:55:16 ensemble: http 429 | aktarilan 92 B | baglanti 0.173098s | ilk bayt 0.691429s | toplam 0.691496s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:16 ensemble_eski: http 429 | aktarilan 92 B | baglanti 0.166357s | ilk bayt 0.662661s | toplam 0.662744s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:17 hava_kalitesi: http 200 | aktarilan 230 B | baglanti 0.178499s | ilk bayt 0.715570s | toplam 0.715675s | acilmis 359 B
+15:55:17 kucuk: http 200 | aktarilan 219 B | baglanti 0.007623s | ilk bayt 0.031127s | toplam 0.031193s | acilmis 324 B
+15:55:17 ana: http 200 | aktarilan 17298 B | baglanti 0.006865s | ilk bayt 0.058069s | toplam 0.058450s | acilmis 79132 B
+15:55:17 modeller: http 200 | aktarilan 4489 B | baglanti 0.006262s | ilk bayt 0.033871s | toplam 0.034025s | acilmis 27046 B
+15:55:18 ensemble: http 429 | aktarilan 92 B | baglanti 0.165598s | ilk bayt 0.661838s | toplam 0.661918s | acilmis 94 B
+   yanit: {"reason":"Minutely API request limit exceeded. Please try again in one minute.","error":true}
+15:55:19 ensemble_eski: http 429 | aktarilan 92 B | baglanti 0.167474s | ilk bayt 0.668968s | toplam 0.669046s | acilmis 94 B
+   yanit: {"reason":"Minutely API request limit exceeded. Please try again in one minute.","error":true}
+15:55:19 hava_kalitesi: http 200 | aktarilan 230 B | baglanti 0.177731s | ilk bayt 0.709320s | toplam 0.709410s | acilmis 359 B
+15:55:19 kucuk: http 200 | aktarilan 220 B | baglanti 0.006870s | ilk bayt 0.027702s | toplam 0.027771s | acilmis 324 B
+15:55:19 ana: http 200 | aktarilan 17296 B | baglanti 0.006975s | ilk bayt 0.058029s | toplam 0.058431s | acilmis 79132 B
+15:55:19 modeller: http 200 | aktarilan 4490 B | baglanti 0.007143s | ilk bayt 0.038192s | toplam 0.038340s | acilmis 27046 B
+15:55:20 ensemble: http 429 | aktarilan 92 B | baglanti 0.167454s | ilk bayt 0.668240s | toplam 0.668321s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:21 ensemble_eski: http 429 | aktarilan 92 B | baglanti 0.166762s | ilk bayt 0.665010s | toplam 0.665094s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:22 hava_kalitesi: http 200 | aktarilan 231 B | baglanti 0.189506s | ilk bayt 0.757381s | toplam 0.757464s | acilmis 360 B
 == Uygulama gibi paralel (3 tur) ==
-15:38:38 p_modeller: http 200 | aktarilan 4478 B | baglanti 0.050549s | ilk bayt 0.160976s | toplam 0.161173s | acilmis 27072 B
-15:38:38 p_ana: http 200 | aktarilan 17297 B | baglanti 0.050416s | ilk bayt 0.172454s | toplam 0.189927s | acilmis 79132 B
-15:38:39 p_hava: http 200 | aktarilan 231 B | baglanti 0.136468s | ilk bayt 0.544111s | toplam 0.544203s | acilmis 360 B
-15:38:39 p_ensemble: http 200 | aktarilan 48417 B | baglanti 0.135973s | ilk bayt 0.676291s | toplam 0.811051s | acilmis 401353 B
-   tur 1 toplam: .836197006 s
-15:38:39 p_modeller: http 200 | aktarilan 4475 B | baglanti 0.033623s | ilk bayt 0.134796s | toplam 0.134989s | acilmis 27070 B
-15:38:39 p_ana: http 200 | aktarilan 17296 B | baglanti 0.037955s | ilk bayt 0.175834s | toplam 0.203516s | acilmis 79133 B
-15:38:40 p_hava: http 200 | aktarilan 230 B | baglanti 0.128616s | ilk bayt 0.515314s | toplam 0.515417s | acilmis 360 B
-15:38:40 p_ensemble: http 200 | aktarilan 48416 B | baglanti 0.143629s | ilk bayt 0.718829s | toplam 0.861700s | acilmis 401353 B
-   tur 2 toplam: .886285674 s
-15:38:40 p_modeller: http 200 | aktarilan 4476 B | baglanti 0.142026s | ilk bayt 0.256014s | toplam 0.256245s | acilmis 27071 B
-15:38:40 p_ana: http 200 | aktarilan 17295 B | baglanti 0.142027s | ilk bayt 0.282047s | toplam 0.299000s | acilmis 79132 B
-15:38:41 p_hava: http 200 | aktarilan 231 B | baglanti 0.132298s | ilk bayt 0.529943s | toplam 0.530056s | acilmis 360 B
-15:38:41 p_ensemble: http 200 | aktarilan 48417 B | baglanti 0.132989s | ilk bayt 0.661919s | toplam 0.793997s | acilmis 401353 B
-   tur 3 toplam: .818460404 s
+15:55:22 p_modeller: http 200 | aktarilan 4489 B | baglanti 0.006934s | ilk bayt 0.035770s | toplam 0.035932s | acilmis 27045 B
+15:55:22 p_ana: http 200 | aktarilan 17298 B | baglanti 0.007199s | ilk bayt 0.060314s | toplam 0.060692s | acilmis 79132 B
+15:55:22 p_ensemble: http 429 | aktarilan 92 B | baglanti 0.168146s | ilk bayt 0.669308s | toplam 0.669395s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:22 p_hava: http 200 | aktarilan 231 B | baglanti 0.179584s | ilk bayt 0.717126s | toplam 0.717189s | acilmis 360 B
+   tur 1 toplam: .735267303 s
+15:55:22 p_modeller: http 200 | aktarilan 4490 B | baglanti 0.007466s | ilk bayt 0.043670s | toplam 0.043822s | acilmis 27046 B
+15:55:22 p_ana: http 200 | aktarilan 17299 B | baglanti 0.007168s | ilk bayt 0.058649s | toplam 0.059015s | acilmis 79132 B
+15:55:23 p_ensemble: http 429 | aktarilan 92 B | baglanti 0.166934s | ilk bayt 0.665947s | toplam 0.666024s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:23 p_hava: http 200 | aktarilan 231 B | baglanti 0.184528s | ilk bayt 0.736572s | toplam 0.736656s | acilmis 360 B
+   tur 2 toplam: .754585258 s
+15:55:23 p_modeller: http 200 | aktarilan 4489 B | baglanti 0.006866s | ilk bayt 0.038481s | toplam 0.038643s | acilmis 27046 B
+15:55:23 p_ana: http 200 | aktarilan 17297 B | baglanti 0.006504s | ilk bayt 0.052252s | toplam 0.052612s | acilmis 79132 B
+15:55:24 p_ensemble: http 429 | aktarilan 92 B | baglanti 0.169347s | ilk bayt 0.675956s | toplam 0.676041s | acilmis 94 B
+   yanit: {"error":true,"reason":"Minutely API request limit exceeded. Please try again in one minute."}
+15:55:24 p_hava: http 200 | aktarilan 230 B | baglanti 0.180677s | ilk bayt 0.720946s | toplam 0.720998s | acilmis 358 B
+   tur 3 toplam: .738836655 s
