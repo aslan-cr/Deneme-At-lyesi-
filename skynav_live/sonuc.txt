@@ -1,79 +1,61 @@
 == Kahramanmaraş ==
-modeller: 5 | model-sicaklik(24s ort): {ecmwf_ifs025: 8.4, gfs_seamless: 9.9, icon_seamless: 8.4, gem_seamless: 5.4}
-simdi: 8.9 (modeller 8.5) | hissedilen 7.6 | kod 3 | gunduz true | tur none
-METAR: LTCN 9.0° 4.8 km, yukseklik 505.0 m, zaman 2026-12-04 09:50:00.000 | izgara 527.0 m | duzeltme 0.4
-  ham: METAR LTCN 040650Z VRB03KT 5000 BR FEW015 SCT035 BKN100 09/07 Q1017
-  gozlem: pus, çok bulutlu | uygulandi true | model turu none -> none | ikon cloudy | bulut 78.3 | gorus 5000.0
+modeller: 7 | model-sicaklik(24s ort): {ecmwf_ifs025: 3.7, gfs_seamless: 1.7, icon_seamless: 3.8, gem_seamless: 0.5, ukmo_seamless: 3.1, meteofrance_seamless: 1.5}
+simdi: 5.9 (modeller 3.6) | hissedilen 2.0 | kod 3 | gunduz false | tur none
+METAR: LTCN 6.0° 4.8 km, yukseklik 505.0 m, zaman 2026-12-10 17:50:00.000 | izgara 527.0 m | duzeltme 2.2
+  ham: METAR LTCN 101450Z 08008KT 9999 SCT035 BKN100 06/M03 Q1023
+  gozlem: çok bulutlu | uygulandi true | model turu none -> none | ikon cloudy | bulut 76.5 | gorus 10000.0
 nowcast: saatlikten (kaba) | Önümüzdeki 2 saatte yağış yok
-bugun: 13.4 / 4.8 · yagis ihtimali %5.0
-Yr (MET Norway): simdi 9.4 | yarin 12.1 / 4.0  <->  SkyNav yarin 12.0 / 3.9
-sonraki saatler: 10h 8.8° %0.0 | 11h 10.3° %0.0 | 12h 11.5° %0.0 | 13h 12.5° %0.0 | 14h 13.2° %0.0 | 15h 13.4° %0.0 | 16h 12.7° %0.0 | 17h 11.3° %0.0 | 18h 10.2° %3.0 | 19h 9.4° %3.0 | 20h 8.6° %5.0 | 21h 8.2° %5.0
-7 gun: 4: 13.4/4.8 %5.0 | 5: 12.0/3.9 %3.0 | 6: 8.2/4.1 %92.0 | 7: 7.3/-1.2 %90.0 | 8: 3.6/-3.2 %0.0 | 9: 5.0/-3.9 %0.0 | 10: 4.6/-2.0 %8.0
-gun ikonu (ham -> genel): 45->2 partly | 2->1 partly | 61->61 rain | 61->61 rain | 0->0 clear | 1->0 clear | 3->3 overcast
+bugun: 6.6 / -2.3 · yagis ihtimali %0.0
+Yr (MET Norway): simdi 3.0 | yarin 5.1 / 2.2  <->  SkyNav yarin 4.2 / 0.8
+sonraki saatler: 18h 5.8° %0.0 | 19h 4.9° %0.0 | 20h 4.6° %0.0 | 21h 4.2° %0.0 | 22h 3.8° %0.0 | 23h 3.3° %0.0 | 00h 3.1° %0.0 | 01h 2.9° %0.0 | 02h 2.7° %3.0 | 03h 2.5° %15.0 | 04h 2.4° %45.0 | 05h 2.4° %70.0
+7 gun: 10: 6.6/-2.3 %0.0 | 11: 4.2/0.8 %100.0 | 12: 4.3/1.2 %95.0 | 13: 8.3/2.9 %70.0 | 14: 6.9/2.8 %92.0 | 15: 8.4/2.2 %46.0 | 16: 8.4/3.6 %55.0
+gun ikonu (ham -> genel): 3->1 partly | 71->68 sleet | 61->61 rain | 63->63 rain | 63->63 rain | 61->61 rain | 61->61 rain
 Google: anahtar tanimli degil (atlandi)
 dogrulama: GECTI
 
 == İstanbul ==
-modeller: 5 | model-sicaklik(24s ort): {ecmwf_ifs025: 6.4, gfs_seamless: 6.9, icon_seamless: 6.2, gem_seamless: 5.9}
-simdi: 6.1 (modeller 6.1) | hissedilen 3.5 | kod 3 | gunduz true | tur none
-METAR: LTBA 6.0° 13.5 km, yukseklik 33.0 m, zaman 2026-12-04 09:50:00.000 | izgara 36.0 m | duzeltme 0.0
-  ham: METAR LTBA 040650Z 34005KT 9999 SCT030 BKN080 06/01 Q1030 RMK RWY23 36005KT
-  gozlem: çok bulutlu | uygulandi true | model turu none -> none | ikon cloudy | bulut 77.4 | gorus 32180.0
-nowcast: saatlikten (kaba) | Yağmur 1 saat içinde başlayabilir (hafif)
-bugun: 7.1 / 5.2 · yagis ihtimali %90.0
-Yr (MET Norway): simdi 6.8 | yarin 6.7 / 4.5  <->  SkyNav yarin 7.0 / 4.5
-sonraki saatler: 10h 6.1° %0.0 | 11h 6.7° %10.0 | 12h 6.7° %28.0 | 13h 6.6° %25.0 | 14h 6.4° %30.0 | 15h 6.3° %38.0 | 16h 6.2° %48.0 | 17h 6.2° %43.0 | 18h 6.3° %38.0 | 19h 6.3° %70.0 | 20h 6.5° %90.0 | 21h 6.7° %53.0
-7 gun: 4: 7.1/5.2 %90.0 | 5: 7.0/4.5 %50.0 | 6: 6.3/3.4 %76.0 | 7: 4.1/1.8 %50.0 | 8: 4.9/0.7 %45.0 | 9: 8.0/3.9 %12.0 | 10: 9.8/5.9 %20.0
-gun ikonu (ham -> genel): 61->61 rain | 61->61 rain | 80->80 rain | 80->61 rain | 71->71 snow | 61->3 overcast | 61->3 overcast
+modeller: 7 | model-sicaklik(24s ort): {ecmwf_ifs025: 9.0, gfs_seamless: 8.5, icon_seamless: 9.4, gem_seamless: 8.8, ukmo_seamless: 9.3, meteofrance_seamless: 8.7}
+simdi: 9.6 (modeller 9.6) | hissedilen 5.4 | kod 61 | gunduz false | tur rain
+METAR: LTBA 10.0° 13.5 km, yukseklik 33.0 m, zaman 2026-12-10 18:20:00.000 | izgara 36.0 m | duzeltme 0.0
+  ham: METAR LTBA 101520Z 21013KT 9999 SCT035 BKN120 10/05 Q1015 RMK RWY23 21015KT
+  gozlem: çok bulutlu | uygulandi true | model turu rain -> rain | ikon rain | bulut 94.3 | gorus 18200.0
+nowcast: saatlikten (kaba) | Yağmur 2 saat boyunca sürüyor (hafif)
+bugun: 10.1 / 3.5 · yagis ihtimali %93.0
+Yr (MET Norway): simdi 10.0 | yarin 11.2 / 7.2  <->  SkyNav yarin 10.8 / 7.9
+sonraki saatler: 18h 9.7° %18.0 | 19h 9.3° %60.0 | 20h 9.1° %78.0 | 21h 9.2° %75.0 | 22h 9.0° %93.0 | 23h 8.8° %93.0 | 00h 8.7° %100.0 | 01h 8.6° %100.0 | 02h 8.6° %100.0 | 03h 8.7° %100.0 | 04h 8.7° %98.0 | 05h 8.6° %100.0
+7 gun: 10: 10.1/3.5 %93.0 | 11: 10.8/7.9 %100.0 | 12: 11.9/4.2 %100.0 | 13: 6.3/2.2 %90.0 | 14: 7.2/2.3 %7.0 | 15: 7.2/3.6 %35.0 | 16: 6.3/2.7 %30.0
+gun ikonu (ham -> genel): 61->61 rain | 61->61 rain | 80->63 rain | 61->61 rain | 3->2 partly | 3->61 rain | 85->3 overcast
 Google: anahtar tanimli degil (atlandi)
 dogrulama: GECTI
 
 == Ankara ==
-modeller: 5 | model-sicaklik(24s ort): {ecmwf_ifs025: 1.1, gfs_seamless: 2.1, icon_seamless: 2.9, gem_seamless: -0.9}
-simdi: 2.7 (modeller 2.7) | hissedilen 0.4 | kod 2 | gunduz true | tur none
-METAR: LTAC 2.0° 24.5 km, yukseklik 952.0 m, zaman 2026-12-04 09:50:00.000 | izgara 883.0 m | duzeltme 0.0
-  ham: METAR LTAC 040650Z 32003KT 290V350 CAVOK 02/M05 Q1022 NOSIG RMK RWY21C 01006KT RWY03L 32003KT 290V350 RWY21R 36005KT 320V020 RWY03R 35003KT 300V020 RWY21L 36004KT 320V050
-  gozlem: açık, görüş 10 km+ | uygulandi false | model turu none -> none | ikon partly | bulut 46.0 | gorus 31540.0
+modeller: 7 | model-sicaklik(24s ort): {ecmwf_ifs025: -0.1, gfs_seamless: 1.3, icon_seamless: -0.1, gem_seamless: 0.5, ukmo_seamless: 2.2, meteofrance_seamless: 2.0}
+simdi: 0.4 (modeller 0.4) | hissedilen -2.3 | kod 2 | gunduz false | tur none
+METAR: LTAC 1.0° 24.5 km, yukseklik 952.0 m, zaman 2026-12-10 18:20:00.000 | izgara 883.0 m | duzeltme -
+  ham: METAR LTAC 101520Z 30004KT 9999 SCT030 BKN090 01/M03 Q1017 NOSIG RMK RWY21C VRB02KT RWY03L 31003KT 270V330 RWY21R VRB02KT RWY03R 30002KT RWY21L VRB01KT
+  gozlem: çok bulutlu | uygulandi false | model turu none -> none | ikon cloudy | bulut 85.0 | gorus 39200.0
 nowcast: saatlikten (kaba) | Önümüzdeki 2 saatte yağış yok
-bugun: 6.2 / 0.2 · yagis ihtimali %60.0
-Yr (MET Norway): simdi 2.6 | yarin 4.0 / -1.8  <->  SkyNav yarin 4.1 / -1.3
-sonraki saatler: 10h 2.7° %0.0 | 11h 3.7° %0.0 | 12h 4.7° %0.0 | 13h 5.5° %0.0 | 14h 6.0° %0.0 | 15h 6.0° %0.0 | 16h 5.5° %0.0 | 17h 4.5° %0.0 | 18h 3.3° %0.0 | 19h 2.8° %0.0 | 20h 2.3° %0.0 | 21h 1.8° %3.0
-7 gun: 4: 6.2/0.2 %60.0 | 5: 4.1/-1.3 %10.0 | 6: 2.2/-2.4 %5.0 | 7: 0.6/-4.7 %3.0 | 8: -0.6/-5.3 %2.0 | 9: 0.6/-7.0 %2.0 | 10: 3.1/-3.4 %9.0
-gun ikonu (ham -> genel): 61->2 partly | 3->3 overcast | 3->3 overcast | 3->2 partly | 3->2 partly | 3->2 partly | 3->3 overcast
+bugun: 2.4 / -4.8 · yagis ihtimali %3.0
+Yr (MET Norway): simdi 0.3 | yarin 2.5 / -0.0  <->  SkyNav yarin 2.2 / -1.3
+sonraki saatler: 18h 0.5° %0.0 | 19h 0.1° %0.0 | 20h -0.1° %0.0 | 21h -0.3° %0.0 | 22h -0.2° %3.0 | 23h -0.2° %0.0 | 00h -0.3° %0.0 | 01h -0.4° %0.0 | 02h -0.3° %3.0 | 03h -0.0° %3.0 | 04h 0.2° %28.0 | 05h 0.1° %35.0
+7 gun: 10: 2.4/-4.8 %3.0 | 11: 2.2/-1.3 %100.0 | 12: 5.0/-2.5 %78.0 | 13: 5.3/-1.7 %100.0 | 14: 0.3/-4.9 %39.0 | 15: 0.6/-4.2 %12.0 | 16: 1.3/-4.1 %19.0
+gun ikonu (ham -> genel): 3->2 partly | 73->71 snow | 80->80 rain | 66->61 rain | 3->1 partly | 3->3 overcast | 71->3 overcast
 Google: anahtar tanimli degil (atlandi)
 dogrulama: GECTI
 
 == İzmir ==
-modeller: 5 | model-sicaklik(24s ort): {ecmwf_ifs025: 6.7, gfs_seamless: 7.4, icon_seamless: 8.4, gem_seamless: 8.5}
-simdi: 8.6 (modeller 8.3) | hissedilen 5.8 | kod 0 | gunduz true | tur none
-METAR: LTBJ 8.0° 15.5 km, yukseklik 123.0 m, zaman 2026-12-04 09:50:00.000 | izgara 8.0 m | duzeltme 0.3
-  ham: METAR LTBJ 040650Z 36016KT 9999 FEW030 08/01 Q1023 NOSIG RMK RWY16 01014KT
-  gozlem: az bulutlu | uygulandi false | model turu none -> none | ikon clear | bulut 0.0 | gorus 39340.0
+modeller: 7 | model-sicaklik(24s ort): {ecmwf_ifs025: 10.1, gfs_seamless: 10.4, icon_seamless: 10.9, gem_seamless: 12.0, ukmo_seamless: 10.7, meteofrance_seamless: 11.0}
+simdi: 12.2 (modeller 11.1) | hissedilen 10.7 | kod 3 | gunduz false | tur none
+METAR: LTBJ 12.0° 15.5 km, yukseklik 123.0 m, zaman 2026-12-10 18:20:00.000 | izgara 8.0 m | duzeltme 1.0
+  ham: METAR LTBJ 101520Z 13005KT 9999 SCT035 BKN100 12/06 Q1016 NOSIG RMK RWY16 15008KT
+  gozlem: çok bulutlu | uygulandi false | model turu none -> none | ikon overcast | bulut 100.0 | gorus 40480.0
 nowcast: saatlikten (kaba) | Önümüzdeki 2 saatte yağış yok
-bugun: 11.9 / 5.9 · yagis ihtimali %0.0
-Yr (MET Norway): simdi 8.2 | yarin 11.2 / 6.2  <->  SkyNav yarin 11.4 / 5.5
-sonraki saatler: 10h 8.6° %0.0 | 11h 9.9° %0.0 | 12h 10.8° %0.0 | 13h 11.4° %0.0 | 14h 11.9° %0.0 | 15h 11.8° %0.0 | 16h 11.2° %0.0 | 17h 10.1° %0.0 | 18h 8.7° %0.0 | 19h 7.8° %0.0 | 20h 7.2° %0.0 | 21h 6.6° %0.0
-7 gun: 4: 11.9/5.9 %0.0 | 5: 11.4/5.5 %0.0 | 6: 8.2/4.6 %0.0 | 7: 6.9/1.8 %0.0 | 8: 7.4/-0.5 %0.0 | 9: 10.5/-0.3 %2.0 | 10: 13.0/5.7 %17.0
-gun ikonu (ham -> genel): 3->0 clear | 3->2 partly | 3->1 partly | 1->0 clear | 1->0 clear | 2->1 partly | 3->3 overcast
-Google: anahtar tanimli degil (atlandi)
-dogrulama: GECTI
-
-== Erzurum ==
-modeller: 5 | model-sicaklik(24s ort): {ecmwf_ifs025: -5.5, gfs_seamless: -5.6, icon_seamless: -1.7, gem_seamless: -5.1}
-simdi: -1.9 (modeller -0.7) | hissedilen -4.9 | kod 3 | gunduz true | tur none
-METAR: LTCE -1.0° 10.1 km, yukseklik 1758.0 m, zaman 2026-12-04 09:50:00.000 | izgara 1897.0 m | duzeltme -1.2
-  ham: METAR LTCE 040650Z 30006KT 6000 FEW006 BKN020 BKN070 M01/M02 Q1016 NOSIG RMK RWY08R 28005KT 250V310 RWY26R 28005KT RWY08L 27003KT 240V310 2ST006 5SC020 7AS070
-  gozlem: çok bulutlu | uygulandi true | model turu none -> none | ikon cloudy | bulut 77.2 | gorus 6000.0
-nowcast: saatlikten (kaba) | Önümüzdeki 2 saatte yağış yok
-bugun: 0.6 / -6.0 · yagis ihtimali %93.0
-Yr (MET Norway): simdi -0.6 | yarin -3.1 / -9.0  <->  SkyNav yarin -2.7 / -7.1
-sonraki saatler: 10h -1.8° %0.0 | 11h -1.1° %0.0 | 12h -0.4° %0.0 | 13h 0.0° %0.0 | 14h 0.2° %0.0 | 15h -0.0° %0.0 | 16h -0.9° %0.0 | 17h -2.3° %0.0 | 18h -3.0° %0.0 | 19h -3.7° %0.0 | 20h -4.3° %0.0 | 21h -4.5° %0.0
-7 gun: 4: 0.6/-6.0 %93.0 | 5: -2.7/-7.1 %45.0 | 6: -2.1/-6.8 %85.0 | 7: -2.3/-9.4 %100.0 | 8: -8.4/-15.2 %93.0 | 9: -9.7/-21.1 %10.0 | 10: -8.0/-16.9 %0.0
-gun ikonu (ham -> genel): 71->71 snow | 71->3 overcast | 71->71 snow | 73->73 snow | 71->71 snow | 3->1 partly | 3->3 overcast
-Google: anahtar tanimli degil (atlandi)
-dogrulama: GECTI
-
-EUMETSAT karo: 200 image/png 69216 bayt
-NASA yedek gunu: 2026-12-03 (bugun UTC 2026-12-04)
-NASA karo: 200 14977 bayt
-rollForward: 2026-12-04T10:00 -> 2026-12-04T12:00 · 8.0 -> 11.3
+bugun: 12.8 / 4.1 · yagis ihtimali %83.0
+Yr (MET Norway): simdi 12.2 | yarin 14.7 / 8.6  <->  SkyNav yarin 14.3 / 8.5
+sonraki saatler: 18h 12.2° %0.0 | 19h 11.7° %0.0 | 20h 11.2° %3.0 | 21h 10.8° %3.0 | 22h 10.5° %28.0 | 23h 10.2° %83.0 | 00h 9.6° %98.0 | 01h 9.5° %100.0 | 02h 9.5° %100.0 | 03h 9.4° %100.0 | 04h 9.4° %100.0 | 05h 9.4° %88.0
+7 gun: 10: 12.8/4.1 %83.0 | 11: 14.3/8.5 %100.0 | 12: 14.7/9.5 %84.0 | 13: 12.6/2.4 %87.0 | 14: 9.9/0.3 %0.0 | 15: 10.6/2.3 %15.0 | 16: 8.3/3.2 %15.0
+== KAHRAMANMARAS KAR ==
+EUMETSAT karo: 200 image/png 63784 bayt
+NASA yedek gunu: 2026-12-10 (bugun UTC 2026-12-10)
+NASA karo: 200 16708 bayt
+rollForward: 2026-12-10T18:30 -> 2026-12-10T20:30 · 4.6 -> 4.5
