@@ -13,6 +13,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Canlı test sırasını curl ile tekrarla (önce; temiz IP)
+        run: |
+          mkdir -p skynav_om_diag
+          python3 .github/scripts/skynav_om_load.py skynav_om_diag/yuk.txt || true
       - name: Ölç
         run: |
           mkdir -p skynav_om_diag
@@ -47,6 +51,8 @@ jobs:
             echo "   tur $i toplam: $(echo "$(date +%s.%N) - $s" | bc) s" >> "$OUT"
           done
           cat "$OUT"
+      - name: Belgeler (istek sınırları ve sayım kuralları)
+        run: python3 .github/scripts/skynav_om_docs.py skynav_om_diag/belgeler.txt || true
       - name: Sonuçları kaydet
         run: |
           git config user.name "github-actions[bot]"
