@@ -1,0 +1,9 @@
+getent:
+167.114.211.86
+curl -6:
+000 0.015355s
+IPv6 HATA (6)
+curl -4:
+200 0.099651s
+    inet6 ::1/128 scope host noprefixroute 
+    inet6 fe80::222:48ff:fe8e:577e/64 scope link proto kernel_ll 
